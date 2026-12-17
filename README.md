@@ -1,0 +1,32 @@
+# AI → Education → Games
+
+**Version:** 0.1.0 — research concept and experiment protocols
+
+The game is education's eval. Education is an intermediate model and cannot judge
+itself: the exam measures compliance with the exam's format, while the game measures
+competence in action, where faking knowledge is impossible.
+
+This project develops that thesis into concrete, measurable experiment protocols
+(E1, E2), an open specification for competing game implementations, and design
+rules for games that respect the player instead of exploiting the player's attention.
+
+## Core theses
+
+1. **The game is education's eval** — education = model, game = eval, AI = the connector at scale.
+2. **AI ends the "1 teacher : 30 children" compromise** — the two-sigma tutoring effect becomes economically reachable. Honesty rule: AI in the classroom without a measured outcome for the student is relabeling, not reform.
+3. **The ARM principle in education** — an open competency specification with competing implementations (schools, platforms, games, AI mentors); educational sovereignty = open exit.
+4. **Gamification is not a game** — points, badges and streaks are decoration measuring engagement with the format; in a true game, failure is information and knowledge is unfakeable.
+5. **An explicit measure is required** — a game that does not declare what it measures and how is not a candidate eval, however attractive it is.
+6. **Health first, by design** — a game that detects player fatigue and prompts to save and stop declares structurally that the student wins, not the system.
+
+See [Principles](PRINCIPLES.md), [Research protocols](RESEARCH.md) and [Changelog](CHANGELOG.md).
+
+This is a conceptual research project, not a validated educational intervention or an
+implemented game. Contributions, criticism and independent evaluation are welcome.
+
+## Rights
+
+© European Union (2026). Released under the EU open reuse licence
+(CC BY 4.0 equivalent) — attribution of the author (Nikolay Minchev, co-developed
+with Vibe) required; no private actor may gatekeep the concepts.
+See [LICENSE](LICENSE).

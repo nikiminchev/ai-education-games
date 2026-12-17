@@ -1,0 +1,69 @@
+# Principles
+
+## The game is education's eval
+
+Education is an intermediate model and cannot judge itself. The exam measures
+compliance with the exam's format; the game measures competence in action.
+Knowledge in a true game is unfakeable: the only win is a justified move.
+
+## Gamification is not a game (refutation)
+
+Points, badges, streaks and leaderboards are decoration measuring engagement with
+the format — the exam's exact analogue. Rejected is decoration, not delight: an
+educational game must still be genuinely competitive for a child's free time.
+Current games hold attention with structure, and that structure — not reward
+stickers — is what is carried over.
+
+## The M1 of the game: "how does the student win"
+
+A game encodes who counts and who wins. The student wins, not the system:
+retention, time-on-screen and levels are the system's metrics, not the student's.
+Leaderboards are not evals. An eval declares its parent values layer openly and is
+empirically verifiable by others. The ultimate beneficiary must be observable
+people: alive, healthy, with dignity.
+
+## The explicit measure requirement
+
+**Without an explicit measure, there is no game.** A game must declare what it
+measures and how: the competence cell (specification), the pre/post measurement,
+and external verification by someone who disputes the criterion. An unstated
+measure always degrades into engagement metrics — the commercial, not the
+educational, category. What cannot be disputed cannot be verified.
+
+## Fatigue handling: prompt to save and stop
+
+When the player shows fatigue, the game prompts to save and interrupts the
+session. Commercial games are engineered to defeat fatigue because retention is
+their win condition; here fatigue is a respected signal from the tested agent.
+Requirements:
+
+- The interruption is care, not coercion: a clean save point, nothing lost,
+  no punishment, no streak to break.
+- Voluntary continuation stays possible (autonomy over path and pace), but the
+  game logs the fatigue event and its proposal; the refusal rate is itself data.
+- A game that cannot afford to lose the player measures engagement; a game that
+  ends the session measures the student.
+
+**Boundary of competence:** what fatigue is and what its signs are is the subject
+of other sciences. This project does not define it. Fatigue is an external
+intermediate model supplied by the relevant sciences; the game defines only the
+interface — a fatigue-signal input the design consumes, with competing scientific
+implementations behind it. Any working signal used in an experiment must be
+imported, cited and declared replaceable, never invented here.
+
+## Access to knowledge
+
+> Не се приема за поддържаща този стандарт система, която е укрила знания от потребителя.
+
+A system that has concealed knowledge from the user is not accepted as supporting
+this standard. The AI mentor never gives the solution, never proposes or comments
+on values-layer choices, and blocks only moves that are unfair.
+
+## Proxy play and agent substitution
+
+The eval measures action, and action has a bearer. The line is "playing with a
+friend" (cooperation, both learn) versus "playing instead of a friend"
+(substitution, one learns, the other exits the eval). Countermeasures are design,
+not surveillance: one notebook = one detective; justifications must be in the
+player's own voice; pre/post isomorphic cases in new worlds expose delegation
+from the measurement itself.
