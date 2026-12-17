@@ -73,7 +73,11 @@ degraded competence in the logs — an empirically checkable prediction.
 
 - EU report v0.3 was submitted to the European Commission Representation in
   Bulgaria (2026-11-12), requesting expert critique, a pilot environment
-  (~20–30 children/group) and connection to EU initiatives.
-- Zenodo/HAL publication with DOI: prepared, pending.
+  (~20–30 children/group) and connection to EU initiatives. Follow-up with the
+  2026-12-17 additions (explicit measure, fatigue handling) and a link to this
+  repository was sent on 2026-12-17.
+- Zenodo DOI reserved for report v0.3: **10.5281/zenodo.25313794** (publication
+  pending; the DOI resolves once the record is published). HAL as an additional
+  channel under consideration.
 - Honest limit of the whole project: no experiment has been run yet. Everything
   here is a protocol awaiting data.
