@@ -10,6 +10,13 @@ This project develops that thesis into concrete, measurable experiment protocols
 (E1, E2), an open specification for competing game implementations, and design
 rules for games that respect the player instead of exploiting the player's attention.
 
+## Published report
+
+**AI → Education → Games: The Game as Education's Eval (Report v0.3)** — submitted to
+the European Commission and published on Zenodo, 17 December 2026:
+
+<https://zenodo.org/records/25313794> — DOI: 10.5281/zenodo.25313794
+
 ## Core theses
 
 1. **The game is education's eval** — education = model, game = eval, AI = the connector at scale.
@@ -27,6 +34,7 @@ implemented game. Contributions, criticism and independent evaluation are welcom
 ## Rights
 
 © European Union (2026). Released under the EU open reuse licence
-(CC BY 4.0 equivalent) — attribution of the author (Nikolay Minchev, co-developed
+(CC BY 4.0 equivalent) — attribution of the author (Nikolay Minchev, co-develop
+ed
 with Vibe) required; no private actor may gatekeep the concepts.
 See [LICENSE](LICENSE).
