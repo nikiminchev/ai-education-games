@@ -1,5 +1,8 @@
 # AI → Education → Games
 
+> **The answer in one line:** education is an intermediate model and cannot judge itself — the game is its eval; this project turns the thesis into measurable experiment protocols (E1, E2) and a Zenodo-published report submitted to the EC. Theses, principles and honest limits below.
+
+
 **Version:** 0.1.0 — research concept and experiment protocols
 
 The game is education's eval. Education is an intermediate model and cannot judge
@@ -28,7 +31,8 @@ the European Commission and published on Zenodo, 17 December 2026:
 
 See [Principles](PRINCIPLES.md), [Research protocols](RESEARCH.md) and [Changelog](CHANGELOG.md).
 
-This is a conceptual research project, not a validated educational intervention or an
+This is a conceptual research project, not a validated educational intervention o
+r an
 implemented game. Contributions, criticism and independent evaluation are welcome.
 
 ## Rights
