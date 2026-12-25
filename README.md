@@ -42,3 +42,5 @@ implemented game. Contributions, criticism and independent evaluation are welcom
 ed
 with Vibe) required; no private actor may gatekeep the concepts.
 See [LICENSE](LICENSE).
+
+**If not me, who? If not today, when?**
