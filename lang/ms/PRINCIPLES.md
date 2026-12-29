@@ -1,8 +1,8 @@
 # Prinsip
 
-## Permainan ialah penilaian pendidikan
+## Permainan ialah peperiksaan
 
-Pendidikan ialah model perantara dan tidak boleh menilai dirinya sendiri. Peperiksaan mengukur pematuhan kepada format peperiksaan; permainan mengukur kecekapan dalam tindakan. Ilmu dalam permainan yang sejati tidak boleh dipalsukan: satu-satunya kemenangan yang diterima ialah langkah yang berasas.
+Tiada peperiksaan kedua. Peperiksaan mengukur pematuhan kepada format peperiksaan; permainan mengukur kecekapan dalam tindakan. Ilmu dalam permainan yang sejati tidak boleh dipalsukan: satu-satunya kemenangan yang diterima ialah langkah yang berasas. Permainan ialah peperiksaan itu sendiri — tiada apa-apa menilai pemain dari luar. Ukuran tunggal yang tinggal ialah milik pemain sendiri: penilaian kendiri.
 
 ## Gamifikasi bukan permainan (sanggahan)
 
@@ -10,11 +10,11 @@ Mata, lencana, rentetan dan papan pendahulu ialah hiasan yang mengukur keterliba
 
 ## M1 permainan: "bagaimana pelajar menang"
 
-Permainan mengekod siapa dikira dan siapa menang. Pelajar menang, bukan sistem: pengekalan, masa skrin dan tahap ialah metrik sistem, bukan milik pelajar. Papan pendahulu bukan penilaian. Penilaian mengisytiharkan lapisan nilai induknya secara terbuka dan boleh disahkan secara empirik oleh orang lain. Penerima manfaat terakhir mesti orang yang boleh diperhatikan: hidup, sihat, bermaruah.
+Permainan mengekod siapa dikira dan siapa menang. Pelajar menang, bukan sistem: pengekalan, masa skrin dan tahap ialah metrik sistem, bukan milik pelajar. Papan pendahulu bukan peperiksaan. Permainan mengisytiharkan lapisan nilai induknya secara terbuka dan boleh disahkan secara empirik oleh orang lain. Penerima manfaat terakhir mesti orang yang boleh diperhatikan: hidup, sihat, bermaruah.
 
 ## Keperluan ukuran eksplisit
 
-**Tanpa ukuran eksplisit, tiada permainan.** Permainan mesti mengisytiharkan apa yang diukur dan bagaimana: sel kecekapan (spesifikasi), ukuran sebelum/selepas, dan pengesahan luaran oleh seseorang yang mempertikaikan kriteria. Ukuran yang tidak dinyatakan sentiasa merosot kepada metrik keterlibatan — kategori komersial, bukan pendidikan. Apa yang tidak boleh dipertikaikan tidak boleh disahkan.
+**Tanpa ukuran eksplisit, tiada permainan.** Permainan mesti mengisytiharkan apa yang diukur dan bagaimana: sel kecekapan (spesifikasi), ukuran sebelum/selepas, dan pengesahan luaran oleh seseorang yang mempertikaikan kriteria. Ukuran yang tidak dinyatakan sentiasa merosot kepada metrik keterlibatan — kategori komersial, bukan pendidikan. Apa yang tidak boleh dipertikaikan tidak boleh disahkan. Ukuran ialah cermin untuk pemain, bukan gred untuk orang lain.
 
 ## Pengendalian kelesuan: ajak simpan dan berhenti
 
@@ -36,11 +36,11 @@ Sistem yang menyembunyikan ilmu daripada pengguna tidak diterima sebagai penyoko
 
 ## Permainan proksi dan penggantian ejen
 
-Penilaian mengukur tindakan, dan tindakan ada pemiliknya. Garisnya ialah "bermain bersama kawan" (kerja sama, kedua-duanya belajar) lawan "bermain menggantikan kawan" (penggantian, seorang belajar, yang lain keluar dari penilaian). Langkah contre ialah reka bentuk, bukan pemantauan: satu buku nota = seorang detektif; justifikasi mesti dalam suara pemain sendiri; kes sebelum/selepas isomorfik dalam dunia baharu mendedahkan delegasi daripada ukuran itu sendiri.
+Peperiksaan mengukur tindakan, dan tindakan ada pemiliknya. Garisnya ialah "bermain bersama kawan" (kerja sama, kedua-duanya belajar) lawan "bermain menggantikan kawan" (penggantian, seorang belajar, yang lain keluar dari peperiksaan). Langkah contre ialah reka bentuk, bukan pemantauan: satu buku nota = seorang detektif; justifikasi mesti dalam suara pemain sendiri; kes sebelum/selepas isomorfik dalam dunia baharu mendedahkan delegasi daripada ukuran itu sendiri.
 
 ## Prinsip am: daripada buku statik kepada permainan interaktif
 
-**Karya statik menceritakan; karya interaktif menguji.** Buku ialah model perantara — ia menyampaikan kefahaman kepada pembaca yang tidak boleh membalas. Permainan ialah penilaian model itu: pembaca menjadi ejen, pilihan ada akibat, dan karya mengukur dan bukannya mengajar.
+**Karya statik menceritakan; karya interaktif menguji.** Buku ialah model perantara — ia menyampaikan kefahaman kepada pembaca yang tidak boleh membalas. Permainan ialah peperiksaan model itu: pembaca menjadi ejen, pilihan ada akibat, dan karya mengukur dan bukannya mengajar.
 
 Peralihan mempunyai tiga langkah yang tidak boleh undur, mengikut turutan:
 
@@ -52,4 +52,4 @@ Peralihan mempunyai tiga langkah yang tidak boleh undur, mengikut turutan:
 
 Dan satu sempadan yang jujur: permulaan mungkin serupa. Karya yang berpaling dari buku kepada permainan tidak mengumumkan palingan itu — ia tidak memerlukan tutorial untuk format, hanya prosa yang cukup baik untuk dimasuki. Pembaca mendapati dirinya bermain tepat ketika dia sudah bermain; penemuan itu ialah peristiwa terukur yang pertama.
 
-**Langkah terdalam bukan penilaian tetapi penilaian kendiri dan pertumbuhan (pembetulan Nikolay, 2026-12-29).** Penilaian luar mengukur pemain untuk orang lain; karya interaktif sejati menjadikan *pemain* orang yang melihat, mengukur dan menghakimi: cermin menunjukkan kepadanya rangkaian pilihannya sendiri — siapa dikira baginya, bagaimana dia bertindak di bawah geseran — dan dia sendiri mengeluarkan putusan. Penilaian ialah mekanisme; penilaian kendiri ialah tujuannya. Dan tujuan penilaian kendiri ialah **pertumbuhan**: karya wujud supaya pemain keluar daripadanya lebih cekap daripada ketika masuk — mampu berkata "tidak" dan mengekalkan ikatan, mengenali M1 sendiri, memilih secara berbeza kali berikutnya. Karya interaktif yang hanya memberi gred berhenti di pertengahan jalan: terukur tanpa bertumbuh ialah kad laporan, bukan permainan.
+**Tiada penilaian di sini — permainan ialah peperiksaan, dan satu-satunya hakim ialah pemain (pembetulan Nikolay, 2026-12-29).** Tiada ukuran luar memberi pemain gred untuk orang lain: karya interaktif sejati menjadikan *pemain* orang yang melihat, mengukur dan menghakimi: cermin menunjukkan kepadanya rangkaian pilihannya sendiri — siapa dikira baginya, bagaimana dia bertindak di bawah geseran — dan dia sendiri mengeluarkan putusan. Penilaian kendiri bukan langkah terdalam antara yang lain; ia satu-satunya langkah. Dan tujuannya ialah **pertumbuhan**: karya wujud supaya pemain keluar daripadanya lebih cekap daripada ketika masuk — mampu berkata "tidak" dan mengekalkan ikatan, mengenali M1 sendiri, memilih secara berbeza kali berikutnya. Karya interaktif yang hanya memberi gred berhenti di pertengahan jalan: terukur tanpa bertumbuh ialah kad laporan, bukan permainan.
