@@ -1,8 +1,8 @@
 # Gaaɗe (Principes)
 
-## Pijirlooji nii woni peewnugol jaŋde
+## Pijirlooji nii woni jaŋde ɗon
 
-Jaŋde ko heeroyre hakkundeleyre, waawaa hoore mum ñaamde. Jaŋde ƴeewta ko nanondiral e mbaadi jaŋde ɗon; pijirlooji ƴeewta ko doole golle. Ganndal e pijirlooji goonga laawataa: heɓorde wootere ko yahdu meinndeere.
+Alaa jaŋde ɗon ɗiɗaare. Jaŋde ƴeewta ko nanondiral e mbaadi jaŋde ɗon; pijirlooji ƴeewta ko doole golle. Ganndal e pijirlooji goonga laawataa: heɓorde wootere ko yahdu meinndeere. Pijirlooji ko jaŋde ɗon ndee e hoore mum — alaa ko ƴeewtata fijirde ummoraade yaaye. Ƴeewndo heddatoo ko ngam fijirde e hoore mum: ƴeewndo hoore mum.
 
 ## «Gamification» wonaa pijirlooji (ñaawoore)
 
@@ -10,11 +10,11 @@ Toɓɓe, ceede (badges), laylaytol (streaks) e liggotooɓe dow — paɗe ɗen ƴ
 
 ## M1 pijirlooji: «no suka heɓiri»
 
-Pijirlooji winndi ko limtata, ko heɓata. Suka heɓata, wonaa njuɓɓudi: jokkitagol, waktu ekran, ŋeyɗe — ɗe ko ƴeewndo njuɓɓudi, wonaa suka. Liggotooɓe dow wonaa peewnugol. Peewnugol ina winnda tolno jibinannde mum en no feewiri, ena waawi ƴeewteede goonga e woɗɗude. Ballitotooɗo cakkitiiɗo ina jokkondir e yimɓe ena ngonti: wuurɓe, celluɓe, tedduɓe.
+Pijirlooji winndi ko limtata, ko heɓata. Suka heɓata, wonaa njuɓɓudi: jokkitagol, waktu ekran, ŋeyɗe — ɗe ko ƴeewndo njuɓɓudi, wonaa suka. Liggotooɓe dow wonaa jaŋde ɗon. Pijirlooji ina winnda tolno jibinannde mum en no feewiri, ena waawi ƴeewteede goonga e woɗɗude. Ballitotooɗo cakkitiiɗo ina jokkondir e yimɓe ena ngonti: wuurɓe, celluɓe, tedduɓe.
 
 ## Ƴeewndo hollitoore waɗaama
 
-**So tawii ƴeewndo hollitaaka, pijirlooji alaa.** Pijirlooji ina jokkere e limtude ko ɗe ƴeewtoto, e no: ŋakkeende doole (spécification), ƴeewndo ko adii/ko ɓuri, e peewnugol jaltungo e neɗɗo luulndiiɗo laawol ngol. Ƴeewndo winndaaka fof ina ɓuuɓna haa ƴeewndo nanondiral (engagement) — driige njulaagu, wonaa jaŋde. Ko waawaa luulndeede waawaa ƴeewteede.
+**So tawii ƴeewndo hollitaaka, pijirlooji alaa.** Pijirlooji ina jokkere e limtude ko ɗe ƴeewtoto, e no: ŋakkeende doole (spécification), ƴeewndo ko adii/ko ɓuri, e peewnugol jaltungo e neɗɗo luulndiiɗo laawol ngol. Ƴeewndo winndaaka fof ina ɓuuɓna haa ƴeewndo nanondiral (engagement) — driige njulaagu, wonaa jaŋde. Ko waawaa luulndeede waawaa ƴeewteede. Ƴeewndo ko ɗirlirde fijirde, wonaa naalal foɗɗude wonande goɗɗo.
 
 ## Jokkitagol giddo: naamna hisnude e dartinde
 
@@ -34,11 +34,11 @@ Njuɓɓudi uddunuki ganndal e kuutortooɗo oo, jaɓaaka wona deƴƴitoore ɗaere
 
 ## Fiyo e lomto (proxy) e lomtinande fijirde
 
-Peewnugol ƴeewta golle, e golle ina njogii jeyoowo. Keerol ngol: «fiyaade e sehil» (jokkirli, ɓe ɗiɗo njanngata) e «fiyaade lomtaade sehil» (lomtinande, goɗɗo njannga, goɗɗo ina yaltu peewnugol). Caɗeeloaji ko mahdi, wonaa reeno: defte wootere = ceerno wootere; jaɓeeje ina jokkere e haala fijirde nde e hoore mum; naamne ko adii/ko ɓuri nanondirɗe e weeyoiji kesi ina sonnaja lomtinande ummoraade e ƴeewndo ngo e hoore mum.
+Jaŋde ɗon ƴeewta golle, e golle ina njogii jeyoowo. Keerol ngol: «fiyaade e sehil» (jokkirli, ɓe ɗiɗo njanngata) e «fiyaade lomtaade sehil» (lomtinande, goɗɗo njannga, goɗɗo ina yaltu jaŋde ɗon). Caɗeeloaji ko mahdi, wonaa reeno: defte wootere = ceerno wootere; jaɓeeje ina jokkere e haala fijirde nde e hoore mum; naamne ko adii/ko ɓuri nanondirɗe e weeyoiji kesi ina sonnaja lomtinande ummoraade e ƴeewndo ngo e hoore mum.
 
 ## Gaaɗe ɓurngol: defte moƴƴe njahrata e pijirlooji jaabtorɗe
 
-**Golle moƴƴe ɗen ena kala; golle jaabtorɗe ɗen ena jarba.** Deftere ko heeroyre hakkundeleyre — ina addana faamde janngoowo jaabtataa. Pijirlooji ko peewnugol heeroyre ndee: janngoowo wona gollorde (agent), suɓre mum ina jogii batte, e golle nden ina ƴeewta wona ina janngina.
+**Golle moƴƴe ɗen ena kala; golle jaabtorɗe ɗen ena jarba.** Deftere ko heeroyre hakkundeleyre — ina addana faamde janngoowo jaabtataa. Pijirlooji ko jaŋde ɗon heeroyre ndee: janngoowo wona gollorde (agent), suɓre mum ina jogii batte, e golle nden ina ƴeewta wona ina janngina.
 
 Ƴiiteere ndee ina jogii yahɗe tati ɗe ƴettaaka ruttorde, e ndonki:
 
@@ -48,4 +48,4 @@ Peewnugol ƴeewta golle, e golle ina njogii jeyoowo. Keerol ngol: «fiyaade e se
 
 E keerol goonga wootere: puɗɗorɗe ɗe ena nanndi. Golle ɗe ummoto defte fay pijirlooji ɗe, ɗe jiltataa — ɗe paamaa wonaa manual mbaadi, ko winndo njuuteendi moƴƴere nde waawi naatireede. Janngoowo ina yiyoo ina fiya ko e nde o fiyata; goongɗitingol ngol ko tukio ƴeewteengo gadane.
 
-**Yahdu ɓurndu nduu wonaa peewnugol, ko ƴeewndo hoore mum e ɓeydaare (correction Nikolay, 2026-12-29).** Peewnugol jaltungal ina ƴeewta fijirde nde e woɗɗude; golle jaabtorɗe goonga ina waɗa *fijirde nde e hoore mum* wona ko yiyata, ƴeewtata e ñaawata: ɗirlirde ndee ina hollira muñal suɓeeje mun — ko limtata, no o gollata e padorse — o ñaawata e hoore mum. Peewnugol ko gollorde; ƴeewndo hoore mum ko faandaare. Faandaare ƴeewndo hoore mum ko **ɓeydaade**: golle nde woodi ngam fijirde nde ƴaltata ɗe, ɓuri doole naatgol mum — waawi wiyde «alaa» e reende jokkirli, anndude M1 hoore mum, suɓaade feere teemedde aroore. Golle jaabtorɗe ɗe ɗaawe tan ɗeruje, ɗe dartoto ko e laawol hakkunde: ƴeewndaaka ɓeydaare ko karallaas jaŋde, wonaa pijirlooji.
+**Ɗoo alaa peewnugol — pijirlooji ko jaŋde ɗon, ñaawoowo gooɗɗo ko fijirde nde (correction Nikolay, 2026-12-29).** Alaa ƴeewndo jaltungal ngam rokkude fijirde naalal wonande goɗɗo: golle jaabtorɗe goonga ina waɗa *fijirde nde e hoore mum* wona ko yiyata, ƴeewtata e ñaawata: ɗirlirde ndee ina hollira muñal suɓeeje mun — ko limtata, no o gollata e padorse — o ñaawata e hoore mum. Ƴeewndo hoore mum wonaa yahdu ɓurndu yaajde hakkunde yahdu goɗɗe; ko ngol goo wootere woni. Faandaare mayre ko **ɓeydaade**: golle nde woodi ngam fijirde nde ƴaltata ɗe, ɓuri doole naatgol mum — waawi wiyde «alaa» e reende jokkirli, anndude M1 hoore mum, suɓaade feere teemedde aroore. Golle jaabtorɗe ɗe ɗaawe tan ɗeruje, ɗe dartoto ko e laawol hakkunde: ƴeewndaaka ɓeydaare ko karallaas jaŋde, wonaa pijirlooji.

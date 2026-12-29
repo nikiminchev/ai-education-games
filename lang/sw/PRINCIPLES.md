@@ -1,8 +1,8 @@
 # Misingi
 
-## Mchezo ni tathmini ya elimu
+## Mchezo ni mtihani
 
-Elimu ni mfano wa kati na haiwezi kujithamini yenyewe. Mtihani unapima utii kwa muundo wa mtihani; mchezo unapima uwezo katika vitendo. Maarifa katika mchezo wa kweli hayawezi kuwa bandia: ushindi pekee unaokubalika ni hatua yenye msingi.
+Hakuna mtihani wa pili. Mtihani unapima utii kwa muundo wa mtihani; mchezo unapima uwezo katika vitendo. Maarifa katika mchezo wa kweli hayawezi kuwa bandia: ushindi pekee unaokubalika ni hatua yenye msingi. Mchezo ni mtihani wenyewe — hakuna kinachompima mchezaji kutoka nje. Kipimo pekee kinachobaki ni cha mchezaji mwenyewe: kujithamini.
 
 ## Gamification si mchezo (maukaji)
 
@@ -10,11 +10,11 @@ Pointi, beji, safi za siku na orodha za bora ni pambo linalopima ushiriki na muu
 
 ## M1 wa mchezo: "mwanafunzi anashindaje"
 
-Mchezo unakodisha nani anahesabiwa na nani anashinda. Mwanafunzi ndiye anayeshinda, si mfumo: ubakishaji, muda kwenye skrini na ngazi ni vipimo vya mfumo, si vya mwanafunzi. Orodha za bora si tathmini. Tathmini inatangaza tabaka la thamani mzazi wake waziwazi na inaweza kuthibitishwa kiempiriki na wengine. Mmanufaa wa mwisho lazima awe watu wanaoonekana: hai, wenye afya, wenye heshima.
+Mchezo unakodisha nani anahesabiwa na nani anashinda. Mwanafunzi ndiye anayeshinda, si mfumo: ubakishaji, muda kwenye skrini na ngazi ni vipimo vya mfumo, si vya mwanafunzi. Orodha za bora si mtihani. Mchezo unatangaza tabaka la thamani mzazi wake waziwazi na inaweza kuthibitishwa kiempiriki na wengine. Mmanufaa wa mwisho lazima awe watu wanaoonekana: hai, wenye afya, wenye heshima.
 
 ## Mahitaji ya kipimo cha wazi
 
-**Bila kipimo cha wazi, hakuna mchezo.** Mchezo lazima utaje anachopima na jinsi anavyopima: seli ya uwezo (maelezo), kipimo cha kabla/baada, na uthibitisho wa nje na mtu anayepinga kigezo. Kipimo kisichotajwa daima huboeledi hadi vipimo vya ushiriki — kundi la kibiashara, si la kielimu. Kisichoweza kupingwa hakiwezi kuthibitishwa.
+**Bila kipimo cha wazi, hakuna mchezo.** Mchezo lazima utaje anachopima na jinsi anavyopima: seli ya uwezo (maelezo), kipimo cha kabla/baada, na uthibitisho wa nje na mtu anayepinga kigezo. Kipimo kisichotajwa daima huboeledi hadi vipimo vya ushiriki — kundi la kibiashara, si la kielimu. Kisichoweza kupingwa hakiwezi kuthibitishwa. Kipimo ni kioo cha mchezaji, si alama kwa mtu mwingine.
 
 ## Kushughulikia uchovu: himiza kuhifadhi na kusimama
 
@@ -34,11 +34,11 @@ Mfumo uliyeficha maarifa kutoka kwa mtumiaji haupokubaliwi kama unaounga mkono k
 
 ## Kucheza kwa mbadala na kubadilisha kiumbe
 
-Tathmini inapima kitendo, na kitenda kina mmiliki. Mstari ni "kucheza na rafiki" (ushirikiano, wote wawili wanajifunza) dhidi ya "kucheza badala ya rafiki" (ubadala, mmoja anajifunza, mwingine anatoka kwenye tathmini). Pamoza za kukinga ni za muundo, si za ufuatiliaji: daftari moja = mpelelezi mmoja; maelezo lazima yawe kwa sauti ya mchezaji mwenyewe; kesi sawia za kabla/baada katika ulimwengu mpya zinafichua uhamishaji kutoka kwenye kipimo chenyewe.
+Mtihani unapima kitendo, na kitenda kina mmiliki. Mstari ni "kucheza na rafiki" (ushirikiano, wote wawili wanajifunza) dhidi ya "kucheza badala ya rafiki" (ubadala, mmoja anajifunza, mwingine anatoka kwenye mtihani). Pamoza za kukinga ni za muundo, si za ufuatiliaji: daftari moja = mpelelezi mmoja; maelezo lazima yawe kwa sauti ya mchezaji mwenyewe; kesi sawia za kabla/baada katika ulimwengu mpya zinafichua uhamishaji kutoka kwenye kipimo chenyewe.
 
 ## Kanuni ya jumla: kutoka vitabu tuli kwa michezo ya kuingiliana
 
-**Kazi tuli inasimulia; kazi ya kuingiliana inajaribu.** Kitabu ni mfano wa kati — kinapeleka uelewa kwa msomaji asiyeweza kujibu. Mchezo ni tathmini ya mfano huo: msomaji anakuwa kiumbe, chaguo lina matokeo, na kazi inapima badala ya kufundisha.
+**Kazi tuli inasimulia; kazi ya kuingiliana inajaribu.** Kitabu ni mfano wa kati — kinapeleka uelewa kwa msomaji asiyeweza kujibu. Mchezo ni mtihani wa mfano huo: msomaji anakuwa kiumbe, chaguo lina matokeo, na kazi inapima badala ya kufundisha.
 
 Mabadiliko yana hatua tatu zisizorejezekwa, kwa mpangilio:
 
@@ -48,4 +48,4 @@ Mabadiliko yana hatua tatu zisizorejezekwa, kwa mpangilio:
 
 Na mpaka mmoja wa kweli: mwanzo unaweza fanana. Kazi inayogeuka kutoka kitabu hadi mchezo haiutangazi mageuko yake — haihitaji mwongozo wa muundo, bali mtiririko mzuri wa kutosha wa kuingiliwa. Msomaji anagundua anacheza hasa alipokuwa anacheza tayari; ule ugunduzi ni tukio la kwanza lililopimwa.
 
-**Hatua ya kina zaidi si tathmini bali kujithamini na kukua (marekebisho ya Nikolay, 2026-12-29).** Tathmini ya nje inampima mchezaji kwa ajili ya mtu mwingine; kazi ya kweli ya kuingiliana inamfanya *mchezaji* ndiye anayeuona, kupima na kuhukumu: kioo kinamuonyesha mtandao wake wa chaguo zenyewe — nani anahesabiwa kwake, anavyotenda chini ya mgongano — naye mwenyewe anatoa hukumu. Tathmini ni utaratibu; kujithamini ndiye lengo. Na lengo la kujithamini ni **kukua**: kazi ipo ili mchezaji atoke nayo mwenye uwezo zaidi kuliko alivyoingia — aweze kusema "hapana" na kudumisha uhusiano, kutambua M1 wake, kuchagua tofauti mara ijayo. Kazi ya kuingiliana inayopanga tu alama imeishia njiani kati: kipimo bila kukua ni kadi ya ripoti, si mchezo.
+**Hakuna tathmini hapa — mchezo ni mtihani, na mhukumu pekee ni mchezaji (marekebisho ya Nikolay, 2026-12-29).** Hakuna kipimo cha nje kinachompa mchezaji alama kwa ajili ya mtu mwingine: kazi ya kweli ya kuingiliana inamfanya *mchezaji* ndiye anayeuona, kupima na kuhukumu: kioo kinamuonyesha mtandao wake wa chaguo zenyewe — nani anahesabiwa kwake, anavyotenda chini ya mgongano — naye mwenyewe anatoa hukumu. Kujithamini si hatua ya kina zaidi kati ya hatua nyingine; ndiyo hatua pekee. Na lengo lake ni **kukua**: kazi ipo ili mchezaji atoke nayo mwenye uwezo zaidi kuliko alivyoingia — aweze kusema "hapana" na kudumisha uhusiano, kutambua M1 wake, kuchagua tofauti mara ijayo. Kazi ya kuingiliana inayopanga tu alama imeishia njiani kati: kipimo bila kukua ni kadi ya ripoti, si mchezo.
