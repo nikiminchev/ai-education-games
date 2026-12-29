@@ -1,8 +1,8 @@
 # Printzipioak
 
-## Jolasa hezkuntzaren ebaluazioa da
+## Jolasa azterketa da
 
-Hezkuntza eredu bitarteko bat da eta ezin du bere burua epaitu. Azterketak azterketaren formatuarekiko konformitatea neurtzen du; jolasak ekintzan duen gaitasuna neurtzen du. Jolas egiaz batean ezin da ezagutza faltsutu: irabazpen bakarra mugimendu justifikatu bat da.
+Ez dago bigarren azterketarik. Azterketak azterketaren formatuarekiko konformitatea neurtzen du; jolasak ekintzan duen gaitasuna neurtzen du. Jolas egiaz batean ezin da ezagutza faltsutu: irabazpen bakarra mugimendu justifikatu bat da. Jolasa azterketa bera da — inork ez du jokalaria kanpotik neurtzen. Geratzen den neurri bakarra jokalariarena berarena da: autoebaluazioa.
 
 ## Gamifikazioa ez da jolasa (ezeztapena)
 
@@ -10,11 +10,11 @@ Puntuak, dominak, serieak eta sailkapenak formatuarekiko konpromisoa neurtzen du
 
 ## Jolasaren M1: „nola irabazten du ikasleak"
 
-Jolasak kodetzen du nor den garrantzitsua eta nor irabazten duen. Ikasleak irabazten du, ez sistemak: atxikipena, pantailako denbora eta mailak sistemaren metrikak dira, ez ikaslearenak. Sailkapenak ez dira ebaluazioak. Ebaluazio batek bere balio-geruza gurasoa modu irekian deklaratzen du eta besteek empirikoki egiaztatu dezakete. Azken onuradunak behagarri diren pertsonak izan behar dira: bizirik, osasuntsu, duintasunarekin.
+Jolasak kodetzen du nor den garrantzitsua eta nor irabazten duen. Ikasleak irabazten du, ez sistemak: atxikipena, pantailako denbora eta mailak sistemaren metrikak dira, ez ikaslearenak. Sailkapenak ez dira azterketak. Jolas batek bere balio-geruza gurasoa modu irekian deklaratzen du eta besteek empirikoki egiaztatu dezakete. Azken onuradunak behagarri diren pertsonak izan behar dira: bizirik, osasuntsu, duintasunarekin.
 
 ## Neurri esplizituaren betebeharra
 
-**Neurri espliziturik gabe ez dago jolasik.** Jolas batek zer neurtzen duen eta nola deklaratu behar du: gaitasun-gelaxka (zehaztapena), aurre/osteko neurketa eta norbaiten kanpoko egiaztapena, irizpia eztabaidatzen duenarena. Deklaratu gabeko neurria beti degradatzen da konpromiso-metriketara — kategoria komertzialera, ez hezkuntzakora. Ezin dena eztabaidatu, ezin da egiaztatu.
+**Neurri espliziturik gabe ez dago jolasik.** Jolas batek zer neurtzen duen eta nola deklaratu behar du: gaitasun-gelaxka (zehaztapena), aurre/osteko neurketa eta norbaiten kanpoko egiaztapena, irizpia eztabaidatzen duenarena. Deklaratu gabeko neurria beti degradatzen da konpromiso-metriketara — kategoria komertzialera, ez hezkuntzakora. Ezin dena eztabaidatu, ezin da egiaztatu. Neurria jokalariarentzako ispilua da, ez besteren bateko notarik.
 
 ## Nekearen kudeaketa: gordetzera eta gelditzera gonbidatzea
 
@@ -34,11 +34,11 @@ Erabiltzaileari ezagutza ezkutatu dion sistema ez da onartzen estandar hau soste
 
 ## Ordezko jolasaren eta agente-ordezkapenaren auzia
 
-Ebaluazioak ekintza neurtzen du, eta ekintzak eramaile bat du. Muga: „lagun batekin jolastea" (elkarlana, biak ikasten) ala „lagun baten ordez jolastea" (ordezkapena: batek ikasten du, besteak ebaluaziotik irteten da). Kontraneurriak diseinua dira, ez zaintza: koaderno bat = detektibe bat; justifikazioak jokalariaren ahots propioarekin egin behar dira; aurre/osteko kasu isomorfoak mundu berrietan agertarazten dute delegazioa neurtzetik beretik.
+Azterketak ekintza neurtzen du, eta ekintzak eramaile bat du. Muga: „lagun batekin jolastea" (elkarlana, biak ikasten) ala „lagun baten ordez jolastea" (ordezkapena: batek ikasten du, besteak azterketatik irteten da). Kontraneurriak diseinua dira, ez zaintza: koaderno bat = detektibe bat; justifikazioak jokalariaren ahots propioarekin egin behar dira; aurre/osteko kasu isomorfoak mundu berrietan agertarazten dute delegazioa neurtzetik beretik.
 
 ## Printzipio orokorra: liburu estatikoetatik jolas interaktiboetara
 
-**Lan estatiko batek kontatzen du; lan interaktibo batek probatzen du.** Liburua eredu bitartekoa da — erantzun ezin duen irakurle bati ulermena helarazten dio. Jolasa eredu horren ebaluazioa da: irakurlea agente bihurtzen da, aukerak ondorioak ditu, eta lanak irakatsi ordez neurtzen du.
+**Lan estatiko batek kontatzen du; lan interaktibo batek probatzen du.** Liburua eredu bitartekoa da — erantzun ezin duen irakurle bati ulermena helarazten dio. Jolasa eredu horren azterketa da: irakurlea agente bihurtzen da, aukerak ondorioak ditu, eta lanak irakatsi ordez neurtzen du.
 
 Trantsizioak hiru mugimendu itzulezin ditu, hurrenkera hauetan:
 
@@ -48,4 +48,4 @@ Trantsizioak hiru mugimendu itzulezin ditu, hurrenkera hauetan:
 
 Eta muga zintzo bat: hastapenak antzekoak izan daitezke. Liburutik jolasera biratzen duen lanak ez du biraketa iragartzen — ez du formatuaren tutorialik behar, barruan sartzeko nahiko ona den prosa baizik. Irakurlea jokatzen ari dela ohartzen da jada jokatzen ari denean bertan; konturatzе hori neurtutako lehen gertaera da.
 
-**Mugimendu sakonena ez da ebaluazioa, baizik autoebaluazioa eta hazkundea (Nikolayren zuzenketa, 2026-12-29).** Kanpoko ebaluazio batek jokalaria neurtzen du norbaiten bestearentzat; lan interaktibo egiaz batek jokalaria bera bihurtzen du ikusten duena, neurtzen duena eta epaitzen duena: ispiluak bere aukera-sarea erakusten dio — nor den berarentzat garrantzitsua, nola jokatzen duen marruskaduran — eta berak ematen du epaia. Ebaluazioa mekanismoa da; autoebaluazioa helburua. Eta autoebaluazioaren xedea **hazkundea** da: lana existitzen da jokalaria bertatik sartu baino gaiago aterako dela — „ez" esan eta lotura mantentzeko gai, bere M1a ezagutzeko, hurrengoan bestela aukeratzeko. Notak besterik ematen dituen lan interaktiboak erdibidean gelditu da: neurtua hazirik gabe noten txostena da, ez jolasa.
+**Hemen ez dago ebaluaziorik — jolasa azterketa da, eta epaile bakarra jokalaria da (Nikolayren zuzenketa, 2026-12-29).** Kanpoko neurri batek ez dio jokalariari notarik jartzen beste norbaitentzat: lan interaktibo egiaz batek jokalaria bera bihurtzen du ikusten duena, neurtzen duena eta epaitzen duena: ispiluak bere aukera-sarea erakusten dio — nor den berarentzat garrantzitsua, nola jokatzen duen marruskaduran — eta berak ematen du epaia. Autoebaluazioa ez da mugimendu sakonena besteen artean; mugimendu bakarra da. Eta haren xedea **hazkundea** da: lana existitzen da jokalaria bertatik sartu baino gaiago aterako dela — „ez" esan eta lotura mantentzeko gai, bere M1a ezagutzeko, hurrengoan bestela aukeratzeko. Notak besterik ematen dituen lan interaktiboak erdibidean gelditu da: neurtua hazirik gabe noten txostena da, ez jolasa.

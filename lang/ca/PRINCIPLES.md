@@ -1,8 +1,8 @@
 # Principis
 
-## El joc és l'avaluació de l'educació
+## El joc és l'examen
 
-L'educació és un model intermedi i no pot jutjar-se a si mateixa. L'examen mesura conformitat amb el format de l'examen; el joc mesura competència en acció. En un joc veritable el coneixement no es pot falsificar: l'única victòria és una jugada justificada.
+No hi ha un segon examen. L'examen mesura conformitat amb el format de l'examen; el joc mesura competència en acció. En un joc veritable el coneixement no es pot falsificar: l'única victòria és una jugada justificada. El joc és l'examen mateix — res no evalua el jugador des de fora. L'única mesura que queda és la del propi jugador: l'autoavaluació.
 
 ## La ludificació no és un joc (refutació)
 
@@ -10,11 +10,11 @@ Punts, insígnies, ratlles i classificacions són decoració que mesura la impli
 
 ## L'M1 del joc: «com guanya l'estudiant»
 
-Un joc codifica qui compta i qui guanya. Guanya l'estudiant, no el sistema: retenció, temps de pantalla i nivells són mètriques del sistema, no de l'estudiant. Les classificacions no són avaluacions. Una avaluació declara obertament la seva capa de valors mare i és empíricament verificable per altres. El beneficiari final han de ser persones observables: vives, sanes, amb dignitat.
+Un joc codifica qui compta i qui guanya. Guanya l'estudiant, no el sistema: retenció, temps de pantalla i nivells són mètriques del sistema, no de l'estudiant. Les classificacions no són exàmens. Un joc declara obertament la seva capa de valors mare i és empíricament verificable per altres. El beneficiari final han de ser persones observables: vives, sanes, amb dignitat.
 
 ## El requisit de mesura explícita
 
-**Sense mesura explícita no hi ha joc.** Un joc ha de declarar què mesura i com: la cel·la de competència (especificació), la mesura abans/després i la verificació externa per algú que disputa el criteri. Una mesura no declarada sempre degenera en mètriques d'implicació — la categoria comercial, no l'educativa. El que no es pot disputar no es pot verificar.
+**Sense mesura explícita no hi ha joc.** Un joc ha de declarar què mesura i com: la cel·la de competència (especificació), la mesura abans/després i la verificació externa per algú que disputa el criteri. Una mesura no declarada sempre degenera en mètriques d'implicació — la categoria comercial, no l'educativa. El que no es pot disputar no es pot verificar. La mesura és un mirall per al jugador, no una nota per a algú altre.
 
 ## Gestió de la fatiga: convidar a desar i aturar-se
 
@@ -34,11 +34,11 @@ Un sistema que ha ocultat coneixement a l'usuari no s'accepta com a sostenedor d
 
 ## Joc per procuració i substitució de l'agent
 
-L'avaluació mesura l'acció, i l'acció té un portador. La línia: «jugar amb un amic» (cooperació, tots dos aprenen) contra «jugar en lloc d'un amic» (substitució: un aprèn, l'altre surt de l'avaluació). Les contramesures són disseny, no vigilància: un quadern = un detectiu; les justificacions han de ser amb la veu del mateix jugador; casos abans/després isomorfs en mons nous exposen la delegació des de la mateixa mesura.
+L'examen mesura l'acció, i l'acció té un portador. La línia: «jugar amb un amic» (cooperació, tots dos aprenen) contra «jugar en lloc d'un amic» (substitució: un aprèn, l'altre surt de l'examen). Les contramesures són disseny, no vigilància: un quadern = un detectiu; les justificacions han de ser amb la veu del mateix jugador; casos abans/després isomorfs en mons nous exposen la delegació des de la mateixa mesura.
 
 ## El principi general: de llibres estàtics a jocs interactius
 
-**Una obra estàtica narra; una obra interactiva posa a prova.** El llibre és un model intermedi — lliura comprensió a un lector que no pot respondre. El joc és l'avaluació d'aquell model: el lector esdevé agent, l'opció té conseqüències, i l'obra mesura en lloc d'ensenyar.
+**Una obra estàtica narra; una obra interactiva posa a prova.** El llibre és un model intermedi — lliura comprensió a un lector que no pot respondre. El joc és l'examen d'aquell model: el lector esdevé agent, l'opció té conseqüències, i l'obra mesura en lloc d'ensenyar.
 
 La transició té tres moviments irreversibles, en ordre:
 
@@ -48,4 +48,4 @@ La transició té tres moviments irreversibles, en ordre:
 
 I un límit honest: els començaments es poden assemblar. Una obra que gira de llibre a joc no anuncia el gir — no necessita un tutorial per al format, només prosa prou bona per entrar-hi. El lector descobreix que juga justament quan ja hi és jugant; aquest descobriment és el primer esdeveniment mesurat.
 
-**El moviment més profund no és l'avaluació sinó l'autoavaluació i el creixement (correcció de Nikolay, 2026-12-29).** Una avaluació externa mesura el jugador per a algú altre; una obra interactiva veritable fa del mateix jugador qui veu, mesura i jutja: el mirall li mostra la seva pròpia xarxa d'opcions — qui compta per a ell, com actua sota fricció — i ell mateix dicta el veredicte. L'avaluació és el mecanisme; l'autoavaluació és el sentit. I el propòsit de l'autoavaluació és el **creixement**: l'obra existeix perquè el jugador en surti més capaç del que hi ha entrat — capaç de dir «no» i mantenir el vincle, de reconèixer el seu propi M1, d'elegir diferent la pròxima vegada. Una obra interactiva que només qualifica s'ha aturat a mig camí: mesurat sense crescut és un butlletí de notes, no un joc.
+**Aquí no hi ha avaluació — el joc és l'examen, i l'únic jutge és el jugador (correcció de Nikolay, 2026-12-29).** Cap mesura externa no posa una nota al jugador per a algú altre: una obra interactiva veritable fa del mateix jugador qui veu, mesura i jutja: el mirall li mostra la seva pròpia xarxa d'opcions — qui compta per a ell, com actua sota fricció — i ell mateix dicta el veredicte. L'autoavaluació no és el moviment més profund entre d'altres; és l'únic moviment. I el seu propòsit és el **creixement**: l'obra existeix perquè el jugador en surti més capaç del que hi ha entrat — capaç de dir «no» i mantenir el vincle, de reconèixer el seu propi M1, d'elegir diferent la pròxima vegada. Una obra interactiva que només qualifica s'ha aturat a mig camí: mesurat sense crescut és un butlletí de notes, no un joc.
