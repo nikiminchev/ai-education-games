@@ -1,69 +1,3 @@
-Skip to content 
-
- 
-
- 
-
-
-
- You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert 
-
- 
-
-/
-
-# PRINCIPLES.md
-
-Copy path
-
-More file actions
-
-More file actions
-
-## Latest commit
-
-nikiminchev
-
-ce cleanup: mixed-script drafting artifacts
-
-Dec 29, 2026
-
-0a0e39f · Dec 29, 2026
-
-## History
-
-History
-
-Open commit details
-
-History
-
-54 lines (28 loc) · 9.17 KB
-
-/
-
-# PRINCIPLES.md
-
-Copy path
-
-## File metadata and controls
-
-*
-*
-*   
-
-54 lines (28 loc) · 9.17 KB
-
-Raw
-
-Copy raw file
-
-Download raw file
-
-Outline
-
-Edit and raw actions
-
 # Принципаш
 
 ## Ловзар — Ӏилманан маххадар (оценка)
@@ -119,9 +53,3 @@ Edit and raw actions
 А цхьа баккълонан дозалла: хьалхара хӀумаш тайп-тайпана хила тарлуш ду. Жайнехара ловзаршка дӀаверзаш произведени дӀаверзар дӀахьедош дац — цунна форматана туториал оьшу дац, кхочуьйттура а, яхъяц а проза бен. Кхиорхо ша ловзуш хилар ша ловзуш хиларца билгалдо; и хеттар — хьалхара билгалдина хилам бу.
 
 **Дуккхачехь гӀордина болх — маххадар дац, шен маххадар а, кхиар а ду (Nikolay нийсадар, 2026-12-29).** Арахьара маххадар ловзархо важиганна билгалбо; баккълонан интерактив произведено *ловзархо* ша тергадо, маххадо, суьдхо вериг во: зеркало цунна шен хӀоттаран маша гойтуш — мила шена ларош ву, чӀогӀаллехь муха лела а — суьдхо ша бо. Маххадар — механизм ю; шен маххадар — Ӏалашо ю. Шен маххадаран Ӏалашо — **кхиар** ду: произведени ловзархочун чуваьллачул хьуьналле арайовлар да зӀене — "дац" олуш а, дозулла лардош а, шен M1 бийцош а, рогӀерчу дӀа кхиочу хӀоттар кхажлуш а. Гралаьшна интерактив произведени юккъе цӀе баьлла сацало: билгалдина, амма ца кхиъна — сертификат ду, ловзар дац.
-
- 
-
- 
-
- You can’t perform that action at this time.

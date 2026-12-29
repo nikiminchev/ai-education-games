@@ -1,69 +1,3 @@
-Skip to content 
-
- 
-
- 
-
-
-
- You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert 
-
- 
-
-/
-
-# PRINCIPLES.md
-
-Copy path
-
-More file actions
-
-More file actions
-
-## Latest commit
-
-nikiminchev
-
-PRINCIPLES translations, tranche 29 (Russia: Tatar, Chechen): tt, ce
-
-Dec 29, 2026
-
-e9239a3 · Dec 29, 2026
-
-## History
-
-History
-
-Open commit details
-
-History
-
-51 lines (28 loc) · 8.5 KB
-
-/
-
-# PRINCIPLES.md
-
-Copy path
-
-## File metadata and controls
-
-*
-*
-*   
-
-51 lines (28 loc) · 8.5 KB
-
-Raw
-
-Copy raw file
-
-Download raw file
-
-Outline
-
-Edit and raw actions
-
 # Принциплар
 
 ## Уен — белемнең бәясе (эвалюациясе)
@@ -115,9 +49,3 @@ Edit and raw actions
 Һәм бер намуслы чик: башланулар охшаш булырга мөмкин. Китаптан уенга борылучы әсәр борылышны игълан итми — формат өчен өйрәткеч кирәк түгел, керерлек җитәрлек яхшы проза гына кирәк. Укучы инде уеннап торганда гына уеннап торуын ача; шул ачу — беренче үлчәнгән вакыйга.
 
 **Иң тирән йөрү — бәя түгел, үз-үзеңне бәяләү һәм үсү (Nikolay төзәтмәсе, 2026-12-29).** Тышкы бәя уенчыны башка берсөне көченә үлчи; чын интерактив әсәр *уенчыны* күрүче, үлчәүче һәм хөкем итүче итә: көзге аңа үз сайлаулар челтәрен күрсәтә — аңа кем санала, ышкылыш астында ничек гамәл кыла — һәм хөкемне үзе чыгара. Бәя — механизм; үз-үзеңне бәяләү — максат. Үз-үзеңне бәяләү максаты — **үсү**: әсәр уенчы кергәннән остарак булып чыгысын өчен яши — "юк" дия алуы һәм бәйләнешне саклавы, үз M1-ен тануы, киләсе тапкыр башкача сайлавы өчен. Зинһар, гади билге куючы интерактив әсәр юл уртасында туктаган: үлчәнгән, ләкин үсмәгән — ул аттестат, уен түгел.
-
- 
-
- 
-
- You can’t perform that action at this time.
