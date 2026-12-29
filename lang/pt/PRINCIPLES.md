@@ -1,8 +1,8 @@
 # Princípios
 
-## O jogo é a avaliação da educação
+## O jogo é o exame
 
-A educação é um modelo intermédio e não pode julgar-se a si mesma. O exame mede a conformidade com o formato do exame; o jogo mede a competência em ação. Num jogo verdadeiro o conhecimento é infalsificável: a única vitória é uma jogada justificada.
+Não há um segundo exame. O exame mede a conformidade com o formato do exame; o jogo mede a competência em ação. Num jogo verdadeiro o conhecimento é infalsificável: a única vitória é uma jogada justificada. O jogo é o próprio exame — nada avalia o jogador de fora. A única medida que resta é a do próprio jogador: a autoavaliação.
 
 ## A gamificação não é um jogo (refutação)
 
@@ -10,11 +10,11 @@ Pontos, emblemas, sequências e classificações são decoração que mede o env
 
 ## O M1 do jogo: «como é que o aluno ganha»
 
-Um jogo codifica quem conta e quem ganha. Ganha o aluno, não o sistema: a retenção, o tempo de ecrã e os níveis são métricas do sistema, não do aluno. As classificações não são avaliações. Uma avaliação declara abertamente a sua camada de valores-mãe e é empiricamente verificável por outros. O beneficiário final têm de ser pessoas observáveis: vivas, saudáveis, com dignidade.
+Um jogo codifica quem conta e quem ganha. Ganha o aluno, não o sistema: a retenção, o tempo de ecrã e os níveis são métricas do sistema, não do aluno. As classificações não são exames. Um jogo declara abertamente a sua camada de valores-mãe e é empiricamente verificável por outros. O beneficiário final têm de ser pessoas observáveis: vivas, saudáveis, com dignidade.
 
 ## O requisito de uma medida explícita
 
-**Sem uma medida explícita, não há jogo.** Um jogo tem de declarar o que mede e como: a célula de competência (especificação), a medição pré/pós e a verificação externa por alguém que dispute o critério. Uma medida não declarada degenera sempre em métricas de envolvimento — a categoria comercial, não a educativa. O que não pode ser disputado não pode ser verificado.
+**Sem uma medida explícita, não há jogo.** Um jogo tem de declarar o que mede e como: a célula de competência (especificação), a medição pré/pós e a verificação externa por alguém que dispute o critério. Uma medida não declarada degenera sempre em métricas de envolvimento — a categoria comercial, não a educativa. O que não pode ser disputado não pode ser verificado. A medida é um espelho para o jogador, não uma nota para outrem.
 
 ## Gestão da fadiga: convidar a guardar e parar
 
@@ -34,11 +34,11 @@ Um sistema que ocultou conhecimento ao utilizador não é aceite como conforme a
 
 ## Jogo por procuração e substituição do agente
 
-A avaliação mede a ação, e a ação tem um portador. A linha: «jogar com um amigo» (cooperação, ambos aprendem) contra «jogar em vez de um amigo» (substituição: um aprende, o outro sai da avaliação). As contramedidas são design, não vigilância: um caderno = um detective; as justificações têm de ser na voz do próprio jogador; casos pré/pós isomórficos em mundos novos expõem a delegação a partir da própria medição.
+O exame mede a ação, e a ação tem um portador. A linha: «jogar com um amigo» (cooperação, ambos aprendem) contra «jogar em vez de um amigo» (substituição: um aprende, o outro sai do exame). As contramedidas são design, não vigilância: um caderno = um detective; as justificações têm de ser na voz do próprio jogador; casos pré/pós isomórficos em mundos novos expõem a delegação a partir da própria medição.
 
 ## O princípio geral: de livros estáticos a jogos interativos
 
-**Uma obra estática narra; uma obra interativa testa.** O livro é um modelo intermédio — entrega compreensão a um leitor que não pode responder. O jogo é a avaliação desse modelo: o leitor torna-se agente, a escolha tem consequências, e a obra mede em vez de ensinar.
+**Uma obra estática narra; uma obra interativa testa.** O livro é um modelo intermédio — entrega compreensão a um leitor que não pode responder. O jogo é o exame desse modelo: o leitor torna-se agente, a escolha tem consequências, e a obra mede em vez de ensinar.
 
 A transição tem três movimentos irreversíveis, por ordem:
 
@@ -48,4 +48,4 @@ A transição tem três movimentos irreversíveis, por ordem:
 
 E uma fronteira honesta: os começos podem assemelhar-se. Uma obra que vira de livro para jogo não anuncia a viragem — não precisa de um tutorial para o formato, apenas de prosa boa o suficiente para nela entrar. O leitor descobre que está a jogar exatamente quando já está a jogar; essa descoberta é o primeiro evento medido.
 
-**O movimento mais profundo não é a avaliação, mas a autoavaliação e o crescimento (correção de Nikolay, 2026-12-29).** Uma avaliação externa mede o jogador para outrem; uma verdadeira obra interativa faz do próprio jogador quem vê, mede e julga: o espelho mostra-lhe a sua própria rede de escolhas — quem conta para ele, como age sob fricção — e ele próprio profere o veredicto. A avaliação é o mecanismo; a autoavaliação é o sentido. E o propósito da autoavaliação é o **crescimento**: a obra existe para que o jogador dela saia mais capaz do que entrou — capaz de dizer «não» e manter o vínculo, reconhecer o seu próprio M1, escolher diferente da próxima vez. Uma obra interativa que apenas classifica parou a meio: medido sem crescido é uma pauta, não um jogo.
+**Aqui não há avaliação — o jogo é o exame, e o único juiz é o jogador (correção de Nikolay, 2026-12-29).** Nenhuma medida externa classifica o jogador para outrem: uma verdadeira obra interativa faz do próprio jogador quem vê, mede e julga — o espelho mostra-lhe a sua própria rede de escolhas, quem conta para ele, como age sob fricção — e ele próprio profere o veredicto. A autoavaliação não é o movimento mais profundo entre outros; é o único movimento. E o seu propósito é o **crescimento**: a obra existe para que o jogador dela saia mais capaz do que entrou — capaz de dizer «não» e manter o vínculo, reconhecer o seu próprio M1, escolher diferente da próxima vez. Uma obra interativa que apenas classifica parou a meio: medido sem crescido é uma pauta, não um jogo.

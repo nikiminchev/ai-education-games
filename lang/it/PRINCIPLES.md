@@ -1,8 +1,8 @@
 # Principi
 
-## Il gioco è la valutazione dell'educazione
+## Il gioco è l'esame
 
-L'educazione è un modello intermedio e non può giudicare se stessa. L'esame misura la conformità al formato dell'esame; il gioco misura la competenza in azione. In un vero gioco la conoscenza è infalsificabile: l'unica vittoria è una mossa giustificata.
+Non c'è un secondo esame. L'esame misura la conformità al formato dell'esame; il gioco misura la competenza in azione. In un vero gioco la conoscenza è infalsificabile: l'unica vittoria è una mossa giustificata. Il gioco è l'esame stesso — nulla valuta il giocatore dall'esterno. L'unica misura che rimane è quella del giocatore stesso: l'autovalutazione.
 
 ## La gamification non è un gioco (confutazione)
 
@@ -10,11 +10,11 @@ Punti, badge, serie e classifiche sono decorazione che misura il coinvolgimento 
 
 ## L'M1 del gioco: «come vince lo studente»
 
-Un gioco codifica chi conta e chi vince. Vince lo studente, non il sistema: ritenzione, tempo sullo schermo e livelli sono le metriche del sistema, non dello studente. Le classifiche non sono valutazioni. Una valutazione dichiara apertamente il proprio strato di valori genitori ed è empiricamente verificabile da altri. Il beneficiario finale deve essere costituito da persone osservabili: vive, sane, con dignità.
+Un gioco codifica chi conta e chi vince. Vince lo studente, non il sistema: ritenzione, tempo sullo schermo e livelli sono le metriche del sistema, non dello studente. Le classifiche non sono esami. Un gioco dichiara apertamente il proprio strato di valori genitori ed è empiricamente verificabile da altri. Il beneficiario finale deve essere costituito da persone osservabili: vive, sane, con dignità.
 
 ## Il requisito di una misura esplicita
 
-**Senza una misura esplicita non c'è gioco.** Un gioco deve dichiarare cosa misura e come: la cellula di competenza (specifica), la misurazione pre/post e la verifica esterna da parte di qualcuno che contesta il criterio. Una misura non dichiarata degenera sempre in metriche di coinvolgimento — la categoria commerciale, non educativa. Ciò che non può essere contestato non può essere verificato.
+**Senza una misura esplicita non c'è gioco.** Un gioco deve dichiarare cosa misura e come: la cellula di competenza (specifica), la misurazione pre/post e la verifica esterna da parte di qualcuno che contesta il criterio. Una misura non dichiarata degenera sempre in metriche di coinvolgimento — la categoria commerciale, non educativa. Ciò che non può essere contestato non può essere verificato. La misura è uno specchio per il giocatore, non un voto per qualcun altro.
 
 ## Gestione della fatica: invitare a salvare e fermarsi
 
@@ -34,11 +34,11 @@ Un sistema che ha occultato conoscenza all'utente non è accettato come conforme
 
 ## Gioco per procura e sostituzione dell'agente
 
-La valutazione misura l'azione, e l'azione ha un titolare. La linea: «giocare con un amico» (cooperazione, entrambi imparano) contro «giocare al posto di un amico» (sostituzione: uno impara, l'altro esce dalla valutazione). Le contromisure sono design, non sorveglianza: un quaderno = un detective; le giustificazioni devono essere nella voce del giocatore stesso; casi pre/post isomorfi in nuovi mondi espongono la delega dalla misurazione stessa.
+L'esame misura l'azione, e l'azione ha un titolare. La linea: «giocare con un amico» (cooperazione, entrambi imparano) contro «giocare al posto di un amico» (sostituzione: uno impara, l'altro esce dall'esame). Le contromisure sono design, non sorveglianza: un quaderno = un detective; le giustificazioni devono essere nella voce del giocatore stesso; casi pre/post isomorfi in nuovi mondi espongono la delega dalla misurazione stessa.
 
 ## Il principio generale: dai libri statici ai giochi interattivi
 
-**Un'opera statica racconta; un'opera interattiva mette alla prova.** Il libro è un modello intermedio — consegna comprensione a un lettore che non può rispondere. Il gioco è la valutazione di quel modello: il lettore diventa agente, la scelta ha conseguenze, e l'opera misura invece di insegnare.
+**Un'opera statica racconta; un'opera interattiva mette alla prova.** Il libro è un modello intermedio — consegna comprensione a un lettore che non può rispondere. Il gioco è l'esame di quel modello: il lettore diventa agente, la scelta ha conseguenze, e l'opera misura invece di insegnare.
 
 La transizione ha tre mosse irreversibili, in ordine:
 
@@ -48,4 +48,4 @@ La transizione ha tre mosse irreversibili, in ordine:
 
 E un confine onesto: gli inizi possono assomigliarsi. Un'opera che svolta dal libro al gioco non annuncia la svolta — non ha bisogno di un tutorial per il formato, solo di una prosa abbastanza buona da entrarci. Il lettore scopre di stare giocando esattamente quando sta già giocando; quella scoperta è il primo evento misurato.
 
-**La mossa più profonda non è la valutazione ma l'autovalutazione e la crescita (correzione di Nikolay, 2026-12-29).** Una valutazione esterna misura il giocatore per qualcun altro; una vera opera interattiva fa del giocatore stesso chi vede, misura e giudica: lo specchio gli mostra la propria rete di scelte — chi conta per lui, come agisce sotto attrito — e lui stesso emette il verdetto. La valutazione è il meccanismo; l'autovalutazione è il senso. E lo scopo dell'autovalutazione è la **crescita**: l'opera esiste perché il giocatore ne esca più capace di quando vi è entrato — capace di dire «no» e mantenere il legame, riconoscere il proprio M1, scegliere diversamente la prossima volta. Un'opera interattiva che si limita a dare voti si è fermata a metà: misurato senza cresciuto è una pagella, non un gioco.
+**Qui non c'è valutazione — il gioco è l'esame, e l'unico giudice è il giocatore (correzione di Nikolay, 2026-12-29).** Nessuna misura esterna dà voti al giocatore per qualcun altro: una vera opera interattiva fa del giocatore stesso chi vede, misura e giudica — lo specchio gli mostra la propria rete di scelte, chi conta per lui, come agisce sotto attrito — e lui stesso emette il verdetto. L'autovalutazione non è la mossa più profonda tra le altre; è l'unica mossa. E il suo scopo è la **crescita**: l'opera esiste perché il giocatore ne esca più capace di quando vi è entrato — capace di dire «no» e mantenere il legame, riconoscere il proprio M1, scegliere diversamente la prossima volta. Un'opera interattiva che si limita a dare voti si è fermata a metà: misurato senza cresciuto è una pagella, non un gioco.
