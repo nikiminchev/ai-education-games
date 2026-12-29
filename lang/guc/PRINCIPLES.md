@@ -1,8 +1,8 @@
 # Akua'ipa süpüla pülaa (Principles)
 
-## Pülaa shia a'yatawaa juyapü o'tüjaa
+## Pülaa shia examen
 
-A'yatawaa shia wane akua'ipa supüshü, nojotsü nüchekü nümaa nükanain. Examen o'tüjüsuu examen akua'ipa; pülaa o'tüjüsuu wayuu a'yatawaa su'tujaaka. A'yatawaa sulu'u wane chira pülaa nojotsü anasü main: ekiirowaa sutuma wane anashikai lupa'a.
+Nojotsü piamainshi examen. Examen o'tüjüsuu examen akua'ipa; pülaa o'tüjüsuu wayuu a'yatawaa su'tujaaka. A'yatawaa sulu'u wane chira pülaa nojotsü anasü main: ekiirowaa sutuma wane anashikai lupa'a. Pülaa shia kajamuin examen – nojotsü kasa eekai o'tüjüin wayuu eekai ojunüin süpüla. O'tüjaa eekai jashin shia wayuu eekai o'unüin ma'in: o'tüjaa nümaa nükanain.
 
 ## Gamificación nojotsü pülaa (sütüjaa)
 
@@ -10,11 +10,11 @@ Püntü, walirü, jee "leaderboard" achuntüsuu süpüla o'tüjaa wayuu eekai o'
 
 ## M1 pülaa: "jamü wayuu atamaa juyapü"
 
-Pülaa achekü wayuu jee jamü wachekü atamaa. Wayuu atamaa juyapü, nojotsü süpüla sistema: "retención", jee "nivel" achekü sistema, nojotsü wayuu a'yatawaa. "Leaderboard" nojotsü o'tüjaa. Wane o'tüjaa achekü wayuu ee mariyataa jee maima ee kalüin jee ma'in sünüiki. Ee nümüin wayuu ee juyapü-lee.
+Pülaa achekü wayuu jee jamü wachekü atamaa. Wayuu atamaa juyapü, nojotsü süpüla sistema: "retención", jee "nivel" achekü sistema, nojotsü wayuu a'yatawaa. "Leaderboard" nojotsü examen. Wane pülaa achekü wayuu ee mariyataa jee maima ee kalüin jee ma'in sünüiki. Ee nümüin wayuu ee juyapü-lee.
 
 ## O'tüjaa akua'ipa
 
-**Jopejee o'tüjaa akua'ipa, nojotsü wane pülaa.** Pülaa achekü atamaa jamü eekai o'tüjaa: "competencia celda" (especificación), "pre/post" o'tüjaa, jee wayuu eekai ma'in atüjaa akua'ipa süpüla o'tüjaa. Nojotsü atamaa o'tüjaa eekai o'unüin "engagement" ma'in – wane comercial akua'ipa, nojotsü a'yatawaa.
+**Jopejee o'tüjaa akua'ipa, nojotsü wane pülaa.** Pülaa achekü atamaa jamü eekai o'tüjaa: "competencia celda" (especificación), "pre/post" o'tüjaa, jee wayuu eekai ma'in atüjaa akua'ipa süpüla o'tüjaa. Nojotsü atamaa o'tüjaa eekai o'unüin "engagement" ma'in – wane comercial akua'ipa, nojotsü a'yatawaa. O'tüjaa shia espejo süpüla wayuu eekai ojunüin, nojotsü nota süpüla wane.
 
 ## Kojutüjaa süpüla "fatigue": atamaa jee o'unüin
 
@@ -34,11 +34,11 @@ Sistema eekai e'iraain a'yatawaa wayuu sulu'u, nojotsü asha'ai aka proyectu aku
 
 ## Proxy pülaa jee wayuu ojunüin
 
-O'tüjaa achekü lupa'a jee lupa'aa ee wayuu. Jamü: "pülaa eekai nümüin wayuu" (jee eküülü, piamashii eküülü) jee "pülaa eekai wayuu ojunüin" (wane eküülü, wayuu eekai ojunüin o'tüjaa sulu'u). Ejekü: wane cuaderno = wane detective; atamaa wayuu eekai ma'in nümüin pülaa; jee "pre/post" kasa sulu'u yaaka juyakalü o'tüjüsuu.
+Examen achekü lupa'a jee lupa'aa ee wayuu. Jamü: "pülaa eekai nümüin wayuu" (jee eküülü, piamashii eküülü) jee "pülaa eekai wayuu ojunüin" (wane eküülü, wayuu eekai ojunüin examen sulu'u). Ejekü: wane cuaderno = wane detective; atamaa wayuu eekai ma'in nümüin pülaa; jee "pre/post" kasa sulu'u yaaka juyakalü o'tüjüsuu.
 
 ## Akua'ipa ma'in: süpüla joutüin ka'i jee pülaa eekai ma'in ojunüin
 
-**Wane ka'i akua'ipa atamaa jee e'iraain; wane eekai ma'in ojunüin o'tüjüsuu.** Wane joutüin ka'i shia wane akua'ipa: e'irüü wayuu eekai nojotsü nümaa atamaa. Pülaa shia aka o'tüjaa: wayuu eekai ojunüin wane eekai ma'in lupa'a, jee aka akua'ipa eekai o'tüjüsuu.
+**Wane ka'i akua'ipa atamaa jee e'iraain; wane eekai ma'in ojunüin o'tüjüsuu.** Wane joutüin ka'i shia wane akua'ipa: e'irüü wayuu eekai nojotsü nümaa atamaa. Pülaa shia aka examen: wayuu eekai ojunüin wane eekai ma'in lupa'a, jee aka akua'ipa eekai o'tüjüsuu.
 
 Tres kasa eekai ojunüin ma'in, jepira:
 
@@ -48,4 +48,4 @@ Tres kasa eekai ojunüin ma'in, jepira:
 
 Jee wane anashikai kasa: pülaa eekai ojunüin jee ka'i eküülü pülaa nojotsü atamaa; nojotsü wanaa süpüla tutorial, jee wane anashikai prose. Wayuu eekai ojotsü sulu'u pülaa, eekai ojotsü sulu'u pülaa; chira junuja shia süka'a o'tüjaa.
 
-**Junuja eekai ma'in shia nojotsü o'tüjaa, eekai wane jee ojunüin akua'ipa o'tüjüsuu (Nikolay corrección, 2026-12-29).** Wane o'tüjaa eekai ojunüin wayuu eekai o'tüjüsuu nümaa; aka pülaa wane eekai o'unüin ma'in ojunüin *wayuu* eekai o'tüjüsuu nümaa: espejo e'inrü wayuu nümaa lupa'aa, jee nüna jee wayuu eekai atamaa ma'in jee o'tüjüsuu. O'tüjaa shia mecanismo; wayuu akua'ipa o'tüjüsuu nümaa shia jee eekai ojotsü. Jee aka eekai ojotsü ma'in **grow**: wayuu eekai ojotsü sulu'u pülaa, eekai ojotsü jee eküülü ma'in; eekai atamaa "joo" jee eekai e'iraain nümaa, eekai M1 eekai o'tüjüsuu, jee wayuu eekai o'unüin jepira. Wane eekai o'unüin ma'in jee nojotsü ojotsü: o'tüjaa jee nojotsü "grow" shia wane "report card", nojotsü pülaa.
+**Nojotsü o'tüjaa chia – pülaa shia examen, jee wayuu eekai ojunüin shia eekai juyapü (Nikolay corrección, 2026-12-29).** Nojotsü wane o'tüjaa eekai ojunüin o'tüjüin wayuu sümüin yaqha: aka pülaa wane eekai o'unüin ma'in ojunüin *wayuu* eekai o'tüjüsuu nümaa: espejo e'inrü wayuu nümaa lupa'aa, jee nüna jee wayuu eekai atamaa ma'in jee o'tüjüsuu. O'tüjaa nükanain nojotsü junuja eekai ma'in; shia jo'olojüin. Jee aka eekai ojotsü ma'in **grow**: wayuu eekai ojotsü sulu'u pülaa, eekai ojotsü jee eküülü ma'in; eekai atamaa "joo" jee eekai e'iraain nümaa, eekai M1 eekai o'tüjüsuu, jee wayuu eekai o'unüin jepira. Wane eekai o'unüin ma'in jee nojotsü ojotsü: o'tüjaa jee nojotsü "grow" shia wane "report card", nojotsü pülaa.
