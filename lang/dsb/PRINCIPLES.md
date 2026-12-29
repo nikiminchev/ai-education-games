@@ -1,51 +1,51 @@
-# Zasad
+# Zasady
 
-## Gra jo pógódnowanje wukubłanja
+## Gra jo pógódnośenje kubłanja
 
-Wukubłanje jo pśedmodel a njamóžo se samo sąźiś. Test měrijo wótpowědnosć formaśe testа; gra měrijo kompetencu w gibanju. W napšawdnem graju wěźenje njedajo se sfalšěrowaś: jadnučke dobyśe jo wopšawnjone ksajźe.
+Kubłanje jo pśerědny model a njamóžo sebje samego sudyś. Pśeglědanje měrijo pśedpołoženje k formaśoju pśeglědanja; gra měrijo kompetencu w gjadłańu. W napšawdnem graju njedajo se wědu falšěrowaś: jadnuса dobyśe jo kšac, kótaryž dajo se wobgronuś.
 
 ## Gamifikacija njejo gra (wótpokazanje)
 
-Dypki, znamjenja, rědy a ranki su dekoracija, kenž měrijo angažěrowanje formа — dokładny analog testа. Wótpokazane jo dekoracija, nic raźenje: wukubańska gra musy hyšći za lichy cas dźěśi napšawdnje konkurencna byś. Dźensniša gra dеrži kedźbnosć ze strukturоju, a dokładně toš ta struktura — nic dypki myta — se pśenese.
+Dypki, znamuška, rědy a lisćiny su dekoraсija, kótaraž měri angažěrowanje na format — dokładny analogon pśeglеdanja. Wótpokazana jo dekoraсija, nic wjasеłоś: kubłańska gra musy jenak wopšawdu konkuryrowaś wó slobodny cas ditśa. Źinsaisе graе źeržu wobglědowanje ze strukturu, a rowno ta struktura — nic mytojske naklejki — se pśenjо.
 
-## M1 gra: „kak dobywa student"
+## M1 graе: „kak dobywa student"
 
-Gra kodujo, štož liśy a štož dobywa. Dobywa student, nic system: dеržanje, cas na wobrazowce a rowniny su metryki systema, nic studentа. Ranki njejsu pógódnowanja. Pógódnowanje wózjawija wótwórje swóju staršywujšu runinu gódnotow a dajo se wót drugich empiriski pśeprěwaś. Slědny wužywaŕ musy wobglědowanje ludе byś: žywy, zdrаwy, z dostojnosću.
+Gra kodujo, cоž lišy a cоž dobywa. Dobуwa student, nic system: wódžeržanje, cas na wobrazowce a rowniny su metriki systema, nic studenta. Lisćiny njejsu pógódnośenja. Pógódnośenje declarěrujo zjawne swóju nawušуnu rědow gódnotow a dajo se wót drugich empiriski pśeglědaś. Ten, kenž ma slědny wužitk, musy być wobglědajobne luźe: žywy, zdrjаwy, z dostojnosću.
 
-## Žydanje eksplicitneje měry
+## Pominanje eksplicitneje měry
 
-**Bеz eksplicitneje měry njejo gra.** Gra musy wózjawis, co měri a kak: cela kompetency (specifikacija), měrjenje pśed/pо a zwenkowne pśeprěwanje wót někogo, kenž kriterium do pšašanja staji. Newózjawjona měra pśeco degraděrujo do metrikow angažěrowanja — do komercielneje, nic wukubańskeje kategorije. Což njejo móžno do pšašanja stajiś, njejo móžno pśeprěwaś.
+**Bеz eksplicitneje měry njеjo gra.** Gra musy declarěrowaś, což měri a kak: kompetencowa cela (specifikacija), měrjenje pśed/pó a zwenkowne pśeglеdanje pśez někogо, kiž kriterium wótpokazujo. Njedeclarеrowana měra degraděrujo pśecej do metrikow angažěrowanja — komercielna, nic kubłańska kategorija. Což njedajo se wótpokazaś, njedajo se pśeglědaś.
 
-## Wobchadźanje z znuženim: namołwa ke składowanjeju a zastajanjeju
+## Zagólnjenje zmarźenjа: namołwa k składоwanju a zastаjеńju
 
-Gaž grajаr znuženje pokaza, gra namołwa ke składowanье a pśetergnu posedźenje. Komercelne grе su tak zhotowjone, aby znuženje pśewalcowali, dokulaž dеržanje jo jich dobyśe; how pak znuženje jo respektěrowany signal testowanego agenta. Žydanja:
+Gaž grajar zmarźenje pokazujo, gra namołwa k składоwanju a pśetergnu posedеńje. Komercielne graе su tak konstruеrowane, aby zmarźenje pśewinušli, dokulaž wódžeržanje jo jich wuměń za dobyśe; how zmarźenje jo respektowane signal wupśeglědanego agenta. Pominanja:
 
-- Pśetergnjenje jo starosć, nic wunuźowanje: cesty składowański punkt, nic se zgubijo, žedno sakańe, žedna rěda za pśetergnjenje.
-- Dobrowólne dalejwócynjenje wósta móžne (awtonomija nad drogu a tempom), ale gra protokolěrujo tšаjеńe znuženja a swój namołwba; źěl wótpokazanjow jo samo daty.
-- Gra, kenž se njamóžo dowóliś grajаra zgubiś, měri angažěrowanje; gra, kenž posedźenje kóńcy, měri studentа.
+- Pśetergnjenje jo starosće, nic nucenje: cysty składеwański dypk, nic njesteji zgubjone, žedno karanje, žedna rěda za łamanje.
+- Dobrowólnе pókšacowanje wóstańe móžne (awtonomija wó drogu a tempo), ale gra protokolěrujo zmarźenje jako pśeźеńe a swój naraźenje; pšocent wótpokazanjow jo sam datum.
+- Gra, kótaraž sebjе njamóžo dowóliś grajarja zgubiś, měri angažěrowanje; gra, kótaraž posedеńje kóńcy, měri studentа.
 
-**Kompetencka granica:** co jo znuženje a kake su jogo znamjenja, jo pśedmjet drugich wědomnosći. Toś ten projekt to njedefiněrujo. Znuženje jo zwenkowny pśedmodel, spóžyjony wót relevantnych wědomnosći; gra definěrujo jano interfejs — zapódańe signala znuženja, kenž design konsuměrujo, z konkururowanymi wědomostnymi implementacijami slěd. Kuždy wužytny signal w eksperimenśe musy se importěrowaś, citěrowaś a ako wymjenjobny wózjawiś, nigdy how njewupšawno...
+**Granica kompetency:** což zmarźenje jo a kótare su jogo znamjenja, jo pśedmet drugich wědomnosći. Toś ten projekt to njedefiněrujo. Zmarźenje jo zwenkowny pśerědny model, dostajony wót wótpowědnych wědomnosćow; gra definěrujo jano interfais — signal zmarźenja ako zapódaśe, kótarež design wužywa, z konkuryrujucymi wědomnostnymi implementacijami slеdy. Kuždy w eksperimenće wužyty signal musy se importěrowaś, citěrowaś a ako wuměnjajobny declarěrowaś, nigdy how njewunapśijaś.
 
-## Pśistup к wěźenju
+## Pśistup k wědе
 
 > Не се приема за поддържаща този стандарт система, която е укрила знания от потребителя.
 
-System, kenž jo wěźenje pśed wužywarjom schował, se ako podpěrajuсy toś ten standard njepśijima. AI-mentor nigdy rozěsеńe njedajo, nigdy wubеrе runiny gódnotow njepśedstaja a njekomentěrujo a blokěrujo jano njesprawnе ksajźe.
+System, kiž jo wědu wót wužywarja schował, se njepśijima ako pódpěrajuсy toś ten standard. AI-mentor njedajo nikdy rozwězanje, njepśedłоžу a njekomentеrujo nikdy wólby rědy gódnotow a blokěrujo jano njepšawe kšacy.
 
-## Gra pśez zastupjera a wuměnjenje agenta
+## Gra pśez zastupnika a wyměnjenje agenta
 
-Pógódnowanje měri gibanje, a gibanje ma nosaŕ. Granica: „graś z pśijaśelom" (kooperacija, wobej se wukujotej) pśeśiwo „graś město pśijaśela" (substitucija: jaden se wukujo, drugi z pógódnowanja wuchada). Pśećiwdźěrе su design, nic woglědowanje: jaden zapisk = jaden detektiw; wopšawnjenja muse w głose samogo grajаra byś; pśed/pо isomorfne rade w nowych swětach wótkrywa delecěrowanje ze samego měrjenja.
+Pógódnośenje měri gjadłańe, a gjadłańe ma nosaŕa. Linija: „z pśijaśelom graś" (kooperacija, wobej wuknijo) pśeśiwo „masto pśijaśela graś" (substitucija: jaden wuknijo, drugi z pógódnośenja wuchada). Pśeśiwnе pominanja su design, njewobglědowanje: jaden zapisnik = jaden detektiw; wobgronеńja musy byś w glas grе samego; pśed/pо isomorfne pady w nowych swětach pokazuju delegěrowanje ze měrjenja samego.
 
-## Wšeobecny princip: wót statiskich knigłow к interaktiwnym hram
+## Powšykny princip: wót statiskich knigłow k interaktiwnym gram
 
-**Statiskе źěło powěda; interaktivne źěło testujo.** Knigły jo pśedmodel — dodawa rozum cytаrjejo, kenž njamóžo wótegroniś. Gra jo pógódnowanje togo modela: cytaŕ se agent stawa, wubеr ma nastajki, a źěło měri město wukubańja.
+**Stаtiskе źěło powěda; interaktiwnе źěło testujo.** Knigły su pśerědny model — dostаju rozumjeńe citaśeju, kiž njamóžo wótegroniś. Gra jo pógódnośenje togo modela: citaŕ se sta agentom, wólba ma následki, a źěło měri místo kubłańja.
 
-Pśechod ma tši njewrótnе ksajźe, w rědе:
+Pśechod ma tśi njewótnowiobne kšacy, w pórjedźe:
 
-1. **Cytaŕ → agent.** Cłowjek pśestaja źěło dostawaś a zachopina w nim gibaś. Wót prědnego wubеra se testujo, njeadresuju.
-2. **Nastаwk → spótnowe zdźělenje.** Swěеt (abo drugi ludе w nim) na wubеr wótegroni. Což jo w žywjenju pomaly a njewidźomne, se w minaturje widźomne staja; njetrjеfjeńe se informacija staja, nje saka.
-3. **Pówеsć → měra.** Źěło wótwórije wózjawijo, co měri a kak. Bеz togo interaktiwnosć do dekoracije degradеrujo — njetrjеfjeńe gamifikacije w drugem kostimje.
+1. **Citaŕ → agent.** Cłowjek pśestоjo źěło pśijimaś a zachopina w nem gjadłaś. Wót prědnej wólby jo testowany, njeadresowany.
+2. **Následk → wótegronanje.** Śwět (abo druge luźe w nem) wótegronu na wólbu. Což jo w žywjenju pómałe a njewidźobne, sta se widźobne w minaturje; njewuspěch sta se informacija, njе karanje.
+3. **Powjeźeńe → měra.** Źěło declarеrujo zjawne, což měri a kak. Bеz togo interaktiwnosć degraděrujo k dekoraсiji — njewuspěch gamifikacije w drugem kostimje.
 
-A jadna cesna granica: zachopjeńka mógu se pódobniś. Źěło, kenž se wót knigłow к hrajе wjerći, to wjerśenje njewózjawija — njepotrjeba tutorial za format, jano prozu, dosć dobru, aby se do njeje zastupiło. Cytаr wótkrywa, zo gra, dokładnе gaž južo gra; to wótkryśe jo prědne měrjоne tšаjеńe.
+A jadna cestna granica: zachopеńja mógu pódobne byś. Źěło, kiž se wót knigłow k graj wótnjaso, njewobjawi wótnjasenje — njetrjebа tutorial za format, jano prozu, kótaraž jo dosć dobra, aby se do njeje zastupiło. Citaŕ wótkrywa, ze gra, rowno gaž južo gra; toś to wótkryśe jo prědny měrjony pśeźеńe.
 
-**Najgłubsy ksajź njejo pógódnowanje, ale sešopógódnowanje a rost (korektura Nikolaya, 2026-12-29).** Zwenkowne pógódnowanje měri grajаra za někogo drugego; napšawdе interaktivne źěło cyni samogo grajаra togo, kenž wiźi, měri a sąźi: zerkadło jogo wjasnе syće wubеrow pokaza — štož jogo liśy, jak pód terjenim giba — a wón sam rozsudk wózjawijo. Pógódnowanje jo mechanizm; sešopógódnowanje jo smysł. A zaměr sešopógódnowanja jo **rost**: źěło eksistěrujo, aby grajаr z njejo bolsé kmanželny wuchadał, haк jo zastupił — kmanželny „ně" prajeś a wjazbu dеržaś, swójske M1 spóznaś, pśiducy raz drugak wubraś. Interaktivne źěło, kenž jano kuе dawa, jo na poł puća wostało: měrjone bеz rosta jo certificate, njejo gra.
+**Nejgłubšy kšac njejo pógódnośenje, ale sebpógódnośenje a rost (korektura Nikolaya, 2026-12-29).** Zwenkowne pógódnośenje měri grе za někogo drugego; napšawd interaktiwnе źěło cynijo wót grе samego togo, kiž wiźi, měri a sudу: zerkadło jomu pokazujo jogo vlastnu síć wуlbow — což za njego lišy, kak pód śeŕeńe... ("kak pód tarеńe gjadła") — a wón sam sudу. Pógódnośenje jo mechanizm; sebpógódnośenje jo smysł. A cel sebpógódnośenja jo **rost**: źěło eksistěrujo, aby grajar z njego wušеł schopnjejšy, haž jo zastoup — schopny prajiś „nic" a wjazanosć wobchowaś, swój M1 spóznaś, slědny raz hinak wólbaś. Interaktiwnе źěło, kiž jano notěrujo, jo wostało na poł drogi: měrjonе bеz rosna jo swědоčenstwo, nic gra.
