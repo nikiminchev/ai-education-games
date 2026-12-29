@@ -1,8 +1,8 @@
 # Qhan principleunakana
 
-## Pukllawïxi yatiqaña uywaña (eval) ukhamäna
+## Pukllawïxi examen ukhamäna
 
-Yatiqaña ukaxa chika modelo ukhamawa, jank'aki jani ukhanti jank'akiwa jichha ukat machaqa qamañanaka. Examen ukaxa examen formato ukar uñacht'ayi; puklla ukaxa lurañan yatiña uñacht'ayi. Qhipa pukllanxa yatiña jani walt'kiti: mayni uñakipaña ukaxa justificado lurawimpi.
+Janiwa paya examen ukaxa kanchu. Examen ukaxa examen formato ukar uñacht'ayi; puklla ukaxa lurañan yatiña uñacht'ayi. Qhipa pukllanxa yatiña jani walt'kiti: mayni uñakipaña ukaxa justificado lurawimpi. Puklla ukaxa kikin examenawa — janiwa khitisa puklliri ukan chikaxa uñicht'apxiti. Qhipaña medición ukaxa pukllirina kikpawa: self-evaluación.
 
 ## Gamificación janiwa pukllawiti (refutación)
 
@@ -10,11 +10,11 @@ Puntos, insignias, rachis ukat leaderboard ukaxa decoracióni, formato ukar uñi
 
 ## Pukllana M1: "khitisa yatiqirixa atipxi"
 
-Pukllawixa khitis khitisa atipxi uñacht'ayi. Yatiqirixa atipxi, janiwa sistema: retención, pantalla uru, ukat nivelanakaxa sistema métrica, janiwa yatiqirina. Leaderboard ukaxa janiwa evaluaciónikiti. Huk evaluación ukaxa parental values capa ukan qhan uñacht'ayi, ukat yaqhanakampi empíricamente verificable ukhamäni. Beneficiario final ukaxa uñachaña jaqenakaw: kawsiri, k'uchi, dignidadampi.
+Pukllawixa khitis khitisa atipxi uñacht'ayi. Yatiqirixa atipxi, janiwa sistema: retención, pantalla uru, ukat nivelanakaxa sistema métrica, janiwa yatiqirina. Leaderboard ukaxa janiwa examenikiti. Huk puklla ukaxa parental values capa ukan qhan uñacht'ayi, ukat yaqhanakampi empíricamente verificable ukhamäni. Beneficiario final ukaxa uñachaña jaqenakaw: kawsiri, k'uchi, dignidadampi.
 
 ## Explícita medición maakiri
 
-**Explícita medición jani ukhaxa, janiwa pukllawiti.** Pukllawixa khitisa uñicht'apxi ukhamampiwa qhanacht'ayi: competencia celda (especificación), pre/post medición, ukat criterio uñicht'apxiri yaqha jaqina verificación. Jani qhanacht'ayiri medición ukaxa engagement métricasarux uñicht'apuni — comercial categoría, janiwa pedagógico. Jani uñicht'apayañaxa janiwa verificablikiti.
+**Explícita medición jani ukhaxa, janiwa pukllawiti.** Pukllawixa khitisa uñicht'apxi ukhamampiwa qhanacht'ayi: competencia celda (especificación), pre/post medición, ukat criterio uñicht'apxiri yaqha jaqina verificación. Jani qhanacht'ayiri medición ukaxa engagement métricasarux uñicht'apuni — comercial categoría, janiwa pedagógico. Jani uñicht'apayañaxa janiwa verificablikiti. Medición ukaxa pukllirin espejowa, janiwa yaqha jaqin nota.
 
 ## Fatigue manejo: impi qillqaña ukat saña
 
@@ -34,11 +34,11 @@ Yatiña usuario ukan pakxata sistema ukaxa aka estándar yanapt'ir ukanxa janiwa
 
 ## Proxy puklla ukat agente sustitución
 
-Evaluación ukaxa luraña uñicht'apxi, ukat lurañaxa jaqeniwa. Fronteraxa: "amigonampi puklla" (cooperación, paya yatiqaña) vs. "amigorampi puklla" (sustitución, mayni yatiqaña, yaqha evaluación ukanxa muxsa). Contramedidas ukaxa diseño, janiwa vigilancíati: maya cuaderno = maya detective; justificaciones ukaxa pukllirina arupuniwa; pre/post isomórfico casos, machaqa mundosana, delegación ukaxa mesuración ukata uñacht'apxaraki.
+Examen ukaxa luraña uñicht'apxi, ukat lurañaxa jaqeniwa. Fronteraxa: "amigonampi puklla" (cooperación, paya yatiqaña) vs. "amigorampi puklla" (sustitución, mayni yatiqaña, yaqha examen ukanxa muxsa). Contramedidas ukaxa diseño, janiwa vigilancíati: maya cuaderno = maya detective; justificaciones ukaxa pukllirina arupuniwa; pre/post isomórfico casos, machaqa mundosana, delegación ukaxa mesuración ukata uñacht'apxaraki.
 
 ## General principio: estático libros ukata interactivo pukllay ukaru
 
-**Estático obra uñicht'apxi; interactivo obra evaluaw.** Libro ukaxa chika modelowa — jani kutiñiri lector ukaru entendimiento apxi. Puklla ukaxa uka modelona eval: lector agent ukaruw jalja, decisión consecuenciampiwa, ukat obraqa yatiqaña evaluación ukhamaw.
+**Estático obra uñicht'apxi; interactivo obra evaluaw.** Libro ukaxa chika modelowa — jani kutiñiri lector ukaru entendimiento apxi. Puklla ukaxa uka modelona examen: lector agent ukaruw jalja, decisión consecuenciampiwa, ukat obraqa yatiqaña evaluación ukhamaw.
 
 Transición ukaxa kimsa irreversible movimientoniwa, ordenampi:
 
@@ -48,4 +48,4 @@ Transición ukaxa kimsa irreversible movimientoniwa, ordenampi:
 
 Ukat maya honesto frontera: ñaqha ukaxa uñakipasiñapuniwa. Libro ukata puklla ukaruw jaljaña obrazaxa janiwa turn uñacht'apxiti — tutorial formato jani necesiti, prose suma ukaruw jaljañataki. Lectorxa pukllaxa ukat pukllaña ukataw tarxapuni; uka descubrimiento ukaxa ñaqha medido eventowa.
 
-**Qhan qhipa movimientu ukaxa evaluación janiwa, ukampisa self-evaluación ukat crecimiento (Nikolay corrección, 2026-12-29).** Exterior eval ukaxa pukllir yaqha ukatakiwa uñicht'i; chiqapa interactivo obraxa *pukllirisa* uñjiri, medidor ukat juez ukhamaw jalja: espejo ukaxa decisión red uñicht'ayi — khitisa khitisa ukhama ukat lura, janiwa ukhamakitixa — ukat paya juez ukhamaw. Evaluación mecanismowa; self-evaluación propósito. Ukat self-evaluación propósito ukaxa **crecimiento**: obraxa pukllir ukanxa más capacidad ukatja ukanxa salxaña ukataw wawa — "janiwa" sasa amistad waqaychasa, kipa M1 uñjasa, qhipa kuti yaqa lurañasa. Interactivo obra solo gradear ukanxa chika pamparuw sañqa: medido jani crecimiento ukaxa report cardwa, janiwa pukllawiti.
+**Akaxa evaluación janiwa — puklla ukaxa examen, ukat sapallan juez ukaxa pukllirawa (Nikolay corrección, 2026-12-29).** Janiwa exterior medición ukaxa pukllir yaqha ukataki nota churxapxiti: chiqapa interactivo obraxa *pukllirisa* uñjiri, medidor ukat juez ukhamaw jalja: espejo ukaxa decisión red uñicht'ayi — khitisa khitisa ukhama ukat lura, janiwa ukhamakitixa — ukat paya juez ukhamaw. Self-evaluación ukaxa janiwa qhan qhipa movimientu yaqhanakan manta; ukaxa sapallan movimientuwa. Ukata propósito ukaxa **crecimiento**: obraxa pukllir ukanxa más capacidad ukatja ukanxa salxaña ukataw wawa — "janiwa" sasa amistad waqaychasa, kipa M1 uñjasa, qhipa kuti yaqa lurañasa. Interactivo obra solo gradear ukanxa chika pamparuw sañqa: medido jani crecimiento ukaxa report cardwa, janiwa pukllawiti.
