@@ -1,8 +1,8 @@
 # Nguyên tắc
 
-## Trò chơi là bài kiểm tra của giáo dục
+## Trò chơi chính là kỳ thi
 
-Giáo dục là một mô hình trung gian và không thể tự phán xét chính nó. Kỳ thi đo lường sự tuân thủ khuôn mẫu của kỳ thi; trò chơi đo lường năng lực trong hành động. Tri thức trong một trò chơi đích thực không thể giả mạo: chiến thắng duy nhất được chấp nhận là một nước đi có lý lẽ.
+Không có kỳ thi thứ hai. Kỳ thi đo lường sự tuân thủ khuôn mẫu của kỳ thi; trò chơi đo lường năng lực trong hành động. Tri thức trong một trò chơi đích thực không thể giả mạo: chiến thắng duy nhất được chấp nhận là một nước đi có lý lẽ. Trò chơi chính là kỳ thi — không gì đánh giá người chơi từ bên ngoài. Thước đo duy nhất còn lại là của chính người chơi: tự đánh giá.
 
 ## Gamification không phải là trò chơi (bác bỏ)
 
@@ -10,11 +10,11 @@ Giáo dục là một mô hình trung gian và không thể tự phán xét chí
 
 ## M1 của trò chơi: "học sinh thắng như thế nào"
 
-Trò chơi mã hóa ai được tính và ai thắng. Người thắng là học sinh, không phải hệ thống: tỷ lệ giữ chân, thời gian trên màn hình và cấp độ là thước đo của hệ thống, không phải của học sinh. Bảng xếp hạng không phải là đánh giá. Một bài đánh giá tuyên bố rõ ràng tầng giá trị gốc của nó và có thể được kiểm chứng thực nghiệm bởi người khác. Người hưởng lợi cuối cùng phải là những con người quan sát được: sống, khỏe mạnh, có phẩm giá.
+Trò chơi mã hóa ai được tính và ai thắng. Người thắng là học sinh, không phải hệ thống: tỷ lệ giữ chân, thời gian trên màn hình và cấp độ là thước đo của hệ thống, không phải của học sinh. Bảng xếp hạng không phải là kỳ thi. Một trò chơi tuyên bố rõ ràng tầng giá trị gốc của nó và có thể được kiểm chứng thực nghiệm bởi người khác. Người hưởng lợi cuối cùng phải là những con người quan sát được: sống, khỏe mạnh, có phẩm giá.
 
 ## Yêu cầu về thước đo tường minh
 
-**Không có thước đo tường minh thì không có trò chơi.** Trò chơi phải tuyên bố nó đo cái gì và đo như thế nào: ô năng lực (đặc tả), phép đo trước/sau, và kiểm chứng từ bên ngoài bởi người phản biện tiêu chí. Thước đo không được nêu ra luôn luôn suy thoái thành các chỉ số gắn kết — phạm trù thương mại, không phải giáo dục. Cái không thể phản biện thì không thể kiểm chứng.
+**Không có thước đo tường minh thì không có trò chơi.** Trò chơi phải tuyên bố nó đo cái gì và đo như thế nào: ô năng lực (đặc tả), phép đo trước/sau, và kiểm chứng từ bên ngoài bởi người phản biện tiêu chí. Thước đo không được nêu ra luôn luôn suy thoái thành các chỉ số gắn kết — phạm trù thương mại, không phải giáo dục. Cái không thể phản biện thì không thể kiểm chứng. Thước đo là tấm gương cho người chơi, không phải điểm số cho người khác.
 
 ## Xử lý mệt mỏi: nhắc lưu và dừng
 
@@ -34,11 +34,11 @@ Một hệ thống đã che giấu tri thức khỏi người dùng không đư�
 
 ## Chơi hộ và thay thế chủ thể
 
-Bài đánh giá đo hành động, và hành động có chủ thể. Giới hạn là "chơi cùng bạn" (hợp tác, cả hai học) đối lập "chơi thay bạn" (thay thế, một người học, người kia rời bài đánh giá). Biện pháp đối phó là thiết kế, không phải giám sát: một cuốn vở = một thám tử; lý lẽ phải bằng chính giọng của người chơi; các ca trước/sau đẳng cấu trong thế giới mới phơi bày sự ủy quyền ngay từ phép đo.
+Kỳ thi đo hành động, và hành động có chủ thể. Giới hạn là "chơi cùng bạn" (hợp tác, cả hai học) đối lập "chơi thay bạn" (thay thế, một người học, người kia rời kỳ thi). Biện pháp đối phó là thiết kế, không phải giám sát: một cuốn vở = một thám tử; lý lẽ phải bằng chính giọng của người chơi; các ca trước/sau đẳng cấu trong thế giới mới phơi bày sự ủy quyền ngay từ phép đo.
 
 ## Nguyên tắc tổng quát: từ sách tĩnh đến trò chơi tương tác
 
-**Tác phẩm tĩnh kể; tác phẩm tương tác kiểm tra.** Cuốn sách là mô hình trung gian — nó truyền sự hiểu cho độc giả không thể đáp lại. Trò chơi là bài kiểm tra của mô hình đó: độc giả trở thành chủ thể, lựa chọn có hậu quả, và tác phẩm đo lường thay vì giảng dạy.
+**Tác phẩm tĩnh kể; tác phẩm tương tác kiểm tra.** Cuốn sách là mô hình trung gian — nó truyền sự hiểu cho độc giả không thể đáp lại. Trò chơi là kỳ thi của mô hình đó: độc giả trở thành chủ thể, lựa chọn có hậu quả, và tác phẩm đo lường thay vì giảng dạy.
 
 Sự chuyển dịch có ba bước không thể đảo ngược, theo thứ tự:
 
@@ -48,4 +48,4 @@ Sự chuyển dịch có ba bước không thể đảo ngược, theo thứ t�
 
 Và một giới hạn trung thực: những mở đầu có thể giống nhau. Tác phẩm chuyển từ sách sang trò chơi không loan báo khúc ngoặt — nó không cần hướng dẫn khuôn mẫu, chỉ cần văn xuôi đủ hay để bước vào. Độc giả phát hiện mình đang chơi đúng lúc mình đã đang chơi; sự phát hiện đó là sự kiện được đo đầu tiên.
 
-**Bước sâu nhất không phải là đánh giá mà là tự đánh giá và trưởng thành (sửa chữa của Nikolay, 2026-12-29).** Đánh giá bên ngoài đo người chơi cho ai đó khác; tác phẩm tương tác đích thực làm *người chơi* thành kẻ nhìn, đo và phán: tấm gương cho họ thấy mạng lựa chọn của chính mình — ai có ý nghĩa với họ, họ hành động ra sao dưới ma sát — và chính họ ra phán quyết. Đánh giá là cơ chế; tự đánh giá là điểm mấu chốt. Và mục đích của tự đánh giá là **trưởng thành**: tác phẩm tồn tại để người chơi ra đi có năng lực hơn khi vào — biết nói "không" mà giữ được gắn kết, nhận ra M1 của mình, lần sau chọn khác đi. Tác phẩm tương tác chỉ chấm điểm thì đã dừng nửa chừng: đo mà không trưởng thành là bảng điểm, không phải trò chơi.
+**Ở đây không có đánh giá — trò chơi chính là kỳ thi, và thẩm phán duy nhất là người chơi (sửa chữa của Nikolay, 2026-12-29).** Không thước đo bên ngoài nào chấm điểm người chơi cho người khác: tác phẩm tương tác đích thực làm *người chơi* thành kẻ nhìn, đo và phán: tấm gương cho họ thấy mạng lựa chọn của chính mình — ai có ý nghĩa với họ, họ hành động ra sao dưới ma sát — và chính họ ra phán quyết. Tự đánh giá không phải là nước đi sâu nhất trong các nước đi; nó là nước đi duy nhất. Và mục đích của nó là **trưởng thành**: tác phẩm tồn tại để người chơi ra đi có năng lực hơn khi vào — biết nói "không" mà giữ được gắn kết, nhận ra M1 của mình, lần sau chọn khác đi. Tác phẩm tương tác chỉ chấm điểm thì đã dừng nửa chừng: đo mà không trưởng thành là bảng điểm, không phải trò chơi.
