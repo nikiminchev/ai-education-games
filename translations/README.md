@@ -1,29 +1,5 @@
-# Translations / Преводи
+# Moved
 
-The README of this project, translated into the languages of Europe — all 24 official EU languages, a first tranche of minority and regional languages, and now the scheduled languages of India. Per the project's language rule: no child is excluded or disadvantaged by language; choice, not a gatekeeping default.
+The translation index now lives at [lang/README.md](../lang/README.md).
 
-## Official EU languages (24)
-
-Български · Hrvatski · Čeština · Dansk · Nederlands · English · Eesti · Suomi · Français · Deutsch · Ελληνικά · Magyar · Gaeilge · Italiano · Latviešu · Lietuvių · Malti · Polski · Português · Română · Slovenčina · Slovenščina · Español · Svenska
-
-## Minority and regional languages of Europe (first tranche)
-
-Català · Euskara · Galego · Cymraeg · Gàidhlig · Brezhoneg · Occitan · Frysk · Plattdüütsch · Hornjoserbsce · Dolnoserbski · Kaszëbsczi · Ślōnski · Русиньскый · Davvisámegiella · Русский · Українська · Беларуская · Türkçe · Српски · Shqip · Lëtzebuergesch · Rumantsch
-
-## Beyond Europe
-
-Hindi — the project's first language outside Europe, added at the author's request: the theses know no continental border.
-
-### The scheduled languages of India (all 22)
-
-हिन्दी (Hindi) · বাংলা (Bengali) · தமிழ் (Tamil) · తెలుగు (Telugu) · मराठी (Marathi) · اردو (Urdu) · ગુજરાતી (Gujarati) · ಕನ್ನಡ (Kannada) · മലയാളം (Malayalam) · ਪੰਜਾਬੀ (Punjabi) · ଓଡ଼ିଆ (Odia) · অসমীয়া (Assamese) · नेपाली (Nepali) · संस्कृतम् (Sanskrit) · سنڌي (Sindhi) · मैथिली (Maithili) · कोंकणी (Konkani) · كٲشُر (Kashmiri) · डोगरी (Dogri) · बड़ो (Bodo) · ꯃꯤꯇꯩꯂꯣꯟ (Meitei-Manipuri) · ᱥᱟᱱᱛᱟᱲᱤ (Santali)
-
-Other languages of the world are welcome by the same rule: pull request as a competing implementation.
-
-## Honest limits
-
-*   This is a first tranche, not the full list: the minority and regional languages of Europe number in the hundreds. The list is extensible by pull request — a translation is a competing implementation of the same specification.
-*   Machine-translation caveat: versions were produced with care but have not been reviewed by native speakers of every language. Native review is welcome and invited.
-*   Romani is deliberately not yet included: it deserves native-speaker authorship, not a machine approximation.
-
-**If not me, who? If not today, when?**
+Each language has its own directory, `lang/{code}/`, holding that language's translations of the project's documents.
