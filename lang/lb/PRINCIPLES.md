@@ -6,11 +6,11 @@ Educatioun ass en intermediary Modäll a kann sech net selwer urteelen. D'Examen
 
 ## Gamification ass keen Spill (Widerleeung)
 
-Punkten, Badgen, Serien a Ranglëschte si Dekoratioun, déi d'Engagement mam Format mësst — den geneen Analоg vum Examen. Refuséiert gëtt d'Dekoratioun, net d'Plaisir: e Bildungsspill muss awer wierklech konkurréiere fir d'Fräizäit vun engem Kand. Haiteg Spiller halen d'Opmierksamkeet mat Struktur, a genee dës Struktur — net d'Belounungssticker — gëtt iwwerdro.
+Punkten, Badgen, Serien a Ranglëschte si Dekoratioun, déi d'Engagement mam Format mësst — den geneen Analog vum Examen. Refuséiert gëtt d'Dekoratioun, net d'Plaisir: e Bildungsspill muss awer wierklech konkurréiere fir d'Fräizäit vun engem Kand. Haiteg Spiller halen d'Opmierksamkeet mat Struktur, a genee dës Struktur — net d'Belounungssticker — gëtt iwwerdro.
 
 ## D'M1 vum Spill: „wéi de Schüler gewënnt"
 
-E Spill kodéiert, wat zielt a wi gewënnt. De Schüler gewënnt, net de System: Retentioun, Bildschirmzäit a Niveauen si Metricken... ("si Metricken vum System, net vum Schüler"). Ranglëschte si keng Evaluatiounen. Eng Evaluatioun deklaréiert ëffentlech hiren iwwergeuerdete Wäert-Schicht a kann vun aneren empiresch verifizéiert ginn. De leschte Beneficiaire muss observéierbar Persoune sinn: lieweg, gesond, mat Würde.
+E Spill kodéiert, wat zielt a wi gewënnt. De Schüler gewënnt, net de System: Retentioun, Bildschirmzäit a Niveauen si Metricken vum System, net vum Schüler. Ranglëschte si keng Evaluatiounen. Eng Evaluatioun deklaréiert ëffentlech hiren iwweruerdneten Wäert-Schicht a kann vun aneren empiresch verifizéiert ginn. De leschte Beneficiaire muss observéierbar Persoune sinn: lieweg, gesond, mat Würde.
 
 ## D'Ufuerderung vun enger expliziter Mooss
 
@@ -42,7 +42,7 @@ D'Evaluatioun mësst d'Aktioun, an d'Aktioun huet en Dréier. D'Linn: „mat eng
 
 Den Iwwergank huet dräi irreversibel Zich, der Rei no:
 
-1. **Lecteur → Agent.** D'Persoun ophält... ("hëlt op d'Wierk ze empfänge") a fänkt un dran ze handelen. Vun der éischter Wiel un gëtt e getest, net adresséiert.
+1. **Lecteur → Agent.** D'Persoun hëlt op d'Wierk ze empfänge a fänkt un dran ze handelen. Vun der éischter Wiel un gëtt e getest, net adresséiert.
 2. **Konsequenz → Feedback.** D'Welt (oder déi aner Persounen dran) äntwert op d'Wiel. Wat am Liewe lues an onsichtbar ass, gëtt sichtbar an der Miniatur; d'Mëssglécke gëtt Informatioun, net Strof.
 3. **Geschicht → Mooss.** D'Wierk deklaréiert ëffentlech, wat et mësst a wéi. Ooni dat degradéiert Interaktivitéit op Dekoratioun — d'Mëssglécke vun der Gamification an engem anere Kostüm.
 

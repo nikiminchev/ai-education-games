@@ -38,7 +38,7 @@ Hodnocenje měri skutkowanje, a skutkowanje ma nošeraja. Linija: „z přećelo
 
 ## Powšitkowny princip: wot statiskich knihow k interaktiwnym hram
 
-**Statisko dźěło powěda; interaktiwno dźěło testuje.** Kniha je mjezmodel — přinjesе rozumjenje čitarjej, kiž njemóže wotmołwić. Hra je hodnocenje tutoho modela: čitar so sta agentom, wólba ma posledki, a dźěło měri město wukubłanja.
+**Statisko dźěło powěda; interaktiwno dźěło testuje.** Kniha je mjezmodel — přinjese rozumjenje čitarjej, kiž njemóže wotmołwić. Hra je hodnocenje tutoho modela: čitar so sta agentom, wólba ma posledki, a dźěło měri město wukubłanja.
 
 Přechod ma tři njewotwrjomajomne kroki, w porjedźe:
 
@@ -46,6 +46,6 @@ Přechod ma tři njewotwrjomajomne kroki, w porjedźe:
 2. **Posledk → wotmołwa.** Swět (abo druhí ludźo w nim) wotmołwi na wólbu. Štož je w žiwjenju pomałe a njewidźomne, sta so widźomne w miniaturje; njewuspěch sta so informacija, nic zakońjenje.
 3. **Stawizny → měra.** Dźěło deklaruje zjawje, štož měri a kak. Bjez toho interaktiwnosć degraduje k dekoraciji — njewuspěch gamifikacije w druhim kostimje.
 
-A jedna čestna hranica: zachodźenja móža sebi podobne być. Dźěło, kiž so wot knihow k hri wjerće, njewobjawi wjerćenje — njetrjebа tutorial za format, jenož prozu, kotraž je dosć dobra, zo by so do njeje zastupiło. Čitar wotkrywa, zo hra, runje hdyž hižo hra; tute wotkryće je prěni měrjeny podawk.
+A jedna čestna hranica: zachodźenja móža sebi podobne być. Dźěło, kiž so wot knihow k hri wjerće, njewobjawi wjerćenje — njetrjeba tutorial za format, jenož prozu, kotraž je dosć dobra, zo by so do njeje zastupiło. Čitar wotkrywa, zo hra, runje hdyž hižo hra; tute wotkryće je prěni měrjeny podawk.
 
-**Najhłubši krok njeje hodnocenje, ale sebehodnocenje a rost (korektura Nikolaya, 2026-12-29).** Zwonkowne hodnocenje měri hrajerja za druheho; prawe interaktiwne dźěło čini wot hrajerja samoho toho, kiž widźi, měri a sudźi: zerkadło jemu pokazuje jeho wlastnu syć wólbow — štož za njeho liči, kak pod třenjom skutkuje — a wón sam sudźi. Hodnocenje je mechanizm; sebehodnocenje je smysl. A zaměr sebehodnocenja je **rost**: dźěło eksistuje, zo by hrajer z njeho wušеł schopniši, hač je zastupił — schopen prajić „nic" a wjaznosć zdźeržać, swój M1 spóznać, přichodny raz hinak wolić. Interaktiwne dźěło, kiž jenož hodnocenja staja, je na połpuću wostało: měrjeno bjez rostu je swědоčenstwo, nic hra.
+**Najhłubši krok njeje hodnocenje, ale sebehodnocenje a rost (korektura Nikolaya, 2026-12-29).** Zwonkowne hodnocenje měri hrajerja za druheho; prawe interaktiwne dźěło čini wot hrajerja samoho toho, kiž widźi, měri a sudźi: zerkadło jemu pokazuje jeho wlastnu syć wólbow — štož za njeho liči, kak pod třenjom skutkuje — a wón sam sudźi. Hodnocenje je mechanizm; sebehodnocenje je smysl. A zaměr sebehodnocenja je **rost**: dźěło eksistuje, zo by hrajer z njeho wušeł schopniši, hač je zastupił — schopen prajić „nic" a wjaznosć zdźeržać, swój M1 spóznać, přichodny raz hinak wolić. Interaktiwne dźěło, kiž jenož hodnocenja staja, je na połpuću wostało: měrjeno bjez rostu je swědočenstwo, nic hra.

@@ -10,7 +10,7 @@ Punts, distinctivas, serias e clasificaziuns èn decoraziun che mesira l'engasch
 
 ## Il M1 dal gieu: «co gogna l'student»
 
-In gieu codifitga tge che vala e tgi che gogna. Gogna l'student, betg il sistem: retensiun, temp davant l'ecran e nivels èn metricas dal sistem, betg da l'student. Las clasificaziuns n'èn betg valitaziuns. Ina valitaziun declera avertamain sia stratа daval... ("sia stratа-mamma da valurs") e po vegnir verifitgada empiricamain dad auters. Il beneficiar final ston esser persunas observablas: viventas, saunas, cun dignitad.
+In gieu codifitga tge che vala e tgi che gogna. Gogna l'student, betg il sistem: retensiun, temp davant l'ecran e nivels èn metricas dal sistem, betg da l'student. Las clasificaziuns n'èn betg valitaziuns. Ina valitaziun declera avertamain sia strata-mamma da valurs e po vegnir verifitgada empiricamain dad auters. Il beneficiar final ston esser persunas observablas: viventas, saunas, cun dignitad.
 
 ## Il basegn d'ina mesira explicita
 
@@ -30,22 +30,22 @@ Cur ch'il giugader mussa stanchelletad, invita il gieu da registrar ed interrutt
 
 > Не се приема за поддържаща този стандарт система, която е укрила знания от потребителя.
 
-In sistem ch'ha zuppentà savida da l'utilisader na vegn betg acceptà sco sustegnan quest standard. Il mentor IA na dà mai la soluziun, na proponescha e na commentescha mai las scheltas da la stratа da valurs e blochescha mo las giugadas ingistas.
+In sistem ch'ha zuppentà savida da l'utilisader na vegn betg acceptà sco sustegnan quest standard. Il mentor IA na dà mai la soluziun, na proponescha e na commentescha mai las scheltas da la strata da valurs e blochescha mo las giugadas ingistas.
 
 ## Gieu per proxy e substituziun da l'agent
 
-La valitaziun mesira l'acziun, e l'acziun ha in purteder. La lingia: «giugar cun in ami» (cooperaziun, omadus emprendan) encunter «giugar en lieu d'in ami» (substituziun: l'imprendа, l'auter sorta da la valitaziun). Las cuntramesiras èn design, betg surveglianza: in cudeschet = in detective; las giustificaziuns ston esser en la vusch dal giugader sez; ils cas avant/suenter isomorfs en novs munds reveleschan la delegiaziun da la mesira sezza.
+La valitaziun mesira l'acziun, e l'acziun ha in purteder. La lingia: «giugar cun in ami» (cooperaziun, omadus emprendan) encunter «giugar en lieu d'in ami» (substituziun: l'imprenda, l'auter sorta da la valitaziun). Las cuntramesiras èn design, betg surveglianza: in cudeschet = in detective; las giustificaziuns ston esser en la vusch dal giugader sez; ils cas avant/suenter isomorfs en novs munds reveleschan la delegiaziun da la mesira sezza.
 
 ## Il princip general: da cudeschs statics vers gieus interactifs
 
-**In'ovra statica raquinta; in'ovra interactiva testа.** Il cudesch è in model intermediar — el dа chapientscha ad in lectur che na po betg respunder. Il gieu è la valitaziun da quest model: il lectur daventa agent, la schelta ha consequenzas, e l'ovra mesira en lieu d'emprender.
+**In'ovra statica raquinta; in'ovra interactiva testa.** Il cudesch è in model intermediar — el da chapientscha ad in lectur che na po betg respunder. Il gieu è la valitaziun da quest model: il lectur daventa agent, la schelta ha consequenzas, e l'ovra mesira en lieu d'emprender.
 
 La transiziun ha trais moviments irreversibels, en urden:
 
 1. **Lectur → agent.** La persuna chala da retschaiver l'ovra e cumenza d'agir en ella. Dapi l'emprema schelta ella è testada, betg adressada.
 2. **Consequenza → feedback.** Il mund (u las autras persunas en el) respunda a la schelta. Tge che è en la vita plaun e nunvisibel daventa visibel en miniatura; il mancament daventa infurmaziun, betg puniziun.
-3. **Istorgia → mesira.** L'ovra declera avertamain tge ch'ella mesira e co. Senza quai degradescha l'interactivitad en decoraziun — il mancament da la gamificaziun en in auter custim.
+3. **Istorgia → mesira.** L'ovra declera avertamain tge ch'ella mesira e co. Senza quai degradescha l'interactivitad en decoraziun — il mancament da la gamificaziun en in auter costüm.
 
-Ed in cunfin franc... onest: ils cumenzaments pon esser sumegliants. In'ovra che sviescha dal cudesch al gieu n'annunzia betg la vieuta — ella n'ha betg basegn d'in tutorial per il format, mo da prosa avunda buna per entrar. Il lectur scuvra ch'el giuga gist cur ch'el giuga gia; questa scuverta è l'emprem eveniment mesirà.
+Ed in cunfin onest: ils cumenzaments pon esser sumegliants. In'ovra che sviescha dal cudesch al gieu n'annunzia betg la vieuta — ella n'ha betg basegn d'in tutorial per il format, mo da prosa avunda buna per entrar. Il lectur scuvra ch'el giuga gist cur ch'el giuga gia; questa scuverta è l'emprem eveniment mesirà.
 
-**Il moviment il pli profund n'è betg la valitaziun, mabain l'autovalitaziun e la creschientscha (correcziun da Nikolay, 2026-12-29).** Ina valitaziun externa mesira il giugader per insatgi auter; in'ovra interactiva vaira fa dal giugader sez quel che vesa, mesira e giuditgescha: il spivel mussa a el ses agen rait da scheltas — tge che vala per el, co ch'el agitescha sut fricziun — ed el sez pronunzia il verdikt. La valitaziun è il mecanissem; l'autovalitaziun è il senn. Ed la fin da l'autovalitaziun è **la creschientscha**: l'ovra exista per che il giugader sortia dad ella pli capabel che ch'el è entrà — capabel da dir «na» e tegnair il liom, d'enconuscher ses agen M1, da schelfer different la proxima giada. In'ovra interactiva che nota sulettamain è restada sin la mesa via: mesirà senza crescher è in attestat, betg in gieu.
+**Il moviment il pli profund n'è betg la valitaziun, mabain l'autovalitaziun e la creschientscha (correcziun da Nikolay, 2026-12-29).** Ina valitaziun externa mesira il giugader per insatgi auter; in'ovra interactiva fa dal giugader sez quel che vesa, mesira e giuditgescha: il spivel mussa a el ses agen rait da scheltas — tge che vala per el, co ch'el agitescha sut fricziun — ed el sez pronunzia il verdikt. La valitaziun è il mecanissem; l'autovalitaziun è il senn. Ed la fin da l'autovalitaziun è **la creschientscha**: l'ovra exista per che il giugader sortia dad ella pli capabel che ch'el è entrà — capabel da dir «na» e tegnair il liom, d'enconuscher ses agen M1, da schelfer different la proxima giada. In'ovra interactiva che nota sulettamain è restada sin la mesa via: mesirà senza crescher è in attestat, betg in gieu.
