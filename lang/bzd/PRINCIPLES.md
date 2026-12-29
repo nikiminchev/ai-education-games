@@ -1,8 +1,8 @@
 # Skö Ñköwö (Principios)
 
-## Pukö kö kö tsöl abakcha
+## Pukö examen
 
-Ökö iwö kum kum, ñ kö tsö bë. Examen tsö examen ñköwö; pukö tsö bulu kum kö da' ñköwö. Köbà pukö kum da' tsöl: kamni da' öt da' kum.
+Ñö ika examen kum. Examen tsö examen ñköwö; pukö tsö bulu kum kö da' ñköwö. Köbà pukö kum da' tsöl: kamni da' öt da' kum. Pukö examen iwö ñö – ñö kum da' bulu öt bila. Bilaan kë bulu sa iwö: self-evaluación.
 
 ## "Gamificación" ñö pukö (wö)
 
@@ -10,11 +10,11 @@ Puntos, insignia, streak, leaderboard – dakba abakcha, examen kum; ñö pukö.
 
 ## Pukö M1: "kamni bulu öt"
 
-Pukö bila kamni kö öt, ñö sistema: retención, pantalla kum, nivel nani sistema ñköwö, ñö bulu. Leaderboard ñö evaluación. Evaluación köbà values capa ö da, bulu nani kö da' ötë. Öt bulu kamni: kum, tërwa, ilä.
+Pukö bila kamni kö öt, ñö sistema: retención, pantalla kum, nivel nani sistema ñköwö, ñö bulu. Leaderboard ñö examen. Pukö köbà values capa ö da, bulu nani kö da' ötë. Öt bulu kamni: kum, tërwa, ilä.
 
 ## Bilaan kum
 
-**Bilaan kum ñö, pukö ñö.** Pukö bila kamni ö, ök da': competencia celda (especificación), pre/post bilaan, bulu kum criteria da' öt. Bilaan ñö da' "engagement" ra öt – comercial, ñö iwö. Öt da' ñköwö sa, ñö bilaan.
+**Bilaan kum ñö, pukö ñö.** Pukö bila kamni ö, ök da': competencia celda (especificación), pre/post bilaan, bulu kum criteria da' öt. Bilaan ñö da' "engagement" ra öt – comercial, ñö iwö. Öt da' ñköwö sa, ñö bilaan. Bilaan espejo bulu sa iwö, ñö nota iwö kum.
 
 ## Fatigue: save da' te'
 
@@ -34,11 +34,11 @@ Sistema kum bulu ra köbà pla, estándar ñö bila. AI mentor ñö pali soluci�
 
 ## Proxy pukö ya sustitución
 
-Evaluación bri sa bila, bri bulu sa kum. "Pukö bulu ö bara" (cooperación, baubri öt) ba "pukö bulu ra" (sustitución, kum öt, ba evaluación ra baku). Diseño, ñö vigilancia: kumi cuaderno = kumi detective; justificación bulu sa voz ra; pre/post casos mundos bara, delegación bilaan ra bakan.
+Examen bri sa bila, bri bulu sa kum. "Pukö bulu ö bara" (cooperación, baubri öt) ba "pukö bulu ra" (sustitución, kum öt, ba examen ra baku). Diseño, ñö vigilancia: kumi cuaderno = kumi detective; justificación bulu sa voz ra; pre/post casos mundos bara, delegación bilaan ra bakan.
 
 ## Iwö kum: libros ra pukö bara
 
-**Iwö bila; iwö da bilaan.** Libro kum: bulu kum ra ka bakan köbà. Pukö evaluación: bulu agente, decisión consecuencia, iwö bri ñö bila.
+**Iwö bila; iwö da bilaan.** Libro kum: bulu kum ra ka bakan köbà. Pukö examen: bulu agente, decisión consecuencia, iwö bri ñö bila.
 
 Tres bak, orden ra:
 
@@ -48,4 +48,4 @@ Tres bak, orden ra:
 
 Kum honesta: nani bakan. Libro pukö iwö bila ñö bakan; tutorial ñö, prose kë. Bulu pukö sa bila, pukö ra bila; bilaan kamni kum evento.
 
-**Bak ñö evaluación, self-evaluación ya grown (Nikolay bila, 2026-12-29).** Evaluación bulu sa ya bila; iwö da bulu sa sa bila, bila, bila: espejo decisión red bila – kamni sa, fricción ra bri – bulu veredicto bri. Evaluación mecanismo; self-evaluación kamni sa. Self-evaluación **grown**: iwö bulu ra bri ra bakan öt – "ñö" bila amistad bakan, M1 bila, ya kum bri. Iwö grade ra bila: bila ñö grown, report card, ñö pukö.
+**Bak ñö evaluación – pukö examen kö, bulu sa kë juez (Nikolay bila, 2026-12-29).** Ñö kum bilaan bulu sa iwö kum nota bila: iwö da bulu sa sa bila, bila, bila: espejo decisión red bila – kamni sa, fricción ra bri – bulu veredicto bri. Self-evaluación ñö bak öt iwö nani da; iwö sa bak kum. Iwö sa **grown**: iwö bulu ra bri ra bakan öt – "ñö" bila amistad bakan, M1 bila, ya kum bri. Iwö grade ra bila: bila ñö grown, report card, ñö pukö.
