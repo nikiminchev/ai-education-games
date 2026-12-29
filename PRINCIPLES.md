@@ -96,7 +96,7 @@ playing exactly when they are already playing; that discovery is the first
 measured event.
 
 **There is no evaluation here — the game is the exam, and the only judge is the
-player (Nikolay's correction, 2026-12-30).** No external measure grades the
+player (Nikolay's correction, 2026-12-29).** No external measure grades the
 player for someone else: a true interactive work makes the *player* the one who
 sees, measures and judges — the mirror shows them their own choice network,
 who counts for them, how they act under friction — and they pass the verdict
