@@ -1,8 +1,8 @@
 # İlkeler
 
-## Oyun, eğitimin değerlendirmesidir
+## Oyun, sınavın kendisidir
 
-Eğitim bir ara modeldir ve kendini yargılayamaz. Sınav, sınava uygunluğu ölçer; oyun, eylem halindeki yetkinliği ölçer. Gerçek bir oyunda bilgi sahtelenemez: tek zafer, gerekçelendirilebilir bir hamledir.
+İkinci bir sınav yoktur. Sınav, sınava uygunluğu ölçer; oyun, eylem halindeki yetkinliği ölçer. Gerçek bir oyunda bilgi sahtelenemez: tek zafer, gerekçelendirilebilir bir hamledir. Oyun sınavın kendisidir — hiçbir şey oyuncuyu dışarıdan değerlendirmez. Kalan tek ölçüt oyuncunun kendisinindir: özdeğerlendirme.
 
 ## Oyunlaştırma bir oyun değildir (çürütme)
 
@@ -10,11 +10,11 @@ Puanlar, madalyalar, seriler ve sıralamalar, formata katılımı ölçen dekora
 
 ## Oyunun M1'i: „öğrenci nasıl kazanır"
 
-Oyun, neyin sayıldığını ve kimin kazandığını kodlar. Kazanan öğrencidir, sistem değil: elde tutma, ekran süresi ve seviyeler sistemin ölçütleridir, öğrencinin değil. Sıralamalar değerlendirme değildir. Bir değerlendirme değer katmanını açıkça beyan eder ve başkaları tarafından ampirik olarak doğrulanabilir. Nihai yararlanıcı gözlemlenebilir kişiler olmalıdır: canlı, sağlıklı, onurlu.
+Oyun, neyin sayıldığını ve kimin kazandığını kodlar. Kazanan öğrencidir, sistem değil: elde tutma, ekran süresi ve seviyeler sistemin ölçütleridir, öğrencinin değil. Sıralamalar sınav değildir. Bir oyun değer katmanını açıkça beyan eder ve başkaları tarafından ampirik olarak doğrulanabilir. Nihai yararlanıcı gözlemlenebilir kişiler olmalıdır: canlı, sağlıklı, onurlu.
 
 ## Açık ölçüt zorunluluğu
 
-**Açık bir ölçüt olmadan oyun yoktur.** Oyun, neyi ve nasıl ölçtüğünü beyan etmelidir: yetkinlik hücresi (şartname), öncesi/sonrası ölçüm ve kriteri sorgulayan birisi tarafından dış doğrulama. Beyan edilmeyen bir ölçüt her zaman katılım ölçütlerine bozunur — ticari kategori, eğitim kategorisi değil. Sorgulanamayan şey doğrulanamaz.
+**Açık bir ölçüt olmadan oyun yoktur.** Oyun, neyi ve nasıl ölçtüğünü beyan etmelidir: yetkinlik hücresi (şartname), öncesi/sonrası ölçüm ve kriteri sorgulayan birisi tarafından dış doğrulama. Beyan edilmeyen bir ölçüt her zaman katılım ölçütlerine bozunur — ticari kategori, eğitim kategorisi değil. Sorgulanamayan şey doğrulanamaz. Ölçüt oyuncu için bir aynadır, başkası için bir not değil.
 
 ## Yorgunluk yönetimi: kaydetme ve durma daveti
 
@@ -34,11 +34,11 @@ Kullanıcıdan bilgi saklamış bir sistem, bu standardı destekleyen olarak kab
 
 ## Vekâletle oynama ve ajan ikamesi
 
-Değerlendirme eylemi ölçer ve eylemin bir taşıyıcısı vardır. Çizgi: „bir arkadaşıyla oynamak" (işbirliği, ikisi de öğrenir) karşısında „bir arkadaşının yerine oynamak" (ikame: biri öğrenir, diğeri değerlendirmeden çıkar). Önlemler tasarımdır, gözetim değil: bir defter = bir dedektif; gerekçeler oyuncunun kendi sesiyle olmalıdır; yeni dünyalardaki öncesi/sonrası izomorfik durumlar, ölçümün kendisinden devri açığa çıkarır.
+Sınav eylemi ölçer ve eylemin bir taşıyıcısı vardır. Çizgi: „bir arkadaşıyla oynamak" (işbirliği, ikisi de öğrenir) karşısında „bir arkadaşının yerine oynamak" (ikame: biri öğrenir, diğeri sınavdan çıkar). Önlemler tasarımdır, gözetim değil: bir defter = bir dedektif; gerekçeler oyuncunun kendi sesiyle olmalıdır; yeni dünyalardaki öncesi/sonrası izomorfik durumlar, ölçümün kendisinden devri açığa çıkarır.
 
 ## Genel ilke: statik kitaplardan etkileşimli oyunlara
 
-**Statik bir eser anlatır; etkileşimli bir eser sınar.** Kitap bir ara modeldir — karşılık veremeyen bir okuyucuya anlayış teslim eder. Oyun, o modelin değerlendirmesidir: okuyucu ajan olur, seçimin sonuçları olur ve eser öğretmek yerine ölçer.
+**Statik bir eser anlatır; etkileşimli bir eser sınar.** Kitap bir ara modeldir — karşılık veremeyen bir okuyucuya anlayış teslim eder. Oyun, o modelin sınavıdır: okuyucu ajan olur, seçimin sonuçları olur ve eser öğretmek yerine ölçer.
 
 Geçişte, sırayla, geri alınamaz üç hamle vardır:
 
@@ -48,4 +48,4 @@ Geçişte, sırayla, geri alınamaz üç hamle vardır:
 
 Ve dürüst bir sınır: başlangıçlar birbirine benzeyebilir. Kitaptan oyuna dönen bir eser dönüşü duyurmaz — format için öğreticiye ihtiyacı yoktur, yalnızca içine girilebilecek kadar iyi bir düzyazıya. Okuyucu, oynadığını tam oynarken keşfeder; o keşif ilk ölçülen olaydır.
 
-**En derin hamle değerlendirme değil, özdeğerlendirme ve büyümedir (Nikolay'ın düzeltmesi, 2026-12-29).** Dış bir değerlendirme oyuncuyu başkası için ölçer; gerçek bir etkileşimli eser, gören, ölçen ve yargılayan kişi olarak oyuncunun kendisini yapar: ayna ona kendi seçim ağını gösterir — onun için neyin sayıldığını, sürtünme altında nasıl davrandığını — ve kararı kendisi verir. Değerlendirme mekanizmadır; özdeğerlendirme anlamdır. Ve özdeğerlendirmenin amacı **büyümedir**: eser, oyuncunun ondan girdiğinden daha yetkin çıkması için vardır — „hayır" deyip bağı koruyabilme, kendi M1'ini tanıyabilme, bir dahaki sefere farklı seçebilme. Yalnızca not veren bir etkileşimli eser yolda yarıda kalmıştır: büyüme olmadan ölçüm bir karnemedir, oyun değil.
+**Burada değerlendirme yoktur — oyun sınavın kendisidir ve tek yargıç oyuncunun kendisidir (Nikolay'ın düzeltmesi, 2026-12-29).** Hiçbir dış ölçüt oyuncuyu başkası için notlandırmaz: gerçek bir etkileşimli eser, gören, ölçen ve yargılayan kişi olarak oyuncunun kendisini yapar: ayna ona kendi seçim ağını gösterir — onun için neyin sayıldığını, sürtünme altında nasıl davrandığını — ve kararı kendisi verir. Özdeğerlendirme diğerleri arasındaki en derin hamle değildir; tek hamledir. Ve amacı **büyümedir**: eser, oyuncunun ondan girdiğinden daha yetkin çıkması için vardır — „hayır" deyip bağı koruyabilme, kendi M1'ini tanıyabilme, bir dahaki sefere farklı seçebilme. Yalnızca not veren bir etkileşimli eser yolda yarıda kalmıştır: büyüme olmadan ölçüm bir karnemedir, oyun değil.
