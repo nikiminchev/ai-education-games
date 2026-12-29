@@ -24,7 +24,7 @@ Kui mängija näitab väsimust, kutsub mäng üles salvestama ja katkestab sessi
 - Vabatahtlik jätkamine jääb võimalikuks (autonoomia tee ja tempo üle), kuid mäng logib väsimussündmuse ja oma ettepaneku; keeldumise määr on iseenesest andmed.
 - Mäng, kes ei saa endale lubada mängijat kaotada, mõõdab kaasamist; mäng, kes sessiooni lõpetab, mõõdab õpilast.
 
-**Pädevuse piir:** mis on väsimus ja millised on selle märgid, on teiste teaduste aine. See projekt seda ei defineeri. Väsimus on väline vahemudel, mille tarnivad asjakohased teadused; mäng defineerib ainult liidese — väsimussignaalі sisse, mida disain tarbib, sellega konkureerivate teaduslike rakendustega. Iga eksperimendis kasutatav signaal tuleb importida, tsiteerida ja kuulutada asendatavaks, mitte kunagi siin välja mõelda.
+**Pädevuse piir:** mis on väsimus ja millised on selle märgid, on teiste teaduste aine. See projekt seda ei defineeri. Väsimus on väline vahemudel, mille tarnivad asjakohased teadused; mäng defineerib ainult liidese — väsimussignaali sisse, mida disain tarbib, sellega konkureerivate teaduslike rakendustega. Iga eksperimendis kasutatav signaal tuleb importida, tsiteerida ja kuulutada asendatavaks, mitte kunagi siin välja mõelda.
 
 ## Juurdepääs teadmistele
 

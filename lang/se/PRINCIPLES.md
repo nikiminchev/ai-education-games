@@ -28,7 +28,7 @@ Go spealledeaddji čájeha váhepmivuođa, speallu eggida vurket ja gaskkilda se
 
 ## Gáibadus dieđu birra
 
-Go sistem lea čiehhán dieđu geavaheddji, dat ii dohppejuvvon dán standárda doallin. AI-oahpaheaddji ii goasse geavat čovdosa, ii goasse evttoha ja ii goasse komenterе geavahusaid árvvolašvuođa šearradagas, ja blokkere dušše ođđasmeahttun geavahusaid.
+Go sistem lea čiehhán dieđu geavaheddji, dat ii dohppejuvvon dán standárda doallin. AI-oahpaheaddji ii goasse geavat čovdosa, ii goasse evttoha ja ii goasse komentere geavahusaid árvvolašvuođa šearradagas, ja blokkere dušše ođđasmeahttun geavahusaid.
 
 > Не се приема за поддържаща този стандарт система, която е укрила знания от потребителя.
 

@@ -24,7 +24,7 @@ Kai žaidėjas rodo nuovargį, žaidimas ragina išsaugoti ir nutraukia sesiją.
 - Savanoriškas tęsimas lieka galimas (autonomija keliui ir tempui), bet žaidimas registruoja nuovargio įvykį ir savo pasiūlymą; atsisakymo dažnis pats savaime yra duomenys.
 - Žaidimas, kuris negali sau leisti prarasti žaidėjo, matuoja įsitraukimą; žaidimas, kuris baigia sesiją, matuoja mokinį.
 
-**Kompetencijos riba:** kas yra nuovargis ir kokie jo ženklai yra kitų mokslų dalykas. Šis projektas to neapibrėžia. Nuovargis yra išorinis tarpinis modelis, tiekiamas atitinkamų mokslų; žaidimas apibrėžia tik sąsają — nuovargio signalo įvestį, kurią dizainas vartojа, su konkuruojančiais moksliniais įgyvendinimais už jos. Kiekvienas eksperimente naudojamas signalas turi būti importuotas, cituotas ir paskelbtas keičiamu, niekada čia neišrastas.
+**Kompetencijos riba:** kas yra nuovargis ir kokie jo ženklai yra kitų mokslų dalykas. Šis projektas to neapibrėžia. Nuovargis yra išorinis tarpinis modelis, tiekiamas atitinkamų mokslų; žaidimas apibrėžia tik sąsają — nuovargio signalo įvestį, kurią dizainas vartoja, su konkuruojančiais moksliniais įgyvendinimais už jos. Kiekvienas eksperimente naudojamas signalas turi būti importuotas, cituotas ir paskelbtas keičiamu, niekada čia neišrastas.
 
 ## Prieiga prie žinių
 
@@ -34,7 +34,7 @@ Sistema, kuri paslėpė žinias nuo naudotojo, nėra priimama kaip palaikanti š
 
 ## Žaidimas per atstovą ir agento pakeitimas
 
-Egzaminas matuoja veiksmą, o veiksmas turi nešėją. Ribа: „žaisti su draugu" (bendradarbiavimas, abu mokosi) prieš „žaisti vietoj draugo" (substitucija: vienas mokosi, kitas išeina iš egzamino). Kontrapriemonės yra dizainas, ne stebėjimas: vienas sąsiuvinis = vienas detektyvas; pagrindimai turi būti paties žaidėjo balsu; prieš/po izomorfiniai atvejai naujuose pasauliuose atskleidžia delegavimą iš paties matavimo.
+Egzaminas matuoja veiksmą, o veiksmas turi nešėją. Riba: „žaisti su draugu" (bendradarbiavimas, abu mokosi) prieš „žaisti vietoj draugo" (substitucija: vienas mokosi, kitas išeina iš egzamino). Kontrapriemonės yra dizainas, ne stebėjimas: vienas sąsiuvinis = vienas detektyvas; pagrindimai turi būti paties žaidėjo balsu; prieš/po izomorfiniai atvejai naujuose pasauliuose atskleidžia delegavimą iš paties matavimo.
 
 ## Bendrasis principas: nuo statinių knygų prie interaktyvių žaidimų
 
@@ -46,6 +46,6 @@ Perėjimas turi tris negrįžtamus ėjimus, eilės tvarka:
 2. **Pasekmė → grįžtamasis ryšys.** Pasaulis (ar kiti žmonės jame) atsako į pasirinkimą. Kas gyvenime yra lėta ir nematoma, tampa matoma miniatiūroje; nesėkmė tampa informacija, ne bausme.
 3. **Istorija → matmuo.** Kūrinys atvirai deklaruoja, ką matuoja ir kaip. Be to interaktyvumas degraduoja iki dekoracijos — gamifikacijos nesėkmė kitu kostiumu.
 
-Ir viena sąžininga riba: pradžios gali būti panašios. Kūrinys, kuris sukasi iš knygos į žaidimą, nepranešа posūkio — jam nereikia formato pamokos, tik pakankamai geros prozos, kad būtų galima į ją įeiti. Skaitytojas atranda, kad žaidžia, būtent tada, kai jau žaidžia; tas atradimas yra pirmasis įmatuotas įvykis.
+Ir viena sąžininga riba: pradžios gali būti panašios. Kūrinys, kuris sukasi iš knygos į žaidimą, nepraneša posūkio — jam nereikia formato pamokos, tik pakankamai geros prozos, kad būtų galima į ją įeiti. Skaitytojas atranda, kad žaidžia, būtent tada, kai jau žaidžia; tas atradimas yra pirmasis įmatuotas įvykis.
 
 **Čia nėra vertinimo — žaidimas yra egzaminas, o vienintelis teisėjas yra žaidėjas (Nikolajaus pataisymas, 2026-12-29).** Jokia išorinė matis nepažymi žaidėjo kam nors kitam: tikras interaktyvus kūrinys padaro patį žaidėją tą, kuris mato, matuoja ir teisia — veidrodis jam parodo jo paties pasirinkimų tinklą, kas jam svarbu, kaip jis veikia trinties metu — ir jis pats ištaria verdiktą. Savivertinimas nėra giliausias ėjimas tarp kitų; jis yra vienintelis ėjimas. O jo tikslas yra **augimas**: kūrinys egzistuoja, kad žaidėjas išeitų iš jo labiau pajėgus, negu įėjo — pajėgus pasakyti „ne" ir išlaikyti ryšį, atpažinti savo M1, kitą kartą rinktis kitaip. Interaktyvus kūrinys, kuris tik pažymi, sustojo pusiaukelėje: išmatuota be užauginto yra pažymų knygelė, ne žaidimas.
