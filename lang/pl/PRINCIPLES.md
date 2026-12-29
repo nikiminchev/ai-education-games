@@ -1,8 +1,8 @@
 # Zasady
 
-## Gra jest ewaluacją edukacji
+## Gra jest egzaminem
 
-Edukacja jest modelem pośrednim i nie może sama siebie sądzić. Egzamin mierzy zgodność z formatem egzaminu; gra mierzy kompetencję w działaniu. W prawdziwej grze wiedza jest niefalsyfikowalna: jedyną wygraną jest uzasadniony ruch.
+Nie ma drugiego egzaminu. Egzamin mierzy zgodność z formatem egzaminu; gra mierzy kompetencję w działaniu. W prawdziwej grze wiedza jest niefalsyfikowalna: jedyną wygraną jest uzasadniony ruch. Gra jest samym egzaminem — nic nie ocenia gracza z zewnątrz. Jedyna miara, która pozostaje, należy do samego gracza: samoocena.
 
 ## Grywalizacja nie jest grą (obalenie)
 
@@ -10,11 +10,11 @@ Punkty, odznaki, serie i rankingi to dekoracja mierząca zaangażowanie w format
 
 ## M1 gry: „jak wygrywa uczeń"
 
-Gra koduje, kto się liczy i kto wygrywa. Wygrywa uczeń, nie system: retencja, czas ekranowy i poziomy są metrykami systemu, nie ucznia. Rankingi nie są ewaluacjami. Ewaluacja jawnie deklaruje swoją nadrzędną warstwę wartości i jest empirycznie weryfikowalna przez innych. Ostatecznym beneficjentem muszą być obserwowalni ludzie: żywi, zdrowi, z godnością.
+Gra koduje, kto się liczy i kto wygrywa. Wygrywa uczeń, nie system: retencja, czas ekranowy i poziomy są metrykami systemu, nie ucznia. Rankingi nie są egzaminami. Gra jawnie deklaruje swoją nadrzędną warstwę wartości i jest empirycznie weryfikowalna przez innych. Ostatecznym beneficjentem muszą być obserwowalni ludzie: żywi, zdrowi, z godnością.
 
 ## Wymóg jawnej miary
 
-**Bez jawnej miary nie ma gry.** Gra musi zadeklarować, co mierzy i jak: komórka kompetencji (specyfikacja), pomiar przed/po i zewnętrzna weryfikacja przez kogoś, kto kwestionuje kryterium. Niezadeklarowana miara zawsze degeneruje się do metryk zaangażowania — kategorii komercyjnej, nie edukacyjnej. Czego nie można kwestionować, tego nie można zweryfikować.
+**Bez jawnej miary nie ma gry.** Gra musi zadeklarować, co mierzy i jak: komórka kompetencji (specyfikacja), pomiar przed/po i zewnętrzna weryfikacja przez kogoś, kto kwestionuje kryterium. Niezadeklarowana miara zawsze degeneruje się do metryk zaangażowania — kategorii komercyjnej, nie edukacyjnej. Czego nie można kwestionować, tego nie można zweryfikować. Miara jest lustrem dla gracza, nie oceną dla kogoś innego.
 
 ## Postępowanie ze zmęczeniem: zachęta do zapisu i przerwy
 
@@ -34,11 +34,11 @@ System, który ukrył wiedzę przed użytkownikiem, nie jest uznawany za wspiera
 
 ## Gra przez pełnomocnika i podmiana agenta
 
-Ewaluacja mierzy działanie, a działanie ma nosiciela. Granica: „gra z przyjacielem" (współpraca, obaj się uczą) kontra „gra zamiast przyjaciela" (substytucja: jeden się uczy, drugi wychodzi z ewaluacji). Przeciwdziałania są projektem, nie inwigilacją: jeden notes = jeden detektyw; uzasadnienia muszą być głosem samego gracza; izomorficzne przypadki przed/po w nowych światach obnażają delegowanie z samego pomiaru.
+Egzamin mierzy działanie, a działanie ma nosiciela. Granica: „gra z przyjacielem" (współpraca, obaj się uczą) kontra „gra zamiast przyjaciela" (substytucja: jeden się uczy, drugi wychodzi z egzaminu). Przeciwdziałania są projektem, nie inwigilacją: jeden notes = jeden detektyw; uzasadnienia muszą być głosem samego gracza; izomorficzne przypadki przed/po w nowych światach obnażają delegowanie z samego pomiaru.
 
 ## Zasada ogólna: od statycznych książek do interaktywnych gier
 
-**Dzieło statyczne opowiada; dzieło interaktywne testuje.** Książka jest modelem pośrednim — dostarcza zrozumienie czytelnikowi, który nie może odpowiedzieć. Gra jest ewaluacją tego modelu: czytelnik staje się agentem, wybór ma konsekwencje, a dzieło mierzy zamiast uczyć.
+**Dzieło statyczne opowiada; dzieło interaktywne testuje.** Książka jest modelem pośrednim — dostarcza zrozumienie czytelnikowi, który nie może odpowiedzieć. Gra jest egzaminem tego modelu: czytelnik staje się agentem, wybór ma konsekwencje, a dzieło mierzy zamiast uczyć.
 
 Przejście ma trzy nieodwracalne ruchy, w kolejności:
 
@@ -48,4 +48,4 @@ Przejście ma trzy nieodwracalne ruchy, w kolejności:
 
 I jedna uczciwa granica: początki mogą być podobne. Dzieło, które skręca z książki w grę, nie zapowiada tego skrętu — nie potrzebuje samouczka formatu, tylko prozy na tyle dobrej, by dało się w nią wejść. Czytelnik odkrywa, że gra, dokładnie wtedy, gdy już gra; to odkrycie jest pierwszym mierzonym zdarzeniem.
 
-**Najgłębszy ruch to nie ewaluacja, lecz samoewaluacja i wzrost (korekta Nikolaya, 2026-12-29).** Zewnętrzna ewaluacja mierzy gracza dla kogoś innego; prawdziwe dzieło interaktywne sprawia, że to gracz jest tym, kto widzi, mierzy i sądzi: lustro pokazuje mu jego własną sieć wyborów — kto się dla niego liczy, jak działa pod tarciem — a on sam wydaje wyrok. Ewaluacja jest mechanizmem; samoewaluacja jest sensem. A celem samoewaluacji jest **wzrost**: dzieło istnieje po to, by gracz wyszedł z niego zdolniejszy, niż wszedł — zdolny powiedzieć „nie" i zachować więź, rozpoznać własne M1, następnym razem wybrać inaczej. Dzieło interaktywne, które tylko ocenia, zatrzymało się w pół drogi: zmierzone bez wzrostu to świadectwo szkolne, nie gra.
+**Nie ma tu ewaluacji — gra jest egzaminem, a jedynym sędzią jest gracz (korekta Nikolaya, 2026-12-29).** Żadna zewnętrzna miara nie ocenia gracza dla kogoś innego: prawdziwe dzieło interaktywne sprawia, że to gracz jest tym, kto widzi, mierzy i sądzi — lustro pokazuje mu jego własną sieć wyborów, kto się dla niego liczy, jak działa pod tarciem — a on sam wydaje wyrok. Samoocena nie jest najgłębszym ruchem pośród innych; jest jedynym ruchem. A jej celem jest **wzrost**: dzieło istnieje po to, by gracz wyszedł z niego zdolniejszy, niż wszedł — zdolny powiedzieć „nie" i zachować więź, rozpoznać własne M1, następnym razem wybrać inaczej. Dzieło interaktywne, które tylko ocenia, zatrzymało się w pół drogi: zmierzone bez wzrostu to świadectwo szkolne, nie gra.
