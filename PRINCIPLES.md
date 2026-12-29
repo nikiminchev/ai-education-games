@@ -77,12 +77,12 @@ and the work measures instead of teaching.
 
 The transition has three irreversible moves, in order:
 
-1. **Reader → agent.** The person stops receiving the work and starts acting
+1. **Reader -> agent.** The person stops receiving the work and starts acting
    inside it. From the first choice onward they are tested, not addressed.
-2. **Consequence → feedback.** The world (or the other people in it) responds
+2. **Consequence -> feedback.** The world (or the other people in it) responds
    to the choice. What in life is slow and invisible becomes visible in
    miniature; failure becomes information, not punishment.
-3. **Story → measure.** The work openly declares what it measures and how.
+3. **Story -> measure.** The work openly declares what it measures and how.
    Without this, interactivity degrades into decoration — the gamification
    failure in another costume.
 
@@ -91,3 +91,15 @@ book to game does not announce the turn — it does not need a tutorial for the
 format, only prose good enough to be entered. The reader discovers they are
 playing exactly when they are already playing; that discovery is the first
 measured event.
+
+**The deepest move is not evaluation but self-evaluation and growth (Nikolay's
+correction, 2026-12-29).** An external eval measures the player for someone
+else; a true interactive work makes the *player* the one who sees, measures and
+judges: the mirror shows them their own choice network — who counts for them,
+how they act under friction — and they pass the verdict themselves. Evaluation
+is the mechanism; self-evaluation is the point. And the purpose of
+self-evaluation is **growth**: the work exists so the player exits it more
+capable than they entered — able to say "no" and keep the bond, to recognize
+their own M1, to choose differently next time. An interactive work that only
+grades has stopped halfway: measured without grown is a report card, not a
+game.
