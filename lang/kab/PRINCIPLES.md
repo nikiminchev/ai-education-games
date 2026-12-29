@@ -1,8 +1,8 @@
 # Ilugan igejdan
 
-## Urar d teqdiḍt n uselmed
+## Urar d lexamen
 
-Aselmed d tnaddit talemast, ur izmir ara ad yehkem ɣef yiman-is. Lqerrun (lexamen) yeḥedda ilugan n tsedditt-is; urar yettḥedda tamussni deg umahil. Tamussni deg urar n tidet ur tettweḥres ara: anwaḍ n tiddin d ulgem n teqdiḍt kan.
+Ulac examen wis sin. Lqerrun (lexamen) yeḥedda ilugan n tsedditt-is; urar yettḥedda tamussni deg umahil. Tamussni deg urar n tidet ur tettweḥres ara: anwaḍ n tiddin d ulgem n teqdiḍt kan. Urar d lexamen iman-is — ulac acu i yeḥeddan massal seg berra. Asafar i d-yeqqimen d win n massal iman-is: teqdiḍt n yiman-is.
 
 ## Talɣi n wurar d-ur urar (rrefu)
 
@@ -10,11 +10,11 @@ Tiqiḍin, timlillin, iserdisen akked tfelwin n wid yewwḍen deg wenjar, d ccer
 
 ## M1 n wurar: «melmi tettwasnaṭḍa ameḥdu»
 
-Urar issefk ad d-yini anwa i yeḥettan. Amassel (anelmad) i ittedden ur netti d netta ay d-anwa, mačči unagraw: timḍelt, akud deg ugdil akked iswiren d isekfa n unagraw, mačči n wamelmad. Tiwsiwin... Tiqdiḍin n ccekl (leaderboards) mačči d teqdiḍin. Teqdiḍt tettmel tutci n wazrar-is s wudem inglan, tzmir tettwasekyis s temsirḍa. Agmaḍ ilawen amezwar urbedd-a kan d imdanen yettbanen: d-llan, d-imeqranen, s tlellit (s tugdi).
+Urar issefk ad d-yini anwa i yeḥettan. Amassel (anelmad) i ittedden ur netti d netta ay d-anwa, mačči unagraw: timḍelt, akud deg ugdil akked iswiren d isekfa n unagraw, mačči n wamelmad. Tiqdiḍin n ccekl (leaderboards) mačči d ilexamen. Urar yettmel tutci n wazrar-is s wudem inglan, tzmir tettwasekyis s temsirḍa. Agmaḍ ilawen amezwar urbedd-a kan d imdanen yettbanen: d-llan, d-imeqranen, s tlellit (s tugdi).
 
 ## Asuter n usafar iḍanen
 
-**Ma ulac usafar inesli, ur yelli wurar.** Urar isefk ad d-yini acu i yeṭṭef, d acu i yeḥedda, d melmi: taddit n tussna (asentel), asafay send deffir (pre/post), akked usenqed seg wemdan icceḍden asentel. Usafar ur nenni ihi yettazal ɣer isekfa n ccekt (engagement), mačči deg uselmed. Ayen ur nelli d imenḍal deg usenqed ur yettwasefraren.
+**Ma ulac usafar inesli, ur yelli wurar.** Urar isefk ad d-yini acu i yeṭṭef, d acu i yeḥedda, d melmi: taddit n tussna (asentel), asafay send deffir (pre/post), akked usenqed seg wemdan icceḍden asentel. Usafar ur nenni ihi yettazal ɣer isekfa n ccekt (engagement), mačči deg uselmed. Ayen ur nelli d imenḍal deg usenqed ur yettwasefraren. Asafar d usignu i massal, mačči d tazmilt i wayeḍ.
 
 ## Timhelt n weksum: anu ɣer useḥbes
 
@@ -34,13 +34,13 @@ Unagraw i yeḥbes tmussni ɣef usekkil amassil ur yettwaqbel ara d asammar i wu
 
 ## Urar s uxellil (proxy) akked uselbi n uxellil
 
-Teqdiḍt tettḥedda algem. Algem ɣures ameddakel-is. Talist: «uraren akked d aseddax» (timhelt, sin ad lemden) neɣ «uraren deg umseddax» (uselbi, yiwen ad yelmed, wayeḍ ad iffɣen si teqdiḍt). Tisura: asentel, mačči timẓerwa: yiwen n ukaydud = yiwen n uneqqis (detective); ilugan isefk ad ilin s wawal n wemassal iman-is; tiɣawsiwin send/deffir, timanin, deg iḥricen imaynuten, ad d-glunt uselbi si teqdiḍt iman-is.
+Lexamen yettḥedda algem. Algem ɣures ameddakel-is. Talist: «uraren akked d aseddax» (timhelt, sin ad lemden) neɣ «uraren deg umseddax» (uselbi, yiwen ad yelmed, wayeḍ ad iffɣen si lexamen). Tisura: asentel, mačči timẓerwa: yiwen n ukaydud = yiwen n uneqqis (detective); ilugan isefk ad ilin s wawal n wemassal iman-is; tiɣawsiwin send/deffir, timanin, deg iḥricen imaynuten, ad d-glunt uselbi si teqdiḍt iman-is.
 
 ## Alugan amatu: seg yiberdan ineggbun (static) ar yinagrawen
 
-**Asellel yett-ini d-ini; asellel aneggbun (interactive) isekyis.** Adlis d tneɣruft talemast: ittakk-d fham i wemɣar neẓẓa... i uneɣrum ur nelli d amezwar ad yernu. Urar d teqdiḍt n tneɣruft-agi: amɣar yettwaḥseb d axellil, talɣemt tessefk ad tili, asellel isefk ad yeḥed, ad ibeddil asegzi.
+**Asellel yett-ini d-ini; asellel aneggbun (interactive) isekyis.** Adlis d tneɣruft talemast: ittakk-d fham i wemɣar neẓẓa... i uneɣrum ur nelli d amezwar ad yernu. Urar d lexamen n tneɣruft-agi: amɣar yettwaḥseb d axellil, talɣemt tessefk ad tili, asellel isefk ad yeḥed, ad ibeddil asegzi.
 
-Yella wudem kerḍaɣel? Ah, ad naru: asiweḍ deg tlata n yiḥricen i ur nelli tikkelt nniḍen:
+Asiweḍ deg tlata n yiḥricen i ur nelli tikkelt nniḍen:
 
 1. **Amɣar → axellil.** Mdanen ḥerren tigejdit n usellel, semmeden tazmert-nsen ad xlun (act) deg-s. Deg talɣemt tamezwarut id-yekfan ttwaḥeḍren, mačči ttwanexdam.
 2. **Tagrumma → talɣa (feedback).** Aɣlan (neɣ wemdan-nniḍen) ad yernu ɣer talɣemt. Ayen d-lweḥc deg tudert, meqqren, ur ittbanen, deg tneɣruft tameẓẓyant ittban-d; axseṛ yettwaḥseb d talɣut, mačči d aqerru.
@@ -48,4 +48,4 @@ Yella wudem kerḍaɣel? Ah, ad naru: asiweḍ deg tlata n yiḥricen i ur nelli
 
 Akken yella weḥduz iman: tiwsiwin zemrent ad mudent. Asellel i ibedden seg wadlis ar urar ur id-ittwamelen ara aselmed-agi; ur isefk asenfum, ad yelhu kan idris (prose) i d-ttidirem. Amɣar ad yaf iman-is yetturar di lawan ideg yetturar; tiddin-agi d tamezwarut yettwaḥeddren.
 
-**Algem afellay mačči d teqdiḍt, d teqdiḍt n yiman-is (self-evaluation) akked unnur (correction n Nikolay, 2026-12-29).** Teqdiḍt n berra tettḥeda massal i wayeḍ; asellel n tidet ad yexdem **massal** iman-is ay d-anwa i yeẓren, i yeḥedan, i yeḥekmen: d usignu ittfin-as talɣi n tifin n talɣem-ines, anwa i yeḥetṭan, d-acu i yexdem di tizi n usekti, d netta i d-imuḍu. Teqdiḍt d wallal (mechanism); teqdiḍt n yiman-is d ayen i d-ittwassnen. Ayen d-isefka teqdiḍt n yiman-is d **unnur (growth)**: asellel yella akken massal ad iffɣen seg-s yeǧǧehden aydeg i d-yekfa, ad izmir ad yini «uḥu-t» ad yeqqim wawal, ad imentel M1-is, ad ifren s wudem-nniḍen i tikkelt-nniḍen. Asellel aneggbun i d-ittunefken kan iqerruten yeḥbes di tlemmast n ubrid: yewweḍ d-tiṭṭaf, mačči unnur, d-takarra, mačči urar.
+**Dagi ulac teqdiḍt — urar d lexamen, d massal iman-is ay d-anwa i yeḥekmen (correction n Nikolay, 2026-12-29).** Ulac asafar n berra i d-ittakken tazmilt i massal i wayeḍ: asellel n tidet ad yexdem **massal** iman-is ay d-anwa i yeẓren, i yeḥedan, i yeḥekmen: d usignu ittfin-as talɣi n tifin n talɣem-ines, anwa i yeḥetṭan, d-acu i yexdem di tizi n usekti, d netta i d-imuḍu. Teqdiḍt n yiman-is mačči d tiddit tafellayt gar tiditin nniḍen; nettat d tidit-a tanecta kan. Ayen d-isefka teqdiḍt n yiman-is d **unnur (growth)**: asellel yella akken massal ad iffɣen seg-s yeǧǧehden aydeg i d-yekfa, ad izmir ad yini «uḥu-t» ad yeqqim wawal, ad imentel M1-is, ad ifren s wudem-nniḍen i tikkelt-nniḍen. Asellel aneggbun i d-ittunefken kan iqerruten yeḥbes di tlemmast n ubrid: yewweḍ d-tiṭṭaf, mačči unnur, d-takarra, mačči urar.
