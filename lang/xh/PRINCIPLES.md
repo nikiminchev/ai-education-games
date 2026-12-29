@@ -1,8 +1,8 @@
 # Iimveliso
 
-## Umdlalo wokuvavanywa lokufundisa
+## Umdlalo nguvavanyo
 
-Ufundo lwenkqubo eliphakathi ekutheni kwayo, ayikwazi ukuzisiza ngokwayo. Iviwo ilinganisa ukuthobela umthetho wefomathi yeviwo; umdlalo ulinganisa ulwazi olusebenzayo. Ulwazi kumdlalo wenene alunakubhidwa: iphulo elinye lonyuse kukuphumelela kwisigqibo esinesizathu.
+Ayikho vavanyo lesibini. Iviwo ilinganisa ukuthobela umthetho wefomathi yeviwo; umdlalo ulinganisa ulwazi olusebenzayo. Ulwazi kumdlalo wenene alunakubhidwa: iphulo elinye lonyuse kukuphumelela kwisigqibo esinesizathu. Umdlalo nguvavanyo ngokwawo — akukho okulinganisa umdlali ngaphandle. Umlinganiselo oseleyo ngowomdlali ngokwawo: ukuzivavanya.
 
 ## I-gamification asingomdlalo (ukuphikisa)
 
@@ -10,11 +10,11 @@ Amaqakuva, iibheji, imivalo yemihla nobuhle bokudada phakathi ziyohlaziyo ezilin
 
 ## I-M1 womdlalo: "uthi umfundi uphumelela njani"
 
-Umdlalo ubhala ubani obalwa nobani ophumelelayo. Umfundi uphumelela, hayi inkonzo: ukugcina, ixesha kwisikrini kunye neenqanaba ziimlinganiselo zenkonzo, azizo zamanfundi. Oodada abavelayo asizovavanywa. Ivavanyo ichaza ngokucacileyo ulwahlulo lwezinto ezinxibelelanayo zokuzala, ibe inokukhonjiswa ngabanye ngokwesiphephandaba. Umzuzwana wokugcina kufuneka abe ngabantu ababonakalayo: baphila, benempilo, benobulumko.
+Umdlalo ubhala ubani obalwa nobani ophumelelayo. Umfundi uphumelela, hayi inkonzo: ukugcina, ixesha kwisikrini kunye neenqanaba ziimlinganiselo zenkonzo, azizo zamanfundi. Oodada abavelayo asizovavanywa. Umdlalo uchaza ngokucacileyo ulwahlulo lwezinto ezinxibelelanayo zokuzala, ibe inokukhonjiswa ngabanye ngokwesiphephandaba. Umzuzwana wokugcina kufuneka abe ngabantu ababonakalayo: baphila, benempilo, benobulumko.
 
 ## Ifuneko lomlinganiselo ochaziweyo
 
-**Ngaphandle komlinganiselo ochaziweyo, akukho mdlalo.** Umdlalo kufuneka uthi ulinganisa ntoni njani: iseli yolwazi olusebenzayo (inkcazelo), umlinganiselo wangaphambili/wangaphambili kunye nokuqinisekiswa kwangaphandle lomntu ophikisa isigqibo. Umlinganiselo ongachaziweyo uyelelwa njalo kwiimetric zokuthintana — inkqubo yorhwebo, hayi yomfundiso. Into engaphikiswayo ayinakuqinisekiswa.
+**Ngaphandle komlinganiselo ochaziweyo, akukho mdlalo.** Umdlalo kufuneka uthi ulinganisa ntoni njani: iseli yolwazi olusebenzayo (inkcazelo), umlinganiselo wangaphambili/wangaphambili kunye nokuqinisekiswa kwangaphandle lomntu ophikisa isigqibo. Umlinganiselo ongachaziweyo uyelelwa njalo kwiimetric zokuthintana — inkqubo yorhwebo, hayi yomfundiso. Into engaphikiswayo ayinakuqinisekiswa. Umlinganiselo sisibuko somdlali, hayi isiphumo somnye.
 
 ## Ukwongeza okukhathalayo: aletha ukugcina nikumisa
 
@@ -52,4 +52,4 @@ Uguqulo lunamanyathelo amathathu angabuyiswa, ngokwesikhomba:
 
 Kwaye umda omnye wenyaniso: iintambo zinokufana. Umsebenzi oshintshela ukusencwadini ukuya kumdlalo akuchazisi ukuhlehla — akudingi isikhombisi sefomathi, kuphela indaba enhle ngokwaneleyo yokungena. Umfundi ufumana ukudlala ngeso sikhathi esidla; loo nyaniso sisiganeko sokuqala esilinganisiweyo.
 
-**Isinyathelo esiphezulu asilovavanyo, sisivavanyo sowazi nokukhula (ulungiso lukaNikolay, 2026-12-29).** Ivavanyo langaphandle lilinganisa umdlali ngenxa yenye; umsebenziwenene ojongileyo wenza *umdlali* lowo obona, amlinganise aqagule: isibuko sibonisa inethiwekhi yeesigqibo zakhe — ubani obalwa yena, ukusebenza njani ngaphantsi kokungqingqwa — yaye yena uzinika isigqibo. Ivavanyo isisixhobo; ukuzivavanya yinjongo. Futhi injongo yokuzivavanya kukukhula: umsebenzi ukhona ukuba umdlali aphume kwo enelwazi elingaphezulu lelo awangena ngalo — akwazi ukuthi "hayi" aze agcine ubudlelwane, azi i-M1 yakhe, akhethe ngokwahlukileyo kwixesha elizayo. Umsebenzi ojongileyo ogcina kuphela umbhalo wamanqaku umile esigabeni: ukulinganisiwe ngaphandle kokukhula sisatifikhejedi, hayi umdlalo.
+**Apha akukho vavanyo lokulingisa — umdlalo nguvavanyo, igwetha elinye ngumdlali (ulungiso lukaNikolay, 2026-12-29).** Akukho mlinganiselo wangaphandle onikeza umdlali amaphuzu ngenxa yenye: umsebenziwenene ojongileyo wenza *umdlali* lowo obona, amlinganise aqagule: isibuko sibonisa inethiwekhi yeesigqibo zakhe — ubani obalwa yena, ukusebenza njani ngaphantsi kokungqingqwa — yaye yena uzinika isigqibo. Ukuzivavanya akusonyathelo esiphezulu phakathi kokunye; sisinyathelo esisodwa. Futhi injongo yaso kukukhula: umsebenzi ukhona ukuba umdlali aphume kwo enelwazi elingaphezulu lelo awangena ngalo — akwazi ukuthi "hayi" aze agcine ubudlelwane, azi i-M1 yakhe, akhethe ngokwahlukileyo kwixesha elizayo. Umsebenzi ojongileyo ogcina kuphela umbhalo wamanqaku umile esigabeni: ukulinganisiwe ngaphandle kokukhula sisatifikhejedi, hayi umdlalo.
