@@ -4,7 +4,7 @@ The project's documents, translated into the languages of Europe — all 24 offi
 
 ## Structure
 
-Each language lives in its own directory: `lang/{code}/`. Each directory holds that language's translations of the project's documents — `README.md` first, with `PRINCIPLES.md` and the other documents being added progressively. A translation is a competing implementation of the same specification: additions and native-speaker reviews are welcome by pull request.
+Each language lives in its own directory: `lang/{code}/`. Each directory holds that language's translations of the project's documents — `README.md` and `PRINCIPLES.md`, both complete for all 68 languages, with the other documents to follow. A translation is a competing implementation of the same specification: additions and native-speaker reviews are welcome by pull request.
 
 ## Official EU languages (24)
 
