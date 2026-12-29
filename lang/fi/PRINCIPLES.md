@@ -1,8 +1,8 @@
 # Periaatteet
 
-## Peli on koulutuksen arviointi
+## Peli on koe
 
-Koulutus on väl Malli eikä voi tuomita itseään. Koe mittaa vaatimustenmukaisuutta kokeen muodolle; peli mittaa osaamista toiminnassa. Todellisessa pelissä tietoa ei voi väärentää: ainoa voitto on perusteltu siirto.
+Toista koetta ei ole. Koe mittaa vaatimustenmukaisuutta kokeen muodolle; peli mittaa osaamista toiminnassa. Todellisessa pelissä tietoa ei voi väärentää: ainoa voitto on perusteltu siirto. Peli on itse koe — mikään ei arvioi pelaajaa ulkopuolelta. Ainoa jäljelle jäävä mitta on pelaajan oma: itsearviointi.
 
 ## Pelillistäminen ei ole peli (kumoaminen)
 
@@ -10,11 +10,11 @@ Pisteet, merkit, putket ja ranking-listat ovat koriste, joka mittaa sitoutumista
 
 ## Pelin M1: „miten oppilas voittaa"
 
-Peli koodaa, kenellä on merkitystä ja kuka voittaa. Oppilas voittaa, ei järjestelmä: pysyvyys, ruutuaika ja tasot ovat järjestelmän metriikoita, eivät oppilaan. Ranking-listat eivät ole arviointeja. Arviointi julistaa avoimesti arvoineen ylemmän kerroksen ja on muiden empiirisesti todennettavissa. Lopullinen hyödynsaajan on oltava havaittavia ihmisiä: eläviä, terveitä, arvokkaita.
+Peli koodaa, kenellä on merkitystä ja kuka voittaa. Oppilas voittaa, ei järjestelmä: pysyvyys, ruutuaika ja tasot ovat järjestelmän metriikoita, eivät oppilaan. Ranking-listat eivät ole kokeita. Peli julistaa avoimesti arvoineen ylemmän kerroksen ja on muiden empiirisesti todennettavissa. Lopullinen hyödynsaajan on oltava havaittavia ihmisiä: eläviä, terveitä, arvokkaita.
 
 ## Eksplisiittisen mitan vaatimus
 
-**Ilman eksplisiittistä mittaa ei ole peliä.** Pelin on julistettava, mitä se mittaa ja miten: osaamisrivi (spesifikaatio), ennen/jälkeen-mittaus ja ulkoinen tarkistus joltakulta, joka kiistää kriteerin. Julistamaton mitta rapautuu aina sitoutumisen mittareiksi — kaupalliseen, ei opetukselliseen kategoriaan. Mikä ei ole kiistettävissä, ei ole todennettavissa.
+**Ilman eksplisiittistä mittaa ei ole peliä.** Pelin on julistettava, mitä se mittaa ja miten: osaamisrivi (spesifikaatio), ennen/jälkeen-mittaus ja ulkoinen tarkistus joltakulta, joka kiistää kriteerin. Julistamaton mitta rapautuu aina sitoutumisen mittareiksi — kaupalliseen, ei opetukselliseen kategoriaan. Mikä ei ole kiistettävissä, ei ole todennettavissa. Mitta on peili pelaajalle, ei arvosana kenellekään muulle.
 
 ## Väsymyksen käsittely: kehottaminen tallentamaan ja pysähtymään
 
@@ -34,11 +34,11 @@ Järjestelmää, joka on kätkenyt tietoa käyttäjältä, ei hyväksytä tätä
 
 ## Sijaistoiminta ja agentin korvaaminen
 
-Arviointi mittaa toimintaa, ja toiminnalla on kantaja. Raja: „pelata ystävän kanssa" (yhteistyö, molemmat oppivat) vastaan „pelata ystävän sijasta" (korvaaminen: toinen oppii, toinen poistuu arvioinnista). Vastatoimet ovat suunnittelua, ei valvontaa: yksi muistikirja = yksi etsivä; perustelut on oltava pelaajan omalla äänellä; ennen/jälkeen-isomorfiset tapaukset uusissa maailmoissa paljastavat delegoinnin itse mittaamisesta.
+Koe mittaa toimintaa, ja toiminnalla on kantaja. Raja: „pelata ystävän kanssa" (yhteistyö, molemmat oppivat) vastaan „pelata ystävän sijasta" (korvaaminen: toinen oppii, toinen poistuu kokeesta). Vastatoimet ovat suunnittelua, ei valvontaa: yksi muistikirja = yksi etsivä; perustelut on oltava pelaajan omalla äänellä; ennen/jälkeen-isomorfiset tapaukset uusissa maailmoissa paljastavat delegoinnin itse mittaamisesta.
 
 ## Yleinen periaate: staattisista kirjoista interaktiivisiin peleihin
 
-**Staattinen teos kertoo; interaktiivinen teos koettelee.** Kirja on väl Malli — se välittää ymmärrystä lukijalle, joka ei voi vastata. Peli on sen mallin arviointi: lukijasta tulee agentti, valinnalla on seuraukset, ja teos mittaa opettamisen sijaan.
+**Staattinen teos kertoo; interaktiivinen teos koettelee.** Kirja on väl Malli — se välittää ymmärrystä lukijalle, joka ei voi vastata. Peli on sen mallin koe: lukijasta tulee agentti, valinnalla on seuraukset, ja teos mittaa opettamisen sijaan.
 
 Siirtymässä on kolme peruuttamatonta siirtoa, järjestyksessä:
 
@@ -48,4 +48,4 @@ Siirtymässä on kolme peruuttamatonta siirtoa, järjestyksessä:
 
 Ja yksi rehellinen raja: alut voivat muistuttaa toisiaan. Teos, joka kääntyy kirjasta peliksi, ei julista käännettä — se ei tarvitse muodon opastusta, vain tarpeeksi hyvää proosaa, että siihen voi astua. Lukija havaitsee pelaavansa juuri silloin, kun hän jo pelaa; se havainto on ensimmäinen mitattu tapahtuma.
 
-**Syvin siirto ei ole arviointi vaan itsearviointi ja kasvu (Nikolain korjaus, 2026-12-29).** Ulkoinen arviointi mittaa pelaajaa jonkun muun puolesta; todellinen interaktiivinen teos tekee pelaajasta itsensä sen, joka näkee, mittaa ja tuomitsee: peili näyttää hänelle hänen oman valintaverkostonsa — kenellä on merkitystä hänelle, miten hän toimii kitkassa — ja hän itse langettaa tuomion. Arviointi on mekanismi; itsearviointi on pointti. Ja itsearvioinnin tarkoitus on **kasvu**: teos on olemassa, jotta pelaaja poistuu siitä kyvykkäämpänä kuin saapui — kykenevänä sanomaan „ei" ja säilyttämään siteen, tunnistamaan oman M1:nsä, valitsemaan ensi kerralla toisin. Interaktiivinen teos, joka vain arvostelee, on pysähtynyt puolimatkaan: mitattu ilman kasvanutta on todistus, ei peli.
+**Täällä ei ole arviointia — peli on koe, ja ainoa tuomari on pelaaja (Nikolain korjaus, 2026-12-29).** Mikään ulkoinen mitta ei anna pelaajalle arvosanaa jonkun muun puolesta: todellinen interaktiivinen teos tekee pelaajasta itsensä sen, joka näkee, mittaa ja tuomitsee — peili näyttää hänelle hänen oman valintaverkostonsa, kenellä on merkitystä hänelle, miten hän toimii kitkassa — ja hän itse langettaa tuomion. Itsearviointi ei ole syvin siirto muiden joukossa; se on ainoa siirto. Ja sen tarkoitus on **kasvu**: teos on olemassa, jotta pelaaja poistuu siitä kyvykkäämpänä kuin saapui — kykenevänä sanomaan „ei" ja säilyttämään siteen, tunnistamaan oman M1:nsä, valitsemaan ensi kerralla toisin. Interaktiivinen teos, joka vain arvostelee, on pysähtynyt puolimatkaan: mitattu ilman kasvanutta on todistus, ei peli.

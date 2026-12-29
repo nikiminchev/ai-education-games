@@ -1,8 +1,8 @@
 # Principi
 
-## Spēle ir izglītības vērtējums
+## Spēle ir eksāmens
 
-Izglītība ir starpmodelis un nevar pati sevi tiesāt. Eksāmens mēra atbilstību eksāmena formātam; spēle mēra kompetenci darbībā. Īstā spēlē zināšanas nav falsificējamas: vienīgā uzvara ir pamatots gājiens.
+Nav otra eksāmena. Eksāmens mēra atbilstību eksāmena formātam; spēle mēra kompetenci darbībā. Īstā spēlē zināšanas nav falsificējamas: vienīgā uzvara ir pamatots gājiens. Spēle ir pats eksāmens — nekas nevērtē spēlētāju no ārpuses. Vienīgā atlikusī mēra ir paša spēlētāja: pašvērtējums.
 
 ## Gamifikācija nav spēle (atspēkojums)
 
@@ -10,11 +10,11 @@ Punkti, nozīmītes, sērijas un rangi ir dekors, kas mēra iesaisti formātā �
 
 ## Spēles M1: „kā uzvar skolēns"
 
-Spēle kodē, kurš svarīgs un kurš uzvar. Uzvar skolēns, ne sistēma: noturēšana, laiks ekrānā un līmeņi ir sistēmas metrikas, ne skolēna. Rangi nav vērtējumi. Vērtējums atklāti deklarē savu vecāko vērtību slāni un ir empīriski pārbaudāms citiem. Galīgais labuma guvējs ir novērojami cilvēki: dzīvi, veseli, ar cieņu.
+Spēle kodē, kurš svarīgs un kurš uzvar. Uzvar skolēns, ne sistēma: noturēšana, laiks ekrānā un līmeņi ir sistēmas metrikas, ne skolēna. Rangi nav eksāmeni. Spēle atklāti deklarē savu vecāko vērtību slāni un ir empīriski pārbaudāms citiem. Galīgais labuma guvējs ir novērojami cilvēki: dzīvi, veseli, ar cieņu.
 
 ## Prasība pēc skaidras mēras
 
-**Be skaidras mēras nav spēles.** Spēlei jādeklarē, ko tā mēra un kā: kompetences šūna (specifikācija), mērīšana pirms/pēc un ārēja pārbaude no kāda, kas apstrīd kritēriju. Nepieteikta mēra vienmēr degradē līdz iesaistes metrikām — komerciālajai, ne izglītības kategorijai. To, ko nevar apstrīdēt, nevar pārbaudīt.
+**Be skaidras mēras nav spēles.** Spēlei jādeklarē, ko tā mēra un kā: kompetences šūna (specifikācija), mērīšana pirms/pēc un ārēja pārbaude no kāda, kas apstrīd kritēriju. Nepieteikta mēra vienmēr degradē līdz iesaistes metrikām — komerciālajai, ne izglītības kategorijai. To, ko nevar apstrīdēt, nevar pārbaudīt. Mēra ir spogulis spēlētājam, ne atzīme kādam citam.
 
 ## Rīkošanās ar nogurumu: aicinājums saglabāt un apstāties
 
@@ -34,11 +34,11 @@ Sistēma, kas noslēpusi zināšanas no lietotāja, nav pieņemama kā atbilsto�
 
 ## Spēle caur vietnieku un aģenta aizvietošana
 
-Vērtējums mēra darbību, un darbībai ir nesējs. Robeža: „spēlēt ar draugu" (sadarbība, abi mācās) pret „spēlēt drauga vietā" (aizvietošana: viens mācās, otrs iziet no vērtējuma). Pretmēri ir dizains, ne uzraudzība: viena burtnīca = viens detektīvs; pamatojumiem jābūt paša spēlētāja balsī; pirms/pēc izomorfi gadījumi jaunās pasaulēs atsedz deleģēšanu no paša mērīšanas.
+Eksāmens mēra darbību, un darbībai ir nesējs. Robeža: „spēlēt ar draugu" (sadarbība, abi mācās) pret „spēlēt drauga vietā" (aizvietošana: viens mācās, otrs iziet no eksāmena). Pretmēri ir dizains, ne uzraudzība: viena burtnīca = viens detektīvs; pamatojumiem jābūt paša spēlētāja balsī; pirms/pēc izomorfi gadījumi jaunās pasaulēs atsedz deleģēšanu no paša mērīšanas.
 
 ## Vispārīgais princips: no statiskām grāmatām uz interaktīvām spēlēm
 
-**Statiskais darbs stāsta; interaktīvais darbs pārbauda.** Grāmata ir starpmodelis — tā piegādā saprašanu lasītājam, kurš nevar atbildēt. Spēle ir šī modeļa vērtējums: lasītājs kļūst par aģentu, izvēlei ir sekas, un darbs mēra, nevis māca.
+**Statiskais darbs stāsta; interaktīvais darbs pārbauda.** Grāmata ir starpmodelis — tā piegādā saprašanu lasītājam, kurš nevar atbildēt. Spēle ir šī modeļa eksāmens: lasītājs kļūst par aģentu, izvēlei ir sekas, un darbs mēra, nevis māca.
 
 Pārejai ir trīs neatgriezeniski gājieni, secībā:
 
@@ -48,4 +48,4 @@ Pārejai ir trīs neatgriezeniski gājieni, secībā:
 
 Un viena godīga robeža: sākumi var līdzināties. Darbs, kas pagriežas no grāmatas uz spēli, nepaziņo pagriezienu — tam nav vajadzīga formāta mācība, tikai pietiekami laba proza, lai tajā iekļūtu. Lasītājs atklāj, ka spēlē, tieši tad, kad jau spēlē; šis atklājums ir pirmais izmērītais notikums.
 
-**Dziļākais gājiens nav vērtējums, bet pašvērtējums un augšana (Nikolaja labojums, 2026-12-29).** Ārējais vērtējums mēra spēlētāju kādam citam; īsts interaktīvs darbs padara pašu spēlētāju to, kas redz, mēra un tiesā: spogulis viņam rāda viņa paša izvēļu tīklu — kas viņam svarīgs, kā viņš rīkojas berzes apstākļos — un viņš pats izrunā spriedumu. Vērtējums ir mehānisms; pašvērtējums ir jēga. Un pašvērtējuma mērķis ir **augšana**: darbs eksistē, lai spēlētājs no tā iznāktu spējīgāks, nekā ienāca — spējīgs pateikt „nē" un saglabāt saiti, atpazīt savu M1, nākamreiz izvēlēties citādi. Interaktīvs darbs, kas tikai vērtē atzīmes, ir apstājies pusceļā: izmērīts bez izauguša ir liecību grāmata, ne spēle.
+**Šeit nav vērtējuma — spēle ir eksāmens, un vienīgais tiesnesis ir spēlētājs (Nikolaja labojums, 2026-12-29).** Neviena ārēja mēra neatzīmē spēlētāju kādam citam: īsts interaktīvs darbs padara pašu spēlētāju to, kas redz, mēra un tiesā — spogulis viņam rāda viņa paša izvēļu tīklu, kas viņam svarīgs, kā viņš rīkojas berzes apstākļos — un viņš pats izrunā spriedumu. Pašvērtējums nav dziļākais gājiens starp citiem; tas ir vienīgais gājiens. Un tā mērķis ir **augšana**: darbs eksistē, lai spēlētājs no tā iznāktu spējīgāks, nekā ienāca — spējīgs pateikt „nē" un saglabāt saiti, atpazīt savu M1, nākamreiz izvēlēties citādi. Interaktīvs darbs, kas tikai vērtē atzīmes, ir apstājies pusceļā: izmērīts bez izauguša ir liecību grāmata, ne spēle.
