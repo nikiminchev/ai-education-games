@@ -2,7 +2,7 @@
 
 ## Il gieu è la valitaziun da l'educaziun
 
-L'educaziun è in model intermediar e na po betg giuditgar sasez. L'examen mesira la cunfurmitad cun il format da l'examen; il gieu mesira la cumpetenza en acziun. En in gieu vair la savida na po betg vegnir falsifitgada: la suletta victoria è ina culada... ("ina tracziun motivate... use "ina giugada giustifitgada").
+L'educaziun è in model intermediar e na po betg giuditgar sasez. L'examen mesira la cunfurmitad cun il format da l'examen; il gieu mesira la cumpetenza en acziun. En in gieu vair la savida na po betg vegnir falsifitgada: la suletta victoria è ina giugada giustifitgada.
 
 ## La gamificaziun n'è betg in gieu (refutaziun)
 
@@ -10,7 +10,7 @@ Punts, distinctivas, serias e clasificaziuns èn decoraziun che mesira l'engasch
 
 ## Il M1 dal gieu: «co gogna l'student»
 
-In gieu codifitga tge che vala e tgi che gogna. Gogna l'student, betg il sistem: retensiun, temp davant l'ecran e nivels èn metricas dal sistem, betg da l'student. Las clasificaziuns nèn betg valitaziuns. Ina valitaziun declera avertamain sia stratа daval... ("sia stratа-mamma da valurs") e po vegnir verifitgada empiricamain dad auters. Il beneficiar final ston esser persunas observablas: viventas, saunas, cun dignitad.
+In gieu codifitga tge che vala e tgi che gogna. Gogna l'student, betg il sistem: retensiun, temp davant l'ecran e nivels èn metricas dal sistem, betg da l'student. Las clasificaziuns n'èn betg valitaziuns. Ina valitaziun declera avertamain sia stratа daval... ("sia stratа-mamma da valurs") e po vegnir verifitgada empiricamain dad auters. Il beneficiar final ston esser persunas observablas: viventas, saunas, cun dignitad.
 
 ## Il basegn d'ina mesira explicita
 
@@ -30,7 +30,7 @@ Cur ch'il giugader mussa stanchelletad, invita il gieu da registrar ed interrutt
 
 > Не се приема за поддържаща този стандарт система, която е укрила знания от потребителя.
 
-In sistem ch'à asconde... ("ch'ha zuppentà savida da l'utilisader") na vegn betg acceptà sco sustegnan quest standard. Il mentor IA na dà mai la soluziun, na proponescha e na commentescha mai las schelta... ("betg las scheltas da la stratа da valurs") e blochescha mo las giugadas ingistas.
+In sistem ch'ha zuppentà savida da l'utilisader na vegn betg acceptà sco sustegnan quest standard. Il mentor IA na dà mai la soluziun, na proponescha e na commentescha mai las scheltas da la stratа da valurs e blochescha mo las giugadas ingistas.
 
 ## Gieu per proxy e substituziun da l'agent
 
@@ -38,7 +38,7 @@ La valitaziun mesira l'acziun, e l'acziun ha in purteder. La lingia: «giugar cu
 
 ## Il princip general: da cudeschs statics vers gieus interactifs
 
-**In'ovra statica raquinta; in'ovra interactiva testа.** Il cudesch è in model intermediar — el delivers... ("el dа chapientscha ad in lectur che na po betg respunder"). Il gieu è la valitaziun da quest model: il lectur daventa agent, la schelda ha consequenzas, e l'ovra mesira en lieu d'emprender.
+**In'ovra statica raquinta; in'ovra interactiva testа.** Il cudesch è in model intermediar — el dа chapientscha ad in lectur che na po betg respunder. Il gieu è la valitaziun da quest model: il lectur daventa agent, la schelta ha consequenzas, e l'ovra mesira en lieu d'emprender.
 
 La transiziun ha trais moviments irreversibels, en urden:
 
@@ -48,4 +48,4 @@ La transiziun ha trais moviments irreversibels, en urden:
 
 Ed in cunfin franc... onest: ils cumenzaments pon esser sumegliants. In'ovra che sviescha dal cudesch al gieu n'annunzia betg la vieuta — ella n'ha betg basegn d'in tutorial per il format, mo da prosa avunda buna per entrar. Il lectur scuvra ch'el giuga gist cur ch'el giuga gia; questa scuverta è l'emprem eveniment mesirà.
 
-**Il moviment il pli profund n'è betg la valitaziun, mabain l'autovalitaziun e la creschientscha (correcziun da Nikolay, 2026-12-29).** Ina valitaziun externa mesira il giugader per insatgi auter; in'ovra interactiva vaira... (vaira... "fa dal giugader sez quel che vesa, mesira e giuditgescha": il spivel mussa a el ses agen rait da scheltas — tge che vala per el, co ch'el agitescha sut fricziun — ed el sez pronunzia il verdikt. La valitaziun è il mecanissem; l'autovalitaziun è il senn. Ed la fin da l'autovalitaziun è **la creschientscha**: l'ovra exista per che il giugader sortia dad ella pli capabel che ch'el è entrà — capabel da dir «na» e tegnair il liom, d'enconuscher ses agen M1, da schelfer different la proxima giada. In'ovra interactiva che nota sulettamain è restada sin la mesa via: mesirà senza crescher è in attestat, betg in gieu.
+**Il moviment il pli profund n'è betg la valitaziun, mabain l'autovalitaziun e la creschientscha (correcziun da Nikolay, 2026-12-29).** Ina valitaziun externa mesira il giugader per insatgi auter; in'ovra interactiva vaira fa dal giugader sez quel che vesa, mesira e giuditgescha: il spivel mussa a el ses agen rait da scheltas — tge che vala per el, co ch'el agitescha sut fricziun — ed el sez pronunzia il verdikt. La valitaziun è il mecanissem; l'autovalitaziun è il senn. Ed la fin da l'autovalitaziun è **la creschientscha**: l'ovra exista per che il giugader sortia dad ella pli capabel che ch'el è entrà — capabel da dir «na» e tegnair il liom, d'enconuscher ses agen M1, da schelfer different la proxima giada. In'ovra interactiva che nota sulettamain è restada sin la mesa via: mesirà senza crescher è in attestat, betg in gieu.
