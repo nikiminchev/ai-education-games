@@ -1,8 +1,8 @@
 # Umumy (Meýilnama) ýörelgeler
 
-## Oýun — bilimiň bahalandyrylyşydyr
+## Oýun — synag
 
-Bilim — aralyk (intermediyal) modeldir we özüni özi bahalandyryp bilmez. Synag synagyň formasynda laýyk gelmegi ölçeýär; oýun hereketdär uküpliligi ölçeýär. Hakyky oýunda bilim ötdürilip bilinmez: kabul edilýän ýeke-täý ýeňiş — esaslandyrylan hereketdir.
+Ikinji synag ýok. Synag synagyň formasynda laýyk gelmegi ölçeýär; oýun hereketdär uküpliligi ölçeýär. Hakyky oýunda bilim ötdürilip bilinmez: kabul edilýän ýeke-täý ýeňiş — esaslandyrylan hereketdir. Oýun — özi synag: daşdan hiç zat oýunçyny bahalandyrmaz. Galan ýeke-täý ölçeg — oýunçynyň özüniňki: öz-özüni bahalandyrmak.
 
 ## Oýunlaşdyrmak oýun däldir (ýatyrma)
 
@@ -10,11 +10,11 @@ Pointlar, nyşanlar, yzygiderlilikler we leader tablulary — formanyň wagtynda
 
 ## Oýunyň M1: "okuwçy nädip ýeňýär"
 
-Oýun kimiň hasaba alnandygyny we kimiň ýeňýändigini kodlaýar. Ýeňýän okuwçydyr, ulgam däl: saklamak, ekranda wagt we derejeler — ulgamyň ölçegleri, okuwçynyň däl. Leader tablulary baha beriş däl. Baha beriş özüniň esasy gymmatlyk gatnaşyny aç-açan yglan edýär we beýleki tarapyndan tejribeyrawn ugurda barlanyp bilýär. Iň soňky peýdalanýan görülüp bilýän adamlar bolmaly: diri, sagdyn, wezirli.
+Oýun kimiň hasaba alnandygyny we kimiň ýeňýändigini kodlaýar. Ýeňýän okuwçydyr, ulgam däl: saklamak, ekranda wagt we derejeler — ulgamyň ölçegleri, okuwçynyň däl. Leader tablulary synag däl. Oýun özüniň esasy gymmatlyk gatnaşyny aç-açan yglan edýär we beýleki tarapyndan tejribeyrawn ugurda barlanyp bilýär. Iň soňky peýdalanýan görülüp bilýän adamlar bolmaly: diri, sagdyn, wezirli.
 
 ## Açyk ölçeg talaby
 
-**Açyk ölçeg bolmasa, oýun ýok.** Oýun näme ölçeýändigini we nädip ölçeýändigini yglan etmeli: uküp öýjügi (spesifikasiýa), öň/soň ölçeg we kriteriýa tartşýan biriniň daşky barlagy. Yglan edilmedik ölçeg hemişe maýyşman ölçeglerine gidýär — söwda kategoriýasy, bilim däl. Dawa edilip bilinmedik zat barlap bilinmez.
+**Açyk ölçeg bolmasa, oýun ýok.** Oýun näme ölçeýändigini we nädip ölçeýändigini yglan etmeli: uküp öýjügi (spesifikasiýa), öň/soň ölçeg we kriteriýa tartşýan biriniň daşky barlagy. Yglan edilmedik ölçeg hemişe maýyşman ölçeglerine gidýär — söwda kategoriýasy, bilim däl. Dawa edilip bilinmedik zat barlap bilinmez. Ölçeg oýunçynyň aýnasydyr, başga biri üçin baha däl.
 
 ## Ýadawlygy dolandyrmak: saklamaga we durmaga çagyrmak
 
@@ -35,11 +35,11 @@ Ulanyjydan bilimi gizlään ulgam bu standarty goldaýan hökmünde kabul edilme
 
 ## Proksi oýun we agent çalşmagy
 
-Baha beriş hereketi ölçeýär, hereketiň eýesi bar. Serhet: "dost bilen oýnamak" (hyzmatdaşlyk, ikisi-de öwrenýär) we "dustyň ýerine oýnamak" (çalşmak, biri öwrenýär, beýleki baha berişden çykýar) garşylygy. Garşy çäreler döredijilikdir, gözegçilik däl: bir defter = bir detektiw; esaslar oýunçynyň öz sesi bilen bolmaly; öň/soň isoform meseleler täze dünýälerde bölüşişmäni ölçegiň özünden açýar.
+Synag hereketi ölçeýär, hereketiň eýesi bar. Serhet: "dost bilen oýnamak" (hyzmatdaşlyk, ikisi-de öwrenýär) we "dustyň ýerine oýnamak" (çalşmak, biri öwrenýär, beýleki synagdan çykýar) garşylygy. Garşy çäreler döredijilikdir, gözegçilik däl: bir defter = bir detektiw; esaslar oýunçynyň öz sesi bilen bolmaly; öň/soň isoform meseleler täze dünýälerde bölüşişmäni ölçegiň özünden açýar.
 
 ## Umumy ýörelge: statik kitaplardan interaktiý oýunlara
 
-**Statik eser aýdýar; interaktiý eser synaýar.** Kitap — aralyk model: jogap berip bilmeýän okaýja düşünigi elterýär. Oýun — şol modeliň baha berişi: okaýja agent bolýar, saýlaw netijeleri bar we eser öwretmek ýerine ölçeýär.
+**Statik eser aýdýar; interaktiý eser synaýar.** Kitap — aralyk model: jogap berip bilmeýän okaýja düşünigi elterýär. Oýun — şol modeliň synagy: okaýja agent bolýar, saýlaw netijeleri bar we eser öwretmek ýerine ölçeýär.
 
 Geçmäni öz gelmezeden üç hereketden durýar, tertip boýunça:
 
@@ -51,4 +51,4 @@ Geçmäni öz gelmezeden üç hereketden durýar, tertip boýunça:
 
 We bir hakyky serhet: başlangyçlar meňzeş bolup biler. Kitapdan oýuna örän eser ötüşmäni yglan etmeýär — formata guralmak maslahatysyz, diňe girip bilýän derejede gowy düzme. Okaýja oýunýanyny oýunýan mahaly tapýar; şol tapmak — ilkinji ölçegen hadysadyr.
 
-**Iň çuň hereket baha beriş däl, öz-özüni bahalandyrmak we ösüşdir (Nikolay düzedişi, 2026-12-29).** Daşky baha beriş oýunçyny başga biri üçin ölçeýär; hakyky interaktiý eser *oýunçyny* görýän, ölçeýän we höküm edýän edýär: aýna öz saýlawlarynyň toruny görkezýär — kimi özi hasaba alýar, süýşmäniň astynda nähili hereket edýär — we hökümü özi çykarylýar. Baha beriş mehanizmdir; öz-özüni bahalandyrmak maksatdyr. Öz-özüni bahalandyrmagyň maksady **ösüşdir**: eser oýunçynyň gireninden ukupli çykýany üçin ýaşaýar — "ýok" diýip gatnaşygy saklap bilmegi, öz M1-i tanamagy, indiki gezek başgaça saýlamaklygy. Diňe bahalary goýýan interaktiý eser ýolda ýarym galypdyr: ölçegilenýän ýöne ösmän — attestat, oýun däl.
+**Bu ýerde baha beriş ýok — oýun synag, ýeke-täý hakymlar oýunçy (Nikolay düzedişi, 2026-12-29).** Hiç bir daşky ölçeg oýunçyny başqa biri üçin bahalandyrmaz: hakyky interaktiý eser *oýunçyny* görýän, ölçeýän we höküm edýän edýär: aýna öz saýlawlarynyň toruny görkezýär — kimi özi hasaba alýar, süýşmäniň astynda nähili hereket edýär — we hökümü özi çykarylýar. Öz-özüni bahalandyrmak beýleki hereketleriň iň çuňy däl; ýeke-täý hereketdir. Onuň maksady **ösüşdir**: eser oýunçynyň gireninden ukupli çykýany üçin ýaşaýar — "ýok" diýip gatnaşygy saklap bilmegi, öz M1-i tanamagy, indiki gezek başgaça saýlamaklygy. Diňe bahalary goýýan interaktiý eser ýolda ýarym galypdyr: ölçegilenýän ýöne ösmän — attestat, oýun däl.
