@@ -1,8 +1,8 @@
 # Kimün ñi prinsipu
 
-## Pukllay ta kimeltu ñi chewkülen
+## Pukllay ta examen
 
-Kimeltu ta chawchi rüpü tañi pünonmew, mamüllelay tañi chewmaael. Examen chewmaelay examen ñi formu; pukllay chewmaelay küpa kimün reke lawmaael mew. Kimün ñi pukllay mew nielay püllün: küme zugu re tañi nütram ka admatuael mew küpalekey.
+Nielay wüle examen. Examen chewmaelay examen ñi formu; pukllay chewmaelay küpa kimün reke lawmaael mew. Kimün ñi pukllay mew nielay püllün: küme zugu re tañi nütram ka admatuael mew küpalekey. Pukllay ta examen chew — nielay zugu chew chewmaey pukllayche wüle mew. Tañi chew chewmael re pukllayche ñi chew: self-evaluation.
 
 ## Gamificación iney pukllay chemnorkey
 
@@ -10,11 +10,11 @@ Puntu, wif, ka picunche rupü kompwla ta engañu, chewmaen kiñe formu mew tañi
 
 ## M1 pukllay mew: "chumgelu kupa pukllayche"
 
-Pukllay adkimkey chem che ka chem kupa. Pukllayche kupa, sistema norkey küpan: tripantu, kom mew ka rupü tañi ad ta sistema ñi chew, iney pukllayche ñi chew ka norkey. Iney küpan ka chewmaelay. Chewmaelu tañi newen nütram adküpay, ka chewküley ka kelluwell ka kimeley. Küpalme kellupey zugu ta chew che müleam: mülen, kümey, ka kelluwell ka admaael.
+Pukllay adkimkey chem che ka chem kupa. Pukllayche kupa, sistema norkey küpan: tripantu, kom mew ka rupü tañi ad ta sistema ñi chew, iney pukllayche ñi chew ka norkey. Iney küpan ka examen nielay. Pukllay tañi newen nütram adküpay, ka chewküley ka kelluwell ka kimeley. Küpalme kellupey zugu ta chew che müleam: mülen, kümey, ka kelluwell ka admaael.
 
 ## Explicit chewmaael
 
-**Explicit chewmael norley, pukllay nielay.** Pukllay adkimniley chem chew ka chumgechi: kompa ewül (especificación), chewmael ka küpaleael, ka wüle chewmaael iney ka norley. Chewmael norley ta chewmaen küpaleael mew; norley zugu ta küpalme ka yamün reke. Chem zugu norley chewmael nielay ka chewmaelay.
+**Explicit chewmael norley, pukllay nielay.** Pukllay adkimniley chem chew ka chumgechi: kompa ewül (especificación), chewmael ka küpaleael, ka wüle chewmaael iney ka norley. Chewmael norley ta chewmaen küpaleael mew; norley zugu ta küpalme ka yamün reke. Chem zugu norley chewmael nielay ka chewmaelay. Medida ta espejo pukllayche, nielay wüle che ñi nota.
 
 ## Fatigue chew: nütram ka chumten chewael
 
@@ -34,11 +34,11 @@ Sistema kimün ñi püramkayel usuario mew norley tañi chew küpa. AI mentor ni
 
 ## Proxy pukllay ka agent chewmaael
 
-Chewmaael ta lawmaael, ka lawmaael tañi che. Rüpü ta "kellu pukllay" (kelluwün, epu küpa) ka "pukllay chew" (chewmaael, kiñe küpa, ka tañi chew chewmael mew). Küpalme re kelluwün tañi ad, nielay vigilancia: kiñe cuaderno = kiñe detective; küpa zugu tañi ad re pukllayche ñi nütram; pre/post ka chew ka kelluwün küpa lawmaael chewmaael mew chew.
+Examen ta lawmaael, ka lawmaael tañi che. Rüpü ta "kellu pukllay" (kelluwün, epu küpa) ka "pukllay chew" (chewmaael, kiñe küpa, ka tañi chew examen mew). Küpalme re kelluwün tañi ad, nielay vigilancia: kiñe cuaderno = kiñe detective; küpa zugu tañi ad re pukllayche ñi nütram; pre/post ka chew ka kelluwün küpa lawmaael chewmaael mew chew.
 
 ## General zugu: liberatura mew pukllay chew
 
-**Static chew tañi nütram; interactive chew tañi chewmaael.** Chüga ta chawchi model: kimün tañi küpa lector chewmaelay. Pukllay ta model ñi chew: lector küpa agent, küpa zugu tañi ad, ka chew tañi chew küpa re kelluwün.
+**Static chew tañi nütram; interactive chew tañi chewmaael.** Chüga ta chawchi model: kimün tañi küpa lector chewmaelay. Pukllay ta model ñi examen: lector küpa agent, küpa zugu tañi ad, ka chew tañi chew küpa re kelluwün.
 
 Tres chew re kelluwell, rupü:
 
@@ -48,4 +48,4 @@ Tres chew re kelluwell, rupü:
 
 Ka kiñe honest zugu: chew chew chewmaelay. Chew tañi nütram ka pukllay chew nielay chewmaael nor; tañi ad nielay prose re kelluwell ka küpa. Lector chewmaelay tañi pukllay chew tañi pukllay mew; tüfachi chew tañi chew chewmaelay.
 
-**Chew chew chewmaael tañi ad, wellin self-evaluation ka grown (Nikolay ñi chew, 2026-12-29).** Wüle chewmaael pukllayche tañi chew ka wüle; tüfachi chew tañi ad re che chew ka chewmaey ka chew: espejo tañi ad chew re che chew ka chew ka ad, ka tañi chew chewmaey. Chewmaael ta mechanism; self-evaluation tañi ad. Self-evaluation tañi ad re **grown**: chew tañi ad che chew ka chew, re küpa chew "nor" ka ad chew ka kelluwün, tañi M1 chewmaael, ka wüle chew küpa. Interactive chew re chew nielay ka chew tañi ad: chewmael norley grown re, report card, pukllay nielay.
+**Dagu chewmael nielay — pukllay ta examen, ka chew chew pukllayche re (Nikolay ñi chew, 2026-12-29).** Nielay wüle medida chew pukllayche tañi nota ka wüle: tüfachi chew tañi ad re che chew ka chewmaey ka chew: espejo tañi ad chew re che chew ka chew ka ad, ka tañi chew chewmaey. Self-evaluation nielay chew chew welu chew; chew re chew chewmael. Ka tañi ad re **grown**: chew tañi ad che chew ka chew, re küpa chew "nor" ka ad chew ka kelluwün, tañi M1 chewmaael, ka wüle chew küpa. Interactive chew re chew nielay ka chew tañi ad: chewmael norley grown re, report card, pukllay nielay.
