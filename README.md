@@ -15,9 +15,9 @@ rules for games that respect the player instead of exploiting the player's atten
 
 ## Translations / Преводи
 
-This README is translated into the languages of Europe — all 24 official EU languages and a first tranche of minority and regional languages (Catalan, Basque, Galician, Welsh, Gaelic, Breton, Occitan, Frisian, Low German, Sorbian, Kashubian, Silesian, Rusyn, Sami, and more):
+This README is translated into all 24 official EU languages, a first tranche of minority and regional languages of Europe, and all 22 scheduled languages of India. Each language lives in its own directory, `lang/{code}/`, which will progressively hold the translations of the other project documents (PRINCIPLES.md and beyond).
 
-See [translations/README.md](translations/README.md). A translation is a competing implementation of the same specification — additions and native-speaker reviews are welcome by pull request.
+See [lang/README.md](lang/README.md). A translation is a competing implementation of the same specification — additions and native-speaker reviews are welcome by pull request.
 
 ## Published report
 
@@ -37,15 +37,13 @@ the European Commission and published on Zenodo, 17 December 2026:
 
 See [Principles](PRINCIPLES.md), [Research protocols](RESEARCH.md) and [Changelog](CHANGELOG.md).
 
-This is a conceptual research project, not a validated educational intervention o
-r an
+This is a conceptual research project, not a validated educational intervention or an
 implemented game. Contributions, criticism and independent evaluation are welcome.
 
 ## Rights
 
 © European Union (2026). Released under the EU open reuse licence
-(CC BY 4.0 equivalent) — attribution of the author (Nikolay Minchev, co-develop
-ed
+(CC BY 4.0 equivalent) — attribution of the author (Nikolay Minchev, co-developed
 with Vibe) required; no private actor may gatekeep the concepts.
 See [LICENSE](LICENSE).
 
