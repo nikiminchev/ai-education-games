@@ -1,8 +1,8 @@
 # Principels
 
-## Il gieu è la valitaziun da l'educaziun
+## Il gieu è l'examen
 
-L'educaziun è in model intermediar e na po betg giuditgar sasez. L'examen mesira la cunfurmitad cun il format da l'examen; il gieu mesira la cumpetenza en acziun. En in gieu vair la savida na po betg vegnir falsifitgada: la suletta victoria è ina giugada giustifitgada.
+I n'exista betg in segund examen. L'examen mesira la cunfurmitad cun il format da l'examen; il gieu mesira la cumpetenza en acziun. En in gieu vair la savida na po betg vegnir falsifitgada: la suletta victoria è ina giugada giustifitgada. Il gieu è sez l'examen — nagut valitescha il giugader da l'exteriur. La suletta mesira che resta è quella dal giugader: l'autovalitaziun.
 
 ## La gamificaziun n'è betg in gieu (refutaziun)
 
@@ -10,11 +10,11 @@ Punts, distinctivas, serias e clasificaziuns èn decoraziun che mesira l'engasch
 
 ## Il M1 dal gieu: «co gogna l'student»
 
-In gieu codifitga tge che vala e tgi che gogna. Gogna l'student, betg il sistem: retensiun, temp davant l'ecran e nivels èn metricas dal sistem, betg da l'student. Las clasificaziuns n'èn betg valitaziuns. Ina valitaziun declera avertamain sia strata-mamma da valurs e po vegnir verifitgada empiricamain dad auters. Il beneficiar final ston esser persunas observablas: viventas, saunas, cun dignitad.
+In gieu codifitga tge che vala e tgi che gogna. Gogna l'student, betg il sistem: retensiun, temp davant l'ecran e nivels èn metricas dal sistem, betg da l'student. Las clasificaziuns n'èn betg examens. In gieu declera avertamain sia strata-mamma da valurs e po vegnir verifitgada empiricamain dad auters. Il beneficiar final ston esser persunas observablas: viventas, saunas, cun dignitad.
 
 ## Il basegn d'ina mesira explicita
 
-**Senza mesira explicita n'ai betg in gieu.** In gieu sto declarar tge ch'el mesira e co: la cella da cumpetenza (specifica), la mesira avant/suenter e la verificaziun externa dad insatgi che contestescha il critari. Ina mesira betg declerada degradescha adina en metricas d'engaschi — la categoria commerziala, betg l'educativa. Tge che na po betg vegnir contestà, na po betg vegnir verifitgà.
+**Senza mesira explicita n'ai betg in gieu.** In gieu sto declarar tge ch'el mesira e co: la cella da cumpetenza (specifica), la mesira avant/suenter e la verificaziun externa dad insatgi che contestescha il critari. Ina mesira betg declerada degradescha adina en metricas d'engaschi — la categoria commerziala, betg l'educativa. Tge che na po betg vegnir contestà, na po betg vegnir verifitgà. La mesira è in spivel per il giugader, betg ina nota per insatgi auter.
 
 ## Tratar la stanchelletad: invit da registrar e fermar
 
@@ -34,11 +34,11 @@ In sistem ch'ha zuppentà savida da l'utilisader na vegn betg acceptà sco suste
 
 ## Gieu per proxy e substituziun da l'agent
 
-La valitaziun mesira l'acziun, e l'acziun ha in purteder. La lingia: «giugar cun in ami» (cooperaziun, omadus emprendan) encunter «giugar en lieu d'in ami» (substituziun: l'imprenda, l'auter sorta da la valitaziun). Las cuntramesiras èn design, betg surveglianza: in cudeschet = in detective; las giustificaziuns ston esser en la vusch dal giugader sez; ils cas avant/suenter isomorfs en novs munds reveleschan la delegiaziun da la mesira sezza.
+L'examen mesira l'acziun, e l'acziun ha in purteder. La lingia: «giugar cun in ami» (cooperaziun, omadus emprendan) encunter «giugar en lieu d'in ami» (substituziun: l'imprenda, l'auter sorta da l'examen). Las cuntramesiras èn design, betg surveglianza: in cudeschet = in detective; las giustificaziuns ston esser en la vusch dal giugader sez; ils cas avant/suenter isomorfs en novs munds reveleschan la delegiaziun da la mesira sezza.
 
 ## Il princip general: da cudeschs statics vers gieus interactifs
 
-**In'ovra statica raquinta; in'ovra interactiva testa.** Il cudesch è in model intermediar — el da chapientscha ad in lectur che na po betg respunder. Il gieu è la valitaziun da quest model: il lectur daventa agent, la schelta ha consequenzas, e l'ovra mesira en lieu d'emprender.
+**In'ovra statica raquinta; in'ovra interactiva testa.** Il cudesch è in model intermediar — el da chapientscha ad in lectur che na po betg respunder. Il gieu è l'examen da quest model: il lectur daventa agent, la schelta ha consequenzas, e l'ovra mesira en lieu d'emprender.
 
 La transiziun ha trais moviments irreversibels, en urden:
 
@@ -48,4 +48,4 @@ La transiziun ha trais moviments irreversibels, en urden:
 
 Ed in cunfin onest: ils cumenzaments pon esser sumegliants. In'ovra che sviescha dal cudesch al gieu n'annunzia betg la vieuta — ella n'ha betg basegn d'in tutorial per il format, mo da prosa avunda buna per entrar. Il lectur scuvra ch'el giuga gist cur ch'el giuga gia; questa scuverta è l'emprem eveniment mesirà.
 
-**Il moviment il pli profund n'è betg la valitaziun, mabain l'autovalitaziun e la creschientscha (correcziun da Nikolay, 2026-12-29).** Ina valitaziun externa mesira il giugader per insatgi auter; in'ovra interactiva fa dal giugader sez quel che vesa, mesira e giuditgescha: il spivel mussa a el ses agen rait da scheltas — tge che vala per el, co ch'el agitescha sut fricziun — ed el sez pronunzia il verdikt. La valitaziun è il mecanissem; l'autovalitaziun è il senn. Ed la fin da l'autovalitaziun è **la creschientscha**: l'ovra exista per che il giugader sortia dad ella pli capabel che ch'el è entrà — capabel da dir «na» e tegnair il liom, d'enconuscher ses agen M1, da schelfer different la proxima giada. In'ovra interactiva che nota sulettamain è restada sin la mesa via: mesirà senza crescher è in attestat, betg in gieu.
+**Qa n'è nagina valitaziun — il gieu è l'examen ed il sulet dretgir è il giugader sez (correcziun da Nikolay, 2026-12-29).** Nagina mesira externa valitescha il giugader per insatgi auter: in'ovra interactiva fa dal giugader sez quel che vesa, mesira e giuditgescha: il spivel mussa a el ses agen rait da scheltas — tge che vala per el, co ch'el agitescha sut fricziun — ed el sez pronunzia il verdikt. L'autovalitaziun n'è betg il moviment il pli profund tranter auters; ella è il sulet moviment. Ed sia fin è **la creschientscha**: l'ovra exista per che il giugader sortia dad ella pli capabel che ch'el è entrà — capabel da dir «na» e tegnair il liom, d'enconuscher ses agen M1, da schelfer different la proxima giada. In'ovra interactiva che nota sulettamain è restada sin la mesa via: mesirà senza crescher è in attestat, betg in gieu.

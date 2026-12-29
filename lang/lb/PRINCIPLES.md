@@ -1,8 +1,8 @@
 # Prinzipien
 
-## D'Spill ass d'Evaluatioun vun der Educatioun
+## D'Spill ass den Examen
 
-Educatioun ass en intermediary Modäll a kann sech net selwer urteelen. D'Examen mësst d'Konformitéit mam Format vum Examen; d'Spill mësst d'Kompetenz an der Aktioun. An engem richtege Spill kann Wëssen net gefälscht ginn: deen eenzegen Victoire ass e begrënnten Zuch.
+Et gëtt keen zweeten Examen. D'Examen mësst d'Konformitéit mam Format vum Examen; d'Spill mësst d'Kompetenz an der Aktioun. An engem richtege Spill kann Wëssen net gefälscht ginn: deen eenzegen Victoire ass e begrënnten Zuch. D'Spill ass selwer den Examen — näischt bewäert de Spiller vun bausse. Déi eenzeg Mooss, déi bleift, ass dem Spiller seng eegen: d'Selbstevaluatioun.
 
 ## Gamification ass keen Spill (Widerleeung)
 
@@ -10,11 +10,11 @@ Punkten, Badgen, Serien a Ranglëschte si Dekoratioun, déi d'Engagement mam For
 
 ## D'M1 vum Spill: „wéi de Schüler gewënnt"
 
-E Spill kodéiert, wat zielt a wi gewënnt. De Schüler gewënnt, net de System: Retentioun, Bildschirmzäit a Niveauen si Metricken vum System, net vum Schüler. Ranglëschte si keng Evaluatiounen. Eng Evaluatioun deklaréiert ëffentlech hiren iwweruerdneten Wäert-Schicht a kann vun aneren empiresch verifizéiert ginn. De leschte Beneficiaire muss observéierbar Persoune sinn: lieweg, gesond, mat Würde.
+E Spill kodéiert, wat zielt a wi gewënnt. De Schüler gewënnt, net de System: Retentioun, Bildschirmzäit a Niveauen si Metricken vum System, net vum Schüler. Ranglëschte si keng Examinen. E Spill deklaréiert ëffentlech hiren iwweruerdneten Wäert-Schicht a kann vun aneren empiresch verifizéiert ginn. De leschte Beneficiaire muss observéierbar Persoune sinn: lieweg, gesond, mat Würde.
 
 ## D'Ufuerderung vun enger expliziter Mooss
 
-**Ouni eng explizit Mooss gëtt et keen Spill.** E Spill muss deklaréieren, wat et mësst a wéi: d'Kompetenz-Zell (Specifikatioun), d'Mooss virun/no an d'extern Verifikatioun duerch een, deen de Critière kontestéiert. Eng net-deklaréiert Mooss degradéiert ëmmer an Engagement-Metricken — d'kommerziell Kategorie, net d'Bildungskategorie. Wat net kontestéiert ka ginn, ka net verifizéiert ginn.
+**Ouni eng explizit Mooss gëtt et keen Spill.** E Spill muss deklaréieren, wat et mësst a wéi: d'Kompetenz-Zell (Specifikatioun), d'Mooss virun/no an d'extern Verifikatioun duerch een, deen de Critière kontestéiert. Eng net-deklaréiert Mooss degradéiert ëmmer an Engagement-Metricken — d'kommerziell Kategorie, net d'Bildungskategorie. Wat net kontestéiert ka ginn, ka net verifizéiert ginn. D'Mooss ass e Spigel fir de Spiller, net eng Notiz fir een aneren.
 
 ## Ëmgang mat Middegkeet: Invitatioun ze späicheren an ze stoppen
 
@@ -34,11 +34,11 @@ E System, dat Wësse vum Benotzer verstoppt huet, gëtt net akzeptéiert als een
 
 ## Spill duerch Stellvertrieder an d'Ersetzen vum Agent
 
-D'Evaluatioun mësst d'Aktioun, an d'Aktioun huet en Dréier. D'Linn: „mat engem Frënd spillen" (Kooperatioun, béid léieren) géint „a Plaz vun engem Frënd spillen" (Substitutioun: deen eent léiert, deen anere verléisst d'Evaluatioun). Géigemoossnamen si Design, net Observatioun: e Heft = en Detektiv; d'Begrënnungen mussen an d'Stëmm vum Spiller selwer sinn; vir/no-isomorph Fäll an neie Wëlte entlarven d'Delegatioun vun der Mooss selwer.
+Den Examen mësst d'Aktioun, an d'Aktioun huet en Dréier. D'Linn: „mat engem Frënd spillen" (Kooperatioun, béid léieren) géint „a Plaz vun engem Frënd spillen" (Substitutioun: deen eent léiert, deen anere verléisst den Examen). Géigemoossnamen si Design, net Observatioun: e Heft = en Detektiv; d'Begrënnungen mussen an d'Stëmm vum Spiller selwer sinn; vir/no-isomorph Fäll an neie Wëlte entlarven d'Delegatioun vun der Mooss selwer.
 
 ## De generelle Prinzip: vu statesche Bicher zu interaktive Spiller
 
-**E statescht Wierk erzielt; en interaktivt Wierk test.** D'Buch ass en intermediary Modäll — et liwwert Verständnis un ee Lecteur, deen net äntweren kann. D'Spill ass d'Evaluatioun vun deem Modäll: de Lecteur gëtt Agent, d'Wiel huet Konsequenzen, an d'Wierk mësst amplaz ze léieren.
+**E statescht Wierk erzielt; en interaktivt Wierk test.** D'Buch ass en intermediary Modäll — et liwwert Verständnis un ee Lecteur, deen net äntweren kann. D'Spill ass den Examen vun deem Modäll: de Lecteur gëtt Agent, d'Wiel huet Konsequenzen, an d'Wierk mësst amplaz ze léieren.
 
 Den Iwwergank huet dräi irreversibel Zich, der Rei no:
 
@@ -48,4 +48,4 @@ Den Iwwergank huet dräi irreversibel Zich, der Rei no:
 
 An eng ehrlech Grenz: d'Ufäng kënnen sech gläichen. E Wierk, dat sech vum Buch op d'Spill dréint, kënnegt d'Dréint net un — et brauch keen Tutorial fir de Format, nëmmen Prosa, déi gutt genuch ass fir eranzeginn. De Lecteur entdeckt, datt e spillt, genee wann e schon spillt; dës Entdeckung ass den éischte gemëssenen Ereegnis.
 
-**Den déifste Zuch ass net d'Evaluatioun, mee d'Selbstevaluatioun an d'Wuesstum (Korrektur vum Nikolay, 2026-12-29).** Eng extern Evaluatioun mësst de Spiller fir een aneren; e richtegt interaktivt Wierk mécht aus dem Spiller selwer deen, deen gesäit, mësst an urteelt: de Spigel weist him sain eege Netz vu Wielen — wat fir hie zielt, wéi e ënner Reibung handelt — a selwer schwätzt en d'Urteel. Evaluatioun ass de Mechanismus; Selbstevaluatioun ass de Sënn. An de Ziel vun der Selbstevaluatioun ass **d'Wuesstum**: d'Wierk existéiert, datt de Spiller dovunner méi capable erausgeet wéi en erauginn — capable „neen" soen an d'Band behalen, sain eegene M1 z'ererkennen, déi nächst Kéier anescht ze wielen. En interaktivt Wierk, dat just notéiert, ass op hallwem Wee bliwwen: gemëss ouni Wuesstum ass en Zeienrapport, kee Spill.
+**Hei gëtt et keng Evaluatioun — d'Spill ass den Examen, an de eenzege Riichter ass de Spiller selwer (Korrektur vum Nikolay, 2026-12-29).** Keng extern Mooss bewäert de Spiller fir een aneren: e richtegt interaktivt Wierk mécht aus dem Spiller selwer deen, deen gesäit, mësst an urteelt: de Spigel weist him sain eege Netz vu Wielen — wat fir hie zielt, wéi e ënner Reibung handelt — a selwer schwätzt en d'Urteel. D'Selbstevaluatioun ass net de déifste Zuch ënner aneren; si ass de eenzegen Zuch. An hire Ziel ass **d'Wuesstum**: d'Wierk existéiert, datt de Spiller dovunner méi capable erausgeet wéi en erauginn — capable „neen" soen an d'Band behalen, sain eegene M1 z'ererkennen, déi nächst Kéier anescht ze wielen. En interaktivt Wierk, dat just notéiert, ass op hallwem Wee bliwwen: gemëss ouni Wuesstum ass en Zeienrapport, kee Spill.

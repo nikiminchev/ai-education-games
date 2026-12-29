@@ -1,8 +1,8 @@
 # Parimet
 
-## Loja është vlerësimi i arsimit
+## Loja është provimi
 
-Arsimi është një model ndërmjetës dhe nuk mund të gjykohet nga vetja. Provimit i mat përputhshmërinë me formatin e provimit; loja i mat aftësinë në veprim. Në një lojë të vërtetë njohja nuk mund të falsifikohet: e vetmja fitore është një hap i arsyetueshëm.
+Nuk ka një provim të dytë. Provimit i mat përputhshmërinë me formatin e provimit; loja i mat aftësinë në veprim. Në një lojë të vërtetë njohja nuk mund të falsifikohet: e vetmja fitore është një hap i arsyetueshëm. Loja vetë është provimi — asgjë nuk e vlerëson lojtarin nga jashtë. Masaa e vetme që mbetet është e lojtarit: vetëvlerësimi.
 
 ## Gamifikimi nuk është lojë (çmënjtim)
 
@@ -10,11 +10,11 @@ Pikët, medaljet, seritë dhe renditjet janë dekoracion që mat pjesëmarrjen m
 
 ## M1 e lojës: „si fiton nxënësi"
 
-Loja kodifikon se çfarë llogaritet dhe kush fiton. Fiton nxënësi, jo sistemi: mbajtja, koha para ekranit dhe nivelet janë metrika të sistemit, jo të nxënësit. Renditjet nuk janë vlerësime. Një vlerësim deklaron hapët shtresën e vet mëmë të vlerave dhe mund të verifikohet nga të tjerët në mënyrë empirike. Përfituesi përfundimtar duhet të jetë persona të vëzhgueshëm: të gjallë, të shëndetshëm, me dinjitet.
+Loja kodifikon se çfarë llogaritet dhe kush fiton. Fiton nxënësi, jo sistemi: mbajtja, koha para ekranit dhe nivelet janë metrika të sistemit, jo të nxënësit. Renditjet nuk janë provime. Loja deklaron hapët shtresën e vet mëmë të vlerave dhe mund të verifikohet nga të tjerët në mënyrë empirike. Përfituesi përfundimtar duhet të jetë persona të vëzhgueshëm: të gjallë, të shëndetshëm, me dinjitet.
 
 ## Kërkesa e masës së qartë
 
-**Pa një masë të qartë nuk ka lojë.** Loja duhet të deklarojë se çfarë mat dhe si: qelia e aftësisë (specifikimi), matja para/pas dhe verifikimi i jashtëm nga dikush që i kundërshton kriterit. Një masë e padeklaruar degradon përherë në metrika pjesëmarrjeje — kategoria komerciale, jo edukative. Çfarë nuk mund t'i kundërshtohet, nuk mund të verifikohet.
+**Pa një masë të qartë nuk ka lojë.** Loja duhet të deklarojë se çfarë mat dhe si: qelia e aftësisë (specifikimi), matja para/pas dhe verifikimi i jashtëm nga dikush që i kundërshton kriterit. Një masë e padeklaruar degradon përherë në metrika pjesëmarrjeje — kategoria komerciale, jo edukative. Çfarë nuk mund t'i kundërshtohet, nuk mund të verifikohet. Masa është pasqyrë për lojtarin, jo notë për dikë tjetër.
 
 ## Trajtimi i lodhjes: ftesa për të ruajtur dhe ndalur
 
@@ -34,11 +34,11 @@ Një sistem që i ka fshehur dijen përdoruesit nuk pranohet si mbështetëse i 
 
 ## Loja me përfaqësim dhe zëvendësimi i agjit
 
-Vlerësimi mat veprimin, dhe veprimi ka një mbajtës. Vija: „të luash me një mik" (bashkëpunim, të dy mësojnë) kundrejt „të luash në vend të një miku" (zëvendësim: njëri mëson, tjetri del nga vlerësimi). Kundërmjetet janë dizajn, jo mbikëqyrje: një fletore = një detektiv; arsyetimet duhet të jenë me zërin e vetë lojtarit; rastet izomorfe para/pas në botë të reja e nxjerrin në pah delegimin e vetë matjes.
+Provimi mat veprimin, dhe veprimi ka një mbajtës. Vija: „të luash me një mik" (bashkëpunim, të dy mësojnë) kundrejt „të luash në vend të një miku" (zëvendësim: njëri mëson, tjetri del nga provimi). Kundërmjetet janë dizajn, jo mbikëqyrje: një fletore = një detektiv; arsyetimet duhet të jenë me zërin e vetë lojtarit; rastet izomorfe para/pas në botë të reja e nxjerrin në pah delegimin e vetë matjes.
 
 ## Parimi i përgjithshëm: nga libra statikë drejt lojërash interaktive
 
-**Një vepër statike tregon; një vepër interaktive provon.** Libri është një model ndërmjetës — i dorëzon të kuptuarit një lexuesi që nuk mund t'i përgjigjet. Loja është vlerësimi i atij modeli: lexuesi bëhet agjent, zgjedhja ka pasoja, dhe vepra mat në vend që të mësojë.
+**Një vepër statike tregon; një vepër interaktive provon.** Libri është një model ndërmjetës — i dorëzon të kuptuarit një lexuesi që nuk mund t'i përgjigjet. Loja është provimi i atij modeli: lexuesi bëhet agjent, zgjedhja ka pasoja, dhe vepra mat në vend që të mësojë.
 
 Kalimi ka tre hapa të pakthyeshëm, me radhë:
 
@@ -48,4 +48,4 @@ Kalimi ka tre hapa të pakthyeshëm, me radhë:
 
 Dhe një kufi i ndershëm: fillimet mund të ngjasojnë. Një vepër që kthehet nga libri në lojë nuk e njofton kthesën — nuk ka nevojë për tutorial për formatin, vetëm për prozë mjaftueshëm të mirë për të hyrë në të. Lexuesi e zbulon se po luan pikërisht kur po luan tashmë; ai zbulim është ngjarja e parë e matur.
 
-**Hapi më i thellë nuk është vlerësimi, por vetëvlerësimi dhe rritja (korrigjimi i Nikolay, 2026-12-29).** Një vlerësim i jashtëm e mat lojtarin për dikë tjetër; një vepër interaktive e vërtetë e bën vetë lojtarin atë që sheh, mat dhe gjykon: pasqyra i tregon rrjetën e vet të zgjedhjeve — çfarë ka rëndësi për të, si vepron nën fërkim — dhe ai vetë jep verdiktin. Vlerësimi është mekanizmi; vetëvlerësimi është kuptimi. Dhe qëllimi i vetëvlerësimit është **rritja**: vepra ekziston që lojtari të dalë prej saj më i aftë sesa hyri — i aftë të thotë „jo" dhe ta mbajë lidhjen, ta njohë M1-in e vet, herën tjetër të zgjedhë ndryshe. Një vepër interaktive që vetëm vlerëson ka mbetur në gjysmë të rrugës: e matur pa u rritur është një dëshmi notash, jo lojë.
+**Këtu nuk ka vlerësim — loja është provimi dhe gjyqtari i vetëm është vetë lojtari (korrigjimi i Nikolay, 2026-12-29).** Asnjë masë e jashtme nuk e vlerëson lojtarin për dikë tjetër: një vepër interaktive e vërtetë e bën vetë lojtarin atë që sheh, mat dhe gjykon: pasqyra i tregon rrjetën e vet të zgjedhjeve — çfarë ka rëndësi për të, si vepron nën fërkim — dhe ai vetë jep verdiktin. Vetëvlerësimi nuk është hapi më i thellë ndërmjet të tjerëve; është hapi i vetëm. Dhe qëllimi i tij është **rritja**: vepra ekziston që lojtari të dalë prej saj më i aftë sesa hyri — i aftë të thotë „jo" dhe ta mbajë lidhjen, ta njohë M1-in e vet, herën tjetër të zgjedhë ndryshe. Një vepër interaktive që vetëm vlerëson ka mbetur në gjysmë të rrugës: e matur pa u rritur është një dëshmi notash, jo lojë.
