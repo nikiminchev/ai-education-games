@@ -1,10 +1,12 @@
 # Principles
 
-## The game is education's eval
+## The game is the exam
 
-Education is an intermediate model and cannot judge itself. The exam measures
-compliance with the exam's format; the game measures competence in action.
-Knowledge in a true game is unfakeable: the only win is a justified move.
+There is no second exam. The exam measures compliance with the exam's format;
+the game measures competence in action. The game is the exam itself — nothing
+assesses the player from outside. Knowledge in a true game is unfakeable: the
+only win is a justified move. The only measure that remains is the player's
+own: self-evaluation.
 
 ## Gamification is not a game (refutation)
 
@@ -18,7 +20,7 @@ stickers — is what is carried over.
 
 A game encodes who counts and who wins. The student wins, not the system:
 retention, time-on-screen and levels are the system's metrics, not the student's.
-Leaderboards are not evals. An eval declares its parent values layer openly and is
+Leaderboards are not exams. A game declares its parent values layer openly and is
 empirically verifiable by others. The ultimate beneficiary must be observable
 people: alive, healthy, with dignity.
 
@@ -28,7 +30,8 @@ people: alive, healthy, with dignity.
 measures and how: the competence cell (specification), the pre/post measurement,
 and external verification by someone who disputes the criterion. An unstated
 measure always degrades into engagement metrics — the commercial, not the
-educational, category. What cannot be disputed cannot be verified.
+educational, category. What cannot be disputed cannot be verified. The measure
+is a mirror for the player, not a grade for someone else.
 
 ## Fatigue handling: prompt to save and stop
 
@@ -61,9 +64,9 @@ on values-layer choices, and blocks only moves that are unfair.
 
 ## Proxy play and agent substitution
 
-The eval measures action, and action has a bearer. The line is "playing with a
+The exam measures action, and action has a bearer. The line is "playing with a
 friend" (cooperation, both learn) versus "playing instead of a friend"
-(substitution, one learns, the other exits the eval). Countermeasures are design,
+(substitution, one learns, the other exits the exam). Countermeasures are design,
 not surveillance: one notebook = one detective; justifications must be in the
 player's own voice; pre/post isomorphic cases in new worlds expose delegation
 from the measurement itself.
@@ -72,7 +75,7 @@ from the measurement itself.
 
 **A static work tells; an interactive work tests.** The book is an intermediate
 model — it delivers understanding to a reader who cannot answer back. The game
-is that model's eval: the reader becomes an agent, the choice has consequences,
+is that model's exam: the reader becomes an agent, the choice has consequences,
 and the work measures instead of teaching.
 
 The transition has three irreversible moves, in order:
@@ -92,14 +95,13 @@ format, only prose good enough to be entered. The reader discovers they are
 playing exactly when they are already playing; that discovery is the first
 measured event.
 
-**The deepest move is not evaluation but self-evaluation and growth (Nikolay's
-correction, 2026-12-29).** An external eval measures the player for someone
-else; a true interactive work makes the *player* the one who sees, measures and
-judges: the mirror shows them their own choice network — who counts for them,
-how they act under friction — and they pass the verdict themselves. Evaluation
-is the mechanism; self-evaluation is the point. And the purpose of
-self-evaluation is **growth**: the work exists so the player exits it more
-capable than they entered — able to say "no" and keep the bond, to recognize
-their own M1, to choose differently next time. An interactive work that only
-grades has stopped halfway: measured without grown is a report card, not a
-game.
+**There is no evaluation here — the game is the exam, and the only judge is the
+player (Nikolay's correction, 2026-12-30).** No external measure grades the
+player for someone else: a true interactive work makes the *player* the one who
+sees, measures and judges — the mirror shows them their own choice network,
+who counts for them, how they act under friction — and they pass the verdict
+themselves. Self-evaluation is not the deepest move among others; it is the
+only move. And its purpose is **growth**: the work exists so the player exits
+it more capable than they entered — able to say "no" and keep the bond, to
+recognize their own M1, to choose differently next time. Measured without
+growth is a report card, not a game.
