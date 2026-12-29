@@ -1,8 +1,8 @@
 # Grundsätz
 
-## Dat Speel is de Utweerten vun't Ünnerwicht
+## Dat Speel is de Prööv
 
-Ünnerwicht is en Twüschenmodell un kann sik nich sülms richten. De Prööv mitt, wo goot een sik an't Format vun de Prööv hollt; dat Speel mitt Könen in de Daad. In en richtig Speel lett sik Weten nich fälschen: de eenzige Sieg is en Tog, den een begrünnen kann.
+Dat gifft keen twete Prööv. De Prööv mitt, wo goot een sik an't Format vun de Prööv hollt; dat Speel mitt Könen in de Daad. In en richtig Speel lett sik Weten nich fälschen: de eenzige Sieg is en Tog, den een begrünnen kann. Dat Speel is sülvst de Prööv — niks beweert den Speler vun buten. Dat eenzige Maat, dat blifft, is dat egen: de Sülvst-Utweerten.
 
 ## Gamification is keen Speel (Wedderleggen)
 
@@ -10,11 +10,11 @@ Punkten, Tekens, Regen un Ranglisten sünd Smuck, de de Inwickeln mit't Format m
 
 ## Dat M1 vun't Speel: „wo winnt de Schöler"
 
-En Speel koddert, wokeen tellt un wokeen winnt. De Schöler winnt, nich dat System: dat Hollen, de Tiet vör'n Schirm un de Stufen sünd Meten vun't System, nich vun'n Schöler. Ranglisten sünd keen Utweerten. En Utweerten seggt open, welk Schicht vun Weerten se hett, un lett sik vun annere empirisch pröven. De leste, de dor Vördeel vun hett, mööt Kesen wesen, de een seen kann: levig, gesund, mit Würde.
+En Speel koddert, wokeen tellt un wokeen winnt. De Schöler winnt, nich dat System: dat Hollen, de Tiet vör'n Schirm un de Stufen sünd Meten vun't System, nich vun'n Schöler. Ranglisten sünd keen Pröven. En Speel seggt open, welk Schicht vun Weerten se hett, un lett sik vun annere empirisch pröven. De leste, de dor Vördeel vun hett, mööt Kesen wesen, de een seen kann: levig, gesund, mit Würde.
 
 ## De Forderung na en düütlich Maat
 
-**Ohn en düütlich Maat gifft dat keen Speel.** En Speel mutt seggen, wat dat mitt un wo: de Könen-Zell (Spezifikatschoon), dat Meten vör/na un de buten Prüff dör een, de dat Kriterium bestreden deit. En nich uutspraken Maat degenereert jümmers to Meten vun't Inwickeln — de Kommerzs-Kategorie, nich de School-Kategorie. Wat sik nich bestreden lett, lett sik nich pröven.
+**Ohn en düütlich Maat gifft dat keen Speel.** En Speel mutt seggen, wat dat mitt un wo: de Könen-Zell (Spezifikatschoon), dat Meten vör/na un de buten Prüff dör een, de dat Kriterium bestreden deit. En nich uutspraken Maat degenereert jümmers to Meten vun't Inwickeln — de Kommerzs-Kategorie, nich de School-Kategorie. Wat sik nich bestreden lett, lett sik nich pröven. Dat Maat is en Speegel för den Speler, nich en Note för een annern.
 
 ## Ümgang mit Mödigkeit: Beden antospiekern un optostahn
 
@@ -34,11 +34,11 @@ En System, dat Weten vör den Bruker verstickt het, gellt nich as ünnerstütten
 
 ## Speel dör Vertreder un dat Utwesseln vun den Agenten
 
-De Utweerten mitt dat Doon, un dat Doon hett en Dregen. De Grenz: „mit en Fründ spelen" (tosamenarbeiden, beed leert) gegen „anstatt en Fründ spelen" (Utwesseln: een leert, de annere geiht ut de Utweerten rut). De Gegenmiddeln sünd Design, nich Überwaaken: een Notizbook = een Detective; de Begrünnens mööt in de egen Stimm vun'n Speler sien; vör/na-isomorphe Fälle in ne'e Welten maakt dat Überdragen vun't Meten sülvst sichtbor.
+De Prööv mitt dat Doon, un dat Doon hett en Dregen. De Grenz: „mit en Fründ spelen" (tosamenarbeiden, beed leert) gegen „anstatt en Fründ spelen" (Utwesseln: een leert, de annere geiht ut de Prööv rut). De Gegenmiddeln sünd Design, nich Überwaaken: een Notizbook = een Detective; de Begrünnens mööt in de egen Stimm vun'n Speler sien; vör/na-isomorphe Fälle in ne'e Welten maakt dat Überdragen vun't Meten sülvst sichtbor.
 
 ## Dat allgemeen Prinzip: vun statische Böker na interaktive Spelen
 
-**En statisch Wark vertellt; en interaktiv Wark probeert.** Dat Book is en Twüschenmodell — dat bringt Verstahn hen to en Leser, de nich antern kann. Dat Speel is de Utweerten vun düsses Modell: de Leser warrt Agent, de Utköör hett Fölgen, un dat Wark mitt ansteed vun Bibringen.
+**En statisch Wark vertellt; en interaktiv Wark probeert.** Dat Book is en Twüschenmodell — dat bringt Verstahn hen to en Leser, de nich antern kann. Dat Speel is de Prööv vun düsses Modell: de Leser warrt Agent, de Utköör hett Fölgen, un dat Wark mitt ansteed vun Bibringen.
 
 De Övergang hett dree nich trüchitonehmen Tög, in de Reeg:
 
@@ -48,4 +48,4 @@ De Övergang hett dree nich trüchitonehmen Tög, in de Reeg:
 
 Un en ehrliche Grenz: de Anfäng köönt liek seen. En Wark, dat vun't Book na't Speel dreiht, kündigt dat Dreihen nich an — dat bruukt keen Tutorial för't Format, blots Prosa, de goot noog is, dat een dor ringeht. De Leser merkt, dat he speelt, genau denn, wenn he al speelt; düsse Opdecken is de erste meten Begevenheid.
 
-**De deepenste Tog is nich de Utweerten, man de Sülvst-Utweerten un dat Wassen (Korrektur vun Nikolay, 2026-12-29).** En buten Utweerten mitt den Speler för een annern; en wohrhaftig interaktiv Wark maakt den Speler sülms to den, de seen, mitt un öördelen deit: de Speegel wiest em sien egen Nett vun Utkören — wokeen för em tellt, wo he unner Riven hannelt — un he sülvst spreekt dat Oordeel. De Utweerten is de Mechanismus; de Sülvst-Utweerten is de Sinn. Un de Teel vun de Sülvst-Utweerten is **dat Wassen**: dat Wark existeert, dormit de Speler dorut geiht könntiger, as he ringung is — könen, „neen" to seggen un de Band to Hollen, sien egen M1 to kennen, bi dat nakamen Maal anners to kören. En interaktiv Wark, dat blots Noten geven deit, is op de Halv stahn blieben: meten ohn wassen is en Teugnis, keene Speel.
+**En Utweerten gifft dat hier nich — dat Speel is de Prööv, un de eenzige Richter is de Speler (Korrektur vun Nikolay, 2026-12-29).** Keen buten Maat middelt den Speler för een annern: en wohrhaftig interaktiv Wark maakt den Speler sülms to den, de seen, mitt un öördelen deit: de Speegel wiest em sien egen Nett vun Utkören — wokeen för em tellt, wo he unner Riven hannelt — un he sülvst spreekt dat Oordeel. De Sülvst-Utweerten is nich de deepenste Tog mang annere; se is de eenzige Tog. Un ehr Teel is **dat Wassen**: dat Wark existeert, dormit de Speler dorut geiht könntiger, as he ringung is — könen, „neen" to seggen un de Band to Hollen, sien egen M1 to kennen, bi dat nakamen Maal anners to kören. En interaktiv Wark, dat blots Noten geven deit, is op de Halv stahn blieben: meten ohn wassen is en Teugnis, keene Speel.

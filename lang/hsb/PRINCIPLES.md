@@ -1,8 +1,8 @@
 # Zasady
 
-## Hra je hodnocenje kubłanja
+## Hra je pruwowanje
 
-Kubłanje je mjezmodel a njemóže samo sebje sudźić. Pruwowanje měri wotpowědnosć formačej pruwowanja; hra měri kompetencu w skutkowanju. W prawej hri nje da so wědźe sfalšować: jenički dobyć je krok, kiž da so woprawdźić.
+Njeje druhe pruwowanje. Pruwowanje měri wotpowědnosć formačej pruwowanja; hra měri kompetencu w skutkowanju. W prawej hri nje da so wědźe sfalšować: jenički dobyć je krok, kiž da so woprawdźić. Hra je pruwowanje same — ničo njezhódnoća hrajerja zwonka. Jenička měra, kotraž wostawa, je hrajerjowa: sebehodnocenje.
 
 ## Gamifikacija njeje hra (wotpokazanje)
 
@@ -10,11 +10,11 @@ Dypki, znamješka, serije a lisćiny su dekoracija, kotraž měri zapřijomnosć
 
 ## M1 hry: „kak dobywa student"
 
-Hra koduje, kto liči a kto dobywa. Dobywa student, nic system: wudźerženje, čas na wobrazowce a runiny su metriki systema, nic studenta. Lisćiny njejsu hodnocenja. Hodnocenje deklaruje zjawje swoju nadrjadowanu runinu hódnotow a da so wot druhich empirisce pruwować. Kóncne wužitkowanje dyrbja wobkedźbowane ludźo być: žiwi, zdrawi, z dostojnosću.
+Hra koduje, kto liči a kto dobywa. Dobywa student, nic system: wudźerženje, čas na wobrazowce a runiny su metriki systema, nic studenta. Lisćiny njejsu pruwowanja. Hra deklaruje zjawje swoju nadrjadowanu runinu hódnotow a da so wot druhich empirisce pruwować. Kóncne wužitkowanje dyrbja wobkedźbowane ludźo być: žiwi, zdrawi, z dostojnosću.
 
 ## Žadanje eksplicitneje měry
 
-**Bjez eksplicitneje měry njeje hra.** Hra dyrbi deklarować, štož měri a kak: kompetencowa cela (specifikacija), měrjenje do/po a zwonkowne přepruwowanje wot někoho, kiž kriterij wotpokazuje. Njedeklarowana měra degraduje přeco do metrik zapřijomnosće — komercielna, nic wukubłanska kategorija. Štož njehodźi so wotpokazać, njehodźi so přepruwować.
+**Bjez eksplicitneje měry njeje hra.** Hra dyrbi deklarować, štož měri a kak: kompetencowa cela (specifikacija), měrjenje do/po a zwonkowne přepruwowanje wot někoho, kiž kriterij wotpokazuje. Njedeklarowana měra degraduje přeco do metrik zapřijomnosće — komercielna, nic wukubłanska kategorija. Štož njehodźi so wotpokazać, njehodźi so přepruwować. Měra je zerkadło za hrajerja, nic hódnota za druheho.
 
 ## Wobkedźbowanje zadroćenja: namołwa k składowanju a zastajenju
 
@@ -34,11 +34,11 @@ System, kiž je wědźu wot wužiwarja schował, njeakceptuje so jako podpěruja
 
 ## Hra přez zastupca a wuměnjenje agenta
 
-Hodnocenje měri skutkowanje, a skutkowanje ma nošeraja. Linija: „z přećelom hrać" (kooperacija, wobaj so wuknjejotej) přećiwo „w městnje přećela hrać" (substitucija: jedyn so wuknje, druhi z hodnocenja wuchadźa). Přećiwnymiěry su design, nic wobkedźbowanje: jedyn zapisnik = jedny detektiw; woprawdnjenja dyrbja być w hłose hrajerja samoho; do/po izomorfne pady w nowych swětach wotkryjeja delegowanje ze měrjenja samoho.
+Pruwowanje měri skutkowanje, a skutkowanje ma nošeraja. Linija: „z přećelom hrać" (kooperacija, wobaj so wuknjejotej) přećiwo „w městnje přećela hrać" (substitucija: jedyn so wuknje, druhi z pruwowanja wuchadźa). Přećiwnymiěry su design, nic wobkedźbowanje: jedyn zapisnik = jedny detektiw; woprawdnjenja dyrbja być w hłose hrajerja samoho; do/po izomorfne pady w nowych swětach wotkryjeja delegowanje ze měrjenja samoho.
 
 ## Powšitkowny princip: wot statiskich knihow k interaktiwnym hram
 
-**Statisko dźěło powěda; interaktiwno dźěło testuje.** Kniha je mjezmodel — přinjese rozumjenje čitarjej, kiž njemóže wotmołwić. Hra je hodnocenje tutoho modela: čitar so sta agentom, wólba ma posledki, a dźěło měri město wukubłanja.
+**Statisko dźěło powěda; interaktiwno dźěło testuje.** Kniha je mjezmodel — přinjese rozumjenje čitarjej, kiž njemóže wotmołwić. Hra je pruwowanje tutoho modela: čitar so sta agentom, wólba ma posledki, a dźěło měri město wukubłanja.
 
 Přechod ma tři njewotwrjomajomne kroki, w porjedźe:
 
@@ -48,4 +48,4 @@ Přechod ma tři njewotwrjomajomne kroki, w porjedźe:
 
 A jedna čestna hranica: zachodźenja móža sebi podobne być. Dźěło, kiž so wot knihow k hri wjerće, njewobjawi wjerćenje — njetrjeba tutorial za format, jenož prozu, kotraž je dosć dobra, zo by so do njeje zastupiło. Čitar wotkrywa, zo hra, runje hdyž hižo hra; tute wotkryće je prěni měrjeny podawk.
 
-**Najhłubši krok njeje hodnocenje, ale sebehodnocenje a rost (korektura Nikolaya, 2026-12-29).** Zwonkowne hodnocenje měri hrajerja za druheho; prawe interaktiwne dźěło čini wot hrajerja samoho toho, kiž widźi, měri a sudźi: zerkadło jemu pokazuje jeho wlastnu syć wólbow — štož za njeho liči, kak pod třenjom skutkuje — a wón sam sudźi. Hodnocenje je mechanizm; sebehodnocenje je smysl. A zaměr sebehodnocenja je **rost**: dźěło eksistuje, zo by hrajer z njeho wušeł schopniši, hač je zastupił — schopen prajić „nic" a wjaznosć zdźeržać, swój M1 spóznać, přichodny raz hinak wolić. Interaktiwne dźěło, kiž jenož hodnocenja staja, je na połpuću wostało: měrjeno bjez rostu je swědočenstwo, nic hra.
+**Hodnocenje tu njeje — hra je pruwowanje a jeniči sudnik je hrajer (korektura Nikolaya, 2026-12-29).** Žane zwonkowne měrjenje njesudźi hrajerja za druheho: prawe interaktiwne dźěło čini wot hrajerja samoho toho, kiž widźi, měri a sudźi: zerkadło jemu pokazuje jeho wlastnu syć wólbow — štož za njeho liči, kak pod třenjom skutkuje — a wón sam sudźi. Sebehodnocenje njeje najhłubši krok mjez druhimi; je jenički krok. A jego zaměr je **rost**: dźěło eksistuje, zo by hrajer z njeho wušeł schopniši, hač je zastupił — schopen prajić „nic" a wjaznosć zdźeržać, swój M1 spóznać, přichodny raz hinak wolić. Interaktiwne dźěło, kiž jenož hodnocenja staja, je na połpuću wostało: měrjeno bjez rostu je swědočenstwo, nic hra.
