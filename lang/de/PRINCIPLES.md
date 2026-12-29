@@ -1,8 +1,8 @@
 # Prinzipien
 
-## Das Spiel ist die Evaluation der Bildung
+## Das Spiel ist die Prüfung
 
-Bildung ist ein Zwischenmodell und kann sich nicht selbst beurteilen. Die Prüfung misst Konformität mit dem Prüfungsformat; das Spiel misst Kompetenz im Handeln. In einem echten Spiel ist Wissen unfälschbar: der einzige Sieg ist ein begründeter Zug.
+Es gibt keine zweite Prüfung. Die Prüfung misst Konformität mit dem Prüfungsformat; das Spiel misst Kompetenz im Handeln. In einem echten Spiel ist Wissen unfälschbar: der einzige Sieg ist ein begründeter Zug. Das Spiel ist die Prüfung selbst — nichts beurteilt den Spieler von außen. Die einzige Messung, die bleibt, ist die des Spielers selbst: die Selbstevaluation.
 
 ## Gamification ist kein Spiel (Widerlegung)
 
@@ -10,11 +10,11 @@ Punkte, Abzeichen, Serien und Bestenlisten sind Dekoration, die das Engagement m
 
 ## Das M1 des Spiels: „wie gewinnt der Schüler“
 
-Ein Spiel kodiert, wer zählt und wer gewinnt. Der Schüler gewinnt, nicht das System: Verweildauer, Bildschirmzeit und Level sind Metriken des Systems, nicht des Schülers. Bestenlisten sind keine Evaluationen. Eine Evaluation erklärt ihre übergeordnete Werteschicht offen und ist von anderen empirisch überprüfbar. Der letztliche Nutznießer müssen beobachtbare Menschen sein: lebendig, gesund, mit Würde.
+Ein Spiel kodiert, wer zählt und wer gewinnt. Der Schüler gewinnt, nicht das System: Verweildauer, Bildschirmzeit und Level sind Metriken des Systems, nicht des Schülers. Bestenlisten sind keine Prüfungen. Ein Spiel erklärt ihre übergeordnete Werteschicht offen und ist von anderen empirisch überprüfbar. Der letztliche Nutznießer müssen beobachtbare Menschen sein: lebendig, gesund, mit Würde.
 
 ## Die Anforderung einer expliziten Messung
 
-**Ohne explizite Messung gibt es kein Spiel.** Ein Spiel muss erklären, was es misst und wie: die Kompetenzzelle (Spezifikation), die Vor-/Nach-Messung und die externe Überprüfung durch jemanden, der das Kriterium bestreitet. Eine unausgesprochene Messung entartet stets zu Engagement-Metriken — die kommerzielle, nicht die bildungsrelevante Kategorie. Was nicht bestritten werden kann, kann nicht überprüft werden.
+**Ohne explizite Messung gibt es kein Spiel.** Ein Spiel muss erklären, was es misst und wie: die Kompetenzzelle (Spezifikation), die Vor-/Nach-Messung und die externe Überprüfung durch jemanden, der das Kriterium bestreitet. Eine unausgesprochene Messung entartet stets zu Engagement-Metriken — die kommerzielle, nicht die bildungsrelevante Kategorie. Was nicht bestritten werden kann, kann nicht überprüft werden. Die Messung ist ein Spiegel für den Spieler, keine Note für jemand anderen.
 
 ## Umgang mit Ermüdung: zum Speichern und Aufhören auffordern
 
@@ -34,11 +34,11 @@ Ein System, das Wissen vor dem Nutzer verborgen hat, gilt nicht als diesem Stand
 
 ## Stellvertretendes Spiel und Agentenersatz
 
-Die Evaluation misst Handeln, und Handeln hat einen Träger. Die Grenze: „mit einem Freund spielen“ (Kooperation, beide lernen) gegen „anstelle eines Freundes spielen“ (Substitution: einer lernt, der andere verlässt die Evaluation). Gegenmaßnahmen sind Design, keine Überwachung: ein Notizbuch = ein Detektiv; Begründungen müssen in der eigenen Stimme des Spielers erfolgen; vor/nach isomorphe Fälle in neuen Welten entlarven die Delegation aus der Messung selbst.
+Die Prüfung misst Handeln, und Handeln hat einen Träger. Die Grenze: „mit einem Freund spielen“ (Kooperation, beide lernen) gegen „anstelle eines Freundes spielen“ (Substitution: einer lernt, der andere verlässt die Prüfung). Gegenmaßnahmen sind Design, keine Überwachung: ein Notizbuch = ein Detektiv; Begründungen müssen in der eigenen Stimme des Spielers erfolgen; vor/nach isomorphe Fälle in neuen Welten entlarven die Delegation aus der Messung selbst.
 
 ## Das allgemeine Prinzip: von statischen Büchern zu interaktiven Spielen
 
-**Ein statisches Werk erzählt; ein interaktives Werk prüft.** Das Buch ist ein Zwischenmodell — es liefert Verständnis an einen Leser, der nicht antworten kann. Das Spiel ist die Evaluation dieses Modells: der Leser wird zum Agenten, die Entscheidung hat Folgen, und das Werk misst, statt zu lehren.
+**Ein statisches Werk erzählt; ein interaktives Werk prüft.** Das Buch ist ein Zwischenmodell — es liefert Verständnis an einen Leser, der nicht antworten kann. Das Spiel ist die Prüfung dieses Modells: der Leser wird zum Agenten, die Entscheidung hat Folgen, und das Werk misst, statt zu lehren.
 
 Der Übergang hat drei unumkehrbare Schritte, in Ordnung:
 
@@ -48,4 +48,4 @@ Der Übergang hat drei unumkehrbare Schritte, in Ordnung:
 
 Und eine ehrliche Grenze: die Anfänge können sich ähneln. Ein Werk, das vom Buch zum Spiel schwenkt, kündigt den Schwenk nicht an — es braucht kein Tutorium für das Format, nur Prosa, gut genug, um einzutreten. Der Leser entdeckt, dass er spielt, genau wenn er bereits spielt; diese Entdeckung ist das erste gemessene Ereignis.
 
-**Der tiefste Schritt ist nicht die Evaluation, sondern die Selbstevaluation und das Wachstum (Korrektion von Nikolay, 2026-12-29).** Eine externe Evaluation misst den Spieler für jemand anderen; ein echtes interaktives Werk macht den Spieler selbst zum Sehenden, Messenden und Richtenden: der Spiegel zeigt ihm sein eigenes Entscheidungsnetz — wer für ihn zählt, wie er unter Reibung handelt — und er fällt das Urteil selbst. Evaluation ist der Mechanismus; Selbstevaluation ist der Sinn. Und der Zweck der Selbstevaluation ist **Wachstum**: das Werk existiert, damit der Spieler fähiger herausgeht, als er hineingegangen ist — „nein“ sagen und die Bindung halten können, das eigene M1 erkennen, das nächste Mal anders wählen. Ein interaktives Werk, das nur benotet, ist auf halbem Weg stehen geblieben: gemessen ohne gewachsen ist ein Zeugnis, kein Spiel.
+**Hier gibt es keine Evaluation — das Spiel ist die Prüfung, und der einzige Richter ist der Spieler (Korrektion von Nikolay, 2026-12-29).** Keine externe Messung benotet den Spieler für jemand anderen: ein echtes interaktives Werk macht den Spieler selbst zum Sehenden, Messenden und Richtenden — der Spiegel zeigt ihm sein eigenes Entscheidungsnetz, wer für ihn zählt, wie er unter Reibung handelt — und er fällt das Urteil selbst. Selbstevaluation ist nicht der tiefste Schritt unter anderen; sie ist der einzige Schritt. Und ihr Zweck ist **Wachstum**: das Werk existiert, damit der Spieler fähiger herausgeht, als er hineingegangen ist — „nein“ sagen und die Bindung halten können, das eigene M1 erkennen, das nächste Mal anders wählen. Ein interaktives Werk, das nur benotet, ist auf halbem Weg stehen geblieben: gemessen ohne gewachsen ist ein Zeugnis, kein Spiel.

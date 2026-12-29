@@ -1,8 +1,8 @@
 # Principes
 
-## Le jeu est l'évaluation de l'éducation
+## Le jeu est l'examen
 
-L'éducation est un modèle intermédiaire et ne peut pas se juger elle-même. L'examen mesure la conformité au format de l'examen ; le jeu mesure la compétence en action. Dans un vrai jeu, la connaissance est infalsifiable : la seule victoire est un coup justifié.
+Il n'y a pas de second examen. L'examen mesure la conformité au format de l'examen ; le jeu mesure la compétence en action. Dans un vrai jeu, la connaissance est infalsifiable : la seule victoire est un coup justifié. Le jeu est l'examen lui-même — rien n'évalue le joueur de l'extérieur. La seule mesure qui demeure est celle du joueur lui-même : l'auto-évaluation.
 
 ## La ludification n'est pas un jeu (réfutation)
 
@@ -10,11 +10,11 @@ Points, badges, séries et classements sont une décoration mesurant l'engagemen
 
 ## Le M1 du jeu : « comment l'élève gagne »
 
-Un jeu encode qui compte et qui gagne. L'élève gagne, pas le système : la rétention, le temps d'écran et les niveaux sont les métriques du système, pas celles de l'élève. Les classements ne sont pas des évaluations. Une évaluation déclare ouvertement sa couche de valeurs parentes et est vérifiable empiriquement par autrui. Le bénéficiaire final doit être des personnes observables : vivantes, en bonne santé, avec dignité.
+Un jeu encode qui compte et qui gagne. L'élève gagne, pas le système : la rétention, le temps d'écran et les niveaux sont les métriques du système, pas celles de l'élève. Les classements ne sont pas des examens. Un jeu déclare ouvertement sa couche de valeurs parentes et est vérifiable empiriquement par autrui. Le bénéficiaire final doit être des personnes observables : vivantes, en bonne santé, avec dignité.
 
 ## L'exigence de mesure explicite
 
-**Sans mesure explicite, il n'y a pas de jeu.** Un jeu doit déclarer ce qu'il mesure et comment : la cellule de compétence (spécification), la mesure pré/post, et la vérification externe par quelqu'un qui conteste le critère. Une mesure non déclarée dégénère toujours en métriques d'engagement — la catégorie commerciale, pas éducative. Ce qui ne peut pas être contesté ne peut pas être vérifié.
+**Sans mesure explicite, il n'y a pas de jeu.** Un jeu doit déclarer ce qu'il mesure et comment : la cellule de compétence (spécification), la mesure pré/post, et la vérification externe par quelqu'un qui conteste le critère. Une mesure non déclarée dégénère toujours en métriques d'engagement — la catégorie commerciale, pas éducative. Ce qui ne peut pas être contesté ne peut pas être vérifié. La mesure est un miroir pour le joueur, pas une note pour autrui.
 
 ## Gestion de la fatigue : inviter à sauvegarder et à s'arrêter
 
@@ -34,11 +34,11 @@ Un système qui a dissimulé des connaissances à l'utilisateur n'est pas accept
 
 ## Le jeu par procuration et la substitution d'agent
 
-L'évaluation mesure l'action, et l'action a un porteur. La ligne : « jouer avec un ami » (coopération, les deux apprennent) contre « jouer à la place d'un ami » (substitution : l'un apprend, l'autre sort de l'évaluation). Les contre-mesures relèvent de la conception, pas de la surveillance : un carnet = un détective ; les justifications doivent être dans la voix du joueur ; des cas pré/post isomorphes dans de nouveaux mondes exposent la délégation depuis la mesure elle-même.
+L'examen mesure l'action, et l'action a un porteur. La ligne : « jouer avec un ami » (coopération, les deux apprennent) contre « jouer à la place d'un ami » (substitution : l'un apprend, l'autre sort de l'examen). Les contre-mesures relèvent de la conception, pas de la surveillance : un carnet = un détective ; les justifications doivent être dans la voix du joueur ; des cas pré/post isomorphes dans de nouveaux mondes exposent la délégation depuis la mesure elle-même.
 
 ## Le principe général : des livres statiques aux jeux interactifs
 
-**Une œuvre statique raconte ; une œuvre interactive teste.** Le livre est un modèle intermédiaire — il délivre une compréhension à un lecteur qui ne peut pas répondre. Le jeu est l'évaluation de ce modèle : le lecteur devient agent, le choix a des conséquences, et l'œuvre mesure au lieu d'enseigner.
+**Une œuvre statique raconte ; une œuvre interactive teste.** Le livre est un modèle intermédiaire — il délivre une compréhension à un lecteur qui ne peut pas répondre. Le jeu est l'examen de ce modèle : le lecteur devient agent, le choix a des conséquences, et l'œuvre mesure au lieu d'enseigner.
 
 La transition comporte trois mouvements irréversibles, dans l'ordre :
 
@@ -48,4 +48,4 @@ La transition comporte trois mouvements irréversibles, dans l'ordre :
 
 Et une frontière honnête : les débuts peuvent se ressembler. Une œuvre qui vire du livre au jeu n'annonce pas le virage — elle n'a pas besoin d'un tutoriel pour le format, seulement d'une prose assez bonne pour y entrer. Le lecteur découvre qu'il joue au moment précis où il joue déjà ; cette découverte est le premier événement mesuré.
 
-**Le mouvement le plus profond n'est pas l'évaluation mais l'auto-évaluation et la croissance (correction de Nikolay, 2026-12-29).** Une évaluation externe mesure le joueur pour autrui ; une véritable œuvre interactive fait du joueur celui qui voit, mesure et juge : le miroir lui montre son propre réseau de choix — qui compte pour lui, comment il agit sous friction — et c'est lui qui rend le verdict. L'évaluation est le mécanisme ; l'auto-évaluation est le but. Et le but de l'auto-évaluation est la **croissance** : l'œuvre existe pour que le joueur en sorte plus capable qu'il n'y est entré — capable de dire « non » et de garder le lien, de reconnaître son propre M1, de choisir autrement la prochaine fois. Une œuvre interactive qui ne fait que noter s'est arrêtée à mi-chemin : mesuré sans avoir grandi est un bulletin de notes, pas un jeu.
+**Ici, il n'y a pas d'évaluation — le jeu est l'examen, et le seul juge est le joueur (correction de Nikolay, 2026-12-29).** Aucune mesure externe ne note le joueur pour autrui : une véritable œuvre interactive fait du joueur celui qui voit, mesure et juge — le miroir lui montre son propre réseau de choix, qui compte pour lui, comment il agit sous friction — et c'est lui qui rend le verdict. L'auto-évaluation n'est pas le mouvement le plus profond parmi d'autres ; elle est le seul mouvement. Et son but est la **croissance** : l'œuvre existe pour que le joueur en sorte plus capable qu'il n'y est entré — capable de dire « non » et de garder le lien, de reconnaître son propre M1, de choisir autrement la prochaine fois. Une œuvre interactive qui ne fait que noter s'est arrêtée à mi-chemin : mesuré sans avoir grandi est un bulletin de notes, pas un jeu.
