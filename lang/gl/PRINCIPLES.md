@@ -1,8 +1,8 @@
 # Principios
 
-## O xogo é a avaliación da educación
+## O xogo é o exame
 
-A educación é un modelo intermedio e non pode xulgarse a si mesma. O exame mide a conformidade co formato do exame; o xogo mide a competencia en acción. Nun xogo verdadeiro o coñecemento non se pode falsificar: a única vitoria é unha xogada xustificada.
+Non hai un segundo exame. O exame mide a conformidade co formato do exame; o xogo mide a competencia en acción. Nun xogo verdadeiro o coñecemento non se pode falsificar: a única vitoria é unha xogada xustificada. O xogo é o exame mesmo — nada avalía o xogador desde fóra. A única medida que queda é a do propio xogador: a autoavaliación.
 
 ## A ludificación non é un xogo (refutación)
 
@@ -10,11 +10,11 @@ Puntos, insignias, series e clasificacións son decoración que mide a implicaci
 
 ## O M1 do xogo: «como gaña o estudante»
 
-Un xogo codifica quen conta e quen gaña. Gaña o estudante, non o sistema: retención, tempo en pantalla e niveis son métricas do sistema, non do estudante. As clasificacións non son avaliacións. Unha avaliación declara abertamente a súa capa de valores nai e é empiricamente verificable por outros. O beneficiario final deben ser persoas observables: vivas, sans, con dignidade.
+Un xogo codifica quen conta e quen gaña. Gaña o estudante, non o sistema: retención, tempo en pantalla e niveis son métricas do sistema, non do estudante. As clasificacións non son exames. Un xogo declara abertamente a súa capa de valores nai e é empiricamente verificable por outros. O beneficiario final deben ser persoas observables: vivas, sans, con dignidade.
 
 ## O requisito de medida explícita
 
-**Sen medida explícita non hai xogo.** Un xogo debe declarar o que mide e como: a célula de competencia (especificación), a medición antes/despois e a verificación externa por alguén que dispute o criterio. Unha medida non declarada sempre degrada en métricas de implicación — a categoría comercial, non a educativa. O que non se pode disputar non se pode verificar.
+**Sen medida explícita non hai xogo.** Un xogo debe declarar o que mide e como: a célula de competencia (especificación), a medición antes/despois e a verificación externa por alguén que dispute o criterio. Unha medida non declarada sempre degrada en métricas de implicación — a categoría comercial, non a educativa. O que non se pode disputar non se pode verificar. A medida é un espello para o xogador, non unha nota para outra persoa.
 
 ## Xestión da fatiga: convidar a gardar e deterse
 
@@ -34,11 +34,11 @@ Un sistema que ocultou coñecemento ao usuario non se acepta como conforme a est
 
 ## Xogo por procuración e substitución do axente
 
-A avaliación mide a acción, e a acción ten un portador. A liña: «xogar cun amigo» (cooperación, ambos aprenden) fronte a «xogar en lugar dun amigo» (substitución: un aprende, o outro sae da avaliación). As contramedidas son deseño, non vixilancia: un caderno = un detective; as xustificacións deben ser na voz do propio xogador; casos antes/despois isomorfos en mundos novos expoñen a delegación desde a propia medición.
+O exame mide a acción, e a acción ten un portador. A liña: «xogar cun amigo» (cooperación, ambos aprenden) fronte a «xogar en lugar dun amigo» (substitución: un aprende, o outro sae do exame). As contramedidas son deseño, non vixilancia: un caderno = un detective; as xustificacións deben ser na voz do propio xogador; casos antes/despois isomorfos en mundos novos expoñen a delegación desde a propia medición.
 
 ## O principio xeral: de libros estáticos a xogos interactivos
 
-**Unha obra estática narra; unha obra interactiva pon a proba.** O libro é un modelo intermedio — entrega comprensión a un lector que non pode responder. O xogo é a avaliación dese modelo: o lector convértese en axente, a escolla ten consecuencias, e a obra mide en lugar de ensinar.
+**Unha obra estática narra; unha obra interactiva pon a proba.** O libro é un modelo intermedio — entrega comprensión a un lector que non pode responder. O xogo é o exame dese modelo: o lector convértese en axente, a escolla ten consecuencias, e a obra mide en lugar de ensinar.
 
 A transición ten tres movementos irreversibles, en orde:
 
@@ -48,4 +48,4 @@ A transición ten tres movementos irreversibles, en orde:
 
 E un límite honesto: os comezos poden asemellarse. Unha obra que vira de libro a xogo non anuncia o xiro — non necesita un titorial para o formato, só prosa abondo boa para entrar nela. O lector descobre que xoga xusto cando xa está xogando; ese descubrimento é o primeiro evento medido.
 
-**O movemento máis profundo non é a avaliación senón a autoavaliación e o crecemento (corrección de Nikolay, 2026-12-29).** Unha avaliación externa mide o xogador para outra persoa; unha obra interactiva verdadeira fai do propio xogador quen ve, mide e xulga: o espello móstralle a súa propia rede de escollas — quen conta para el, como actúa baixo fricción — e el mesmo dita o veredicto. A avaliación é o mecanismo; a autoavaliación é o sentido. E o propósito da autoavaliación é o **crecemento**: a obra existe para que o xogador saia dela máis capaz do que entrou — capaz de dicir «non» e manter o vínculo, recoñecer o seu propio M1, escoller diferente a próxima vez. Unha obra interactiva que só cualifica detívose a medio camiño: medido sen crecido é un boletín de notas, non un xogo.
+**Aquí non hai avaliación — o xogo é o exame, e o único xuíz é o xogador (corrección de Nikolay, 2026-12-29).** Ningunha medida externa pon unha nota ao xogador para outra persoa: unha obra interactiva verdadeira fai do propio xogador quen ve, mide e xulga: o espello móstralle a súa propia rede de escollas — quen conta para el, como actúa baixo fricción — e el mesmo dita o veredicto. A autoavaliación non é o movemento máis profundo entre outros; é o único movemento. E o seu propósito é o **crecemento**: a obra existe para que o xogador saia dela máis capaz do que entrou — capaz de dicir «non» e manter o vínculo, recoñecer o seu propio M1, escoller diferente a próxima vez. Unha obra interactiva que só cualifica detívose a medio camiño: medido sen crecido é un boletín de notas, non un xogo.

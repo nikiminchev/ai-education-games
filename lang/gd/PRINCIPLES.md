@@ -1,8 +1,8 @@
 # Prionnsabalan
 
-## 'S e luachadh an fhoghlaim a th' anns a' gheama
+## 'S e an deuchainn a th' anns a' gheama
 
-Tha am foghlam na mhodail eadar-mheadhanach agus chan urrainn dha breithneachadh air fhèin. Tha an deuchainn a' tomhas freagarrachd ri fòrmat na deuchainn; tha a' gheama a' tomhas comas ann an gnìomh. Ann an geama fìor chan urrainnear fiosrachadh a bhreugachadh: cha'n e ach gluasad a dh'aithnichear mar fhiach a tha a' bhuannachd.
+Chan eil deuchainn eile ann. Tha an deuchainn a' tomhas freagarrachd ri fòrmat na deuchainn; tha a' gheama a' tomhas comas ann an gnìomh. Ann an geama fìor chan urrainnear fiosrachadh a bhreugachadh: cha'n e ach gluasad a dh'aithnichear mar fhiach a tha a' bhuannachd. 'S e a' gheama an deuchainn fhèin — cha luach a' chluicheadair à taobh a-muigh idir. Cha mhòran a th' air fhàgail ach tomhas a' chluicheadair fhèin: am fèin-luachadh.
 
 ## Chan e geama a th' ann am gemification (àicheadh)
 
@@ -10,11 +10,11 @@ Tha puingean, badsan, sreathan agus clàran-barrachd na sgeadachadh a tha a' tom
 
 ## M1 a' gheama: „ciamar a bhuannaichidh an sgoilear"
 
-Tha geama a' chòdachadh cò tha cunntach agus cò a bhuannaicheas. Tha an sgoilear a' buannachadh, chan e an siostam: gleidheadh, ùine air na sgrìn agus ìrean, 's iad na tomhaisean a tha aig an t-siostam iad, chan e aig an sgoilear. Chan e luachaidhean a th' ann an clàran-barrachd. Tha luachadh a' foillseachadh fosgailte a shreath luachan pàrantach agus 's urrainnear a dhearbhadh gu h-innleachdail le feadhainn eile. Feumaidh neach-buannachaidh mu dheireadh a bhith na dhaoine a chithear: beò, fallain, le urram.
+Tha geama a' chòdachadh cò tha cunntach agus cò a bhuannaicheas. Tha an sgoilear a' buannachadh, chan e an siostam: gleidheadh, ùine air na sgrìn agus ìrean, 's iad na tomhaisean a tha aig an t-siostam iad, chan e aig an sgoilear. Chan e deuchainnean a th' ann an clàran-barrachd. Tha geama a' foillseachadh fosgailte a shreath luachan pàrantach agus 's urrainnear a dhearbhadh gu h-innleachdail le feadhainn eile. Feumaidh neach-buannachaidh mu dheireadh a bhith na dhaoine a chithear: beò, fallain, le urram.
 
 ## An riatanas tomhais follaisich
 
-**Gun tomhas follaiseach, chan eil geama ann.** Feumaidh geama fhoillseachadh dè a thomhas e agus ciamar: ceall a' chomais (sònraichte), an tomhas ron/dheth, agus dearbhadh air a' bharrachd le cuideigin a tha a' strì an aghaidh a' chritéir. Bidh tomhas gun fhoillseachadh a' deatamachadh gu tomhaisean gnìomhachais — an roinn mhargaidh, chan e an roinn fhoghlaim. Cha ghabh dearbhadh air na chan urrainnear a strì.
+**Gun tomhas follaiseach, chan eil geama ann.** Feumaidh geama fhoillseachadh dè a thomhas e agus ciamar: ceall a' chomais (sònraichte), an tomhas ron/dheth, agus dearbhadh air a' bharrachd le cuideigin a tha a' strì an aghaidh a' chritéir. Bidh tomhas gun fhoillseachadh a' deatamachadh gu tomhaisean gnìomhachais — an roinn mhargaidh, chan e an roinn fhoghlaim. Cha ghabh dearbhadh air na chan urrainnear a strì. 'S e an tomhas sgàthan dhan chluicheadair, cha luach do dhuine eile.
 
 ## Làimhseachadh sgìth: cuireadh gus a shàbhaladh agus stad
 
@@ -32,13 +32,11 @@ Nuair a sheallas an cluicheadair sgìth, tha a' gheama a' toirt cuireadh air sà
 
 Cha gabh siostam a dh'fhalaich fiosrachadh bhon chleachdaiche a ghabhail mar a tha e a' cur taic ris an t-slat-tomhais seo. Cha toir an t-ollamh AI am freagairt a-riamh, cha tuir e no cha bheir e beachd air taghaidhean breath nan luachan a-riamh, agus cha bacadh e ach gluasadan neo-chòir.
 
-## Cluich le neach-ionaid agus suarachadh an àidheir... hmm "an àite gnìomhaiche"
-
-Tha an luachadh a' tomhas gnìomh, agus tha gnìomh air iomairt. An loidhne: „cluich le caraid" (co-obrachadh, an dithis a' faighinn ionnsachaidh) an aghaidh „cluich an àite càraid" (neach-ionaid: aon a' faighinn ionnsachaidh, am fear eile a' fàgail an luachaidh). Tha na freagairtean-an aghaidh dealbhadh, chan e sùil: leabhar-nòtaichean aon = fhear-dètektib aon; feumaidh na fìorachaidhean a bhith ann guth a' chluicheadair fhèin; nochdaidh cùisean ron/dheth co-ionann ann am saoghal ùr an neach-ionaid on mhòr-tomhas fhèin.
+## Cluich le neach-ionaid agus suarachadh an àidheir... Tha an deuchainn a' tomhas gnìomh, agus tha gnìomh air iomairt. An loidhne: „cluich le caraid" (co-obrachadh, an dithis a' faighinn ionnsachaidh) an aghaidh „cluich an àite càraid" (neach-ionaid: aon a' faighinn ionnsachaidh, am fear eile a' fàgail na deuchainn). Tha na freagairtean-an aghaidh dealbhadh, chan e sùil: leabhar-nòtaichean aon = fhear-dètektib aon; feumaidh na fìorachaidhean a bhith ann guth a' chluicheadair fhèin; nochdaidh cùisean ron/dheth co-ionann ann am saoghal ùr an neach-ionaid on mhòr-tomhas fhèin.
 
 ## Am prionnsabal coitcheann: bho leabhraichean statach gu geamannan eadar-ghnìomhach
 
-**Tha obair statach ag innse; tha obair eadar-ghnìomhach a' deuchainn.** Tha an leabhar na mhodail eadar-mheadhanach — bheir e tuigse gu leughadair nach urrainn freagairt a thoirt. Tha a' gheama luachadh a' mhodail sin: bidh an leughadair 'na ghnìomhaiche, bidh buaidh air an taghadh, agus bidh an obair a' tomhas an àite a theagasg.
+**Tha obair statach ag innse; tha obair eadar-ghnìomhach a' deuchainn.** Tha an leabhar na mhodail eadar-mheadhanach — bheir e tuigse gu leughadair nach urrainn freagairt a thoirt. Tha a' gheama deuchainn a' mhodail sin: bidh an leughadair 'na ghnìomhaiche, bidh buaidh air an taghadh, agus bidh an obair a' tomhas an àite a theagasg.
 
 Tha trì gluasadan neo-thilleadh anns an atharrachadh, anns an òrdugh:
 
@@ -48,4 +46,4 @@ Tha trì gluasadan neo-thilleadh anns an atharrachadh, anns an òrdugh:
 
 Agus aon chrìoch onarach: faodaidh na toiseachaidhean a bhith coltach. Chan ainmich obair a thionndaidheas o leabhar gu geama an tionndadh — chan eil feum aice air teagaisg air an fhòrmat, ach pròs glè mhath gus a dol ann. Tha an leughadair a' faighinn a-mach gu bheil e a' cluich dìreach nuair a tha e a' cluich mar-thà; 's e an lorg sin a' chiad thachartas tomhaste.
 
-**Tha an gluasad as doimhne na luachadh, ach fèin-luachadh agus fàs (ceartachadh Nikolay, 2026-12-29).** Tha luachadh air a' mhùth... (Tha luachadh air an taobh a-muigh a' tomhas a' chluicheadair airson cuideigin eile); tha obair eadar-ghnìomhach fìor a' dèanamh a' chluicheadair fhèin an fhear a tha faicinn, tomhas agus breithneachadh: nochdaidh an sgàthán dha lìonra taghaidh fhèin — cò tha cunntach dha, ciamar a dhèiligidhean e fo fhrith-thoile — agus bheir esan fhèin am breith. Tha an luachadh an inneal; 's e an fèin-luachadh am fios. Agus 's e **fàs** an t-amas air an fèin-luachadh: tha an obair ann gus am fàg an cluicheadair i le barrachd comais na thàinig e — comas air „na" a ràdh agus an ceangal a chumail, a M1 fhèin aithneachadh, taghadh eile an ath thuras. Tha obair eadar-ghnìomhach nach dèanadh ach ìrean air a stad air an leth-slighe: tomhas gun fhàs 'na dhearbhadh-sgoile, chan e geama.
+ **Chan eil luachadh an seo idir — 's e a' gheama an deuchainn, agus 's e an cluicheadair a-mhàin an t-àrd-bhreitheamh (ceartachadh Nikolay, 2026-12-29).** Cha toir luachadh air bith air an taobh a-muigh tomhas airson cuideigin eile: tha obair eadar-ghnìomhach fìor a' dèanamh a' chluicheadair fhèin an fhear a tha faicinn, tomhas agus breithneachadh: nochdaidh an sgàthán dha lìonra taghaidh fhèin — cò tha cunntach dha, ciamar a dhèiligidhean e fo fhrith-thoile — agus bheir esan fhèin am breith. Cha doimhne a th' anns an fèin-luachadh am measgluachaidhean eile; 's e aon ghluasad a th' ann. Agus 's e **fàs** an t-amas: tha an obair ann gus am fàg an cluicheadair i le barrachd comais na thàinig e — comas air „na" a ràdh agus an ceangal a chumail, a M1 fhèin aithneachadh, taghadh eile an ath thuras. Tha obair eadar-ghnìomhach nach dèanadh ach ìrean air a stad air an leth-slighe: tomhas gun fhàs 'na dhearbhadh-sgoile, chan e geama.

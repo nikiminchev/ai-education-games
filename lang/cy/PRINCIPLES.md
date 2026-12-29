@@ -1,8 +1,8 @@
 # Egwyddorion
 
-## Y gêm yw asesiad addysg
+## Y gêm yw'r arholiad
 
-Mae addysg yn fodel canolradd ac ni all farnu ei hun. Mae'r arholiad yn mesur cydymffurfio â fformat yr arholiad; mae'r gêm yn mesur cymhwysedd ar waith. Mewn gêm wirion ni ellir ffugio gwybodaeth: yr unig fuddugoliaeth yw symudiad gellir ei gyfiawnhau.
+Nid oes arholiad arall. Mae'r arholiad yn mesur cydymffurfio â fformat yr arholiad; mae'r gêm yn mesur cymhwysedd ar waith. Mewn gêm wirion ni ellir ffugio gwybodaeth: yr unig fuddugoliaeth yw symudiad gellir ei gyfiawnhau. Y gêm yw'r arholiad ei hun — nid oes unrhyw beth yn asesu'r chwaraewr o'r tu allan. Yr unig fesur sy'n weddill yw un y chwaraewr ei hun: hunanasesiad.
 
 ## Nid gemio yw gemau (gwadu)
 
@@ -10,11 +10,11 @@ Mae pwyntiau, bathodynnau, cyfresi a rhestrau yn addurniad sy'n mesur ymgysyllti
 
 ## M1 y gêm: „sut mae'r disgybl yn ennill"
 
-Mae gêm yn codio pwy sy'n cyfri a phwy sy'n ennill. Mae'r disgybl yn ennill, nid y system: cadwraeth, amser ar y sgrin a lefelau yw mesuryddion y system, nid y disgybl. Nid asesiadau yw rhestrau. Mae asesiad yn datgan yn agored ei haen werthoedd rhiant ac mae'n bosibl i eraill ei gwirio'n empiraidd. Rhaid i'r buddiolwr olaf fod yn bobl y gellir eu gweld: byw, iach, ag urddas.
+Mae gêm yn codio pwy sy'n cyfri a phwy sy'n ennill. Mae'r disgybl yn ennill, nid y system: cadwraeth, amser ar y sgrin a lefelau yw mesuryddion y system, nid y disgybl. Nid arholiadau yw rhestrau. Mae gêm yn datgan yn agored ei haen werthoedd rhiant ac mae'n bosibl i eraill ei gwirio'n empiraidd. Rhaid i'r buddiolwr olaf fod yn bobl y gellir eu gweld: byw, iach, ag urddas.
 
 ## Y gofyniad am fesur penodol
 
-**Heb fesur penodol nid oes gêm.** Rhaid i gêm ddatgan beth mae'n ei fesur a sut: cell cymhwysedd (manyleb), y mesuriad cyn/ôl a gwiriad allanol gan rywun sy'n herio'r meini prawf. Mae mesur heb ei ddatgan bob amser yn dirywio i fesuryddion ymgysylltiad — y categori masnachol, nid yr addysgol. Ni ellir gwirio'r hyn na ellir ei herio.
+**Heb fesur penodol nid oes gêm.** Rhaid i gêm ddatgan beth mae'n ei fesur a sut: cell cymhwysedd (manyleb), y mesuriad cyn/ôl a gwiriad allanol gan rywun sy'n herio'r meini prawf. Mae mesur heb ei ddatgan bob amser yn dirywio i fesuryddion ymgysylltiad — y categori masnachol, nid yr addysgol. Ni ellir gwirio'r hyn na ellir ei herio. Y mesur yw drych i'r chwaraewr, nid gradd i rywun arall.
 
 ## Ymdrin â blinder: annog i gadw a rhoi'r gorau iddi
 
@@ -34,11 +34,11 @@ Ni dderbynnir system sydd wedi cuddio gwybodaeth oddi wrth y defnyddiwr fel syst
 
 ## Chwarae drwy ddirprwy ac amnewid yr asiant
 
-Mae'r asesiad yn mesur gweithredu, ac mae gweithredu â chludwr. Y llinell: „chwarae gydag ffrind" (cydweithredu, dau yn dysgu) yn erbyn „chwarae yn lle ffrind" (dirprwy: un yn dysgu, y llall yn gadael yr asesiad). Y gwrthfesurau yw dyluniad, nid goruchwyliaeth: un llyfr nodiadau = un ditectif; rhaid i'r cyfiawnhad fod yn llais y chwaraewr ei hun; mae achosion cyn/ôl isomorffaidd mewn bydoedd newydd yn datgelu'r dirprwyo o'r mesuriad ei hun.
+Mae'r arholiad yn mesur gweithredu, ac mae gweithredu â chludwr. Y llinell: „chwarae gydag ffrind" (cydweithredu, dau yn dysgu) yn erbyn „chwarae yn lle ffrind" (dirprwy: un yn dysgu, y llall yn gadael yr arholiad). Y gwrthfesurau yw dyluniad, nid goruchwyliaeth: un llyfr nodiadau = un ditectif; rhaid i'r cyfiawnhad fod yn llais y chwaraewr ei hun; mae achosion cyn/ôl isomorffaidd mewn bydoedd newydd yn datgelu'r dirprwyo o'r mesuriad ei hun.
 
 ## Yr egwyddor gyffredinol: o lyfrau sefydlog i gemau rhyngweithiol
 
-**Mae gwaith sefydlog yn adrodd; mae gwaith rhyngweithiol yn profi.** Mae'r llyfr yn fodel canolradd — mae'n cyflwyno dealltwriaeth i ddarllenydd na all ateb. Y gêm yw asesiad y model hwnnw: mae'r darllenydd yn dod yn asiant, mae gan y dewis ganlyniadau, ac mae'r gwaith yn mesur yn hytrach nag yn addysgu.
+**Mae gwaith sefydlog yn adrodd; mae gwaith rhyngweithiol yn profi.** Mae'r llyfr yn fodel canolradd — mae'n cyflwyno dealltwriaeth i ddarllenydd na all ateb. Y gêm yw arholiad y model hwnnw: mae'r darllenydd yn dod yn asiant, mae gan y dewis ganlyniadau, ac mae'r gwaith yn mesur yn hytrach nag yn addysgu.
 
 Mae gan y trawsnewidiad dri symudiad annatgyfodwydd, yn eu trefn:
 
@@ -48,4 +48,4 @@ Mae gan y trawsnewidiad dri symudiad annatgyfodwydd, yn eu trefn:
 
 Ac un ffin onest: gall y dechreuadau fod yn debyg. Nid yw gwaith sy'n troi o lyfr i gêm yn cyhoeddi'r tro — does dim angen tiwtorial y fformat arno, dim ond rhyddia ddigon da i fynd iddi. Mae'r darllenydd yn darganfod ei fod yn chwarae yn union pan mae eisoes yn chwarae; y darganfyddiad hwnnw yw'r digwyddiad mesuredig cyntaf.
 
-**Y symudiad dyfnaf nid yw'r asesiad, ond hunanasesiad a thyfiant (cywiriad Nikolay, 2026-12-29).** Mae asesiad allanol yn mesur y chwaraewr ar gyfer rhywun arall; mae gwaith rhyngweithiol gwirion yn gwneud y chwaraewr ei hun yr un sy'n gweld, yn mesur ac yn barnu: mae'r drych yn dangos iddo ei rwydwaith dewis ei hun — pwy sy'n cyfri iddo, sut mae'n gweithredu dan ffrithiant — ac mae'n rhoi'r dyfarn ei hun. Yr asesiad yw'r mecanwaith; yr hunanasesiad yw'r pwynt. A diben yr hunanasesiad yw **tyfiant**: mae'r gwaith yn bodoli er mwyn i'r chwaraewr fynd allan ohono yn fwy galluog nag y daeth i mewn — yn gallu dweud „na" a chadw'r cysylltiad, adnabod ei M1 ei hun, dewis yn wahanol y tro nesaf. Mae gwaith rhyngweithiol sy'n graddio'n unig wedi aros ar y hanner: mesur heb dyfu yw adroddiad ysgol, nid gêm.
+**Nid oes asesiad yma — y gêm yw'r arholiad, a'r unig farnwr yw'r chwaraewr (cywiriad Nikolay, 2026-12-29).** Nid yw unrhyw fesur allanol yn rhoi gradd i'r chwaraewr ar gyfer rhywun arall: mae gwaith rhyngweithiol gwirion yn gwneud y chwaraewr ei hun yr un sy'n gweld, yn mesur ac yn barnu: mae'r drych yn dangos iddo ei rwydwaith dewis ei hun — pwy sy'n cyfri iddo, sut mae'n gweithredu dan ffrithiant — ac mae'n rhoi'r dyfarn ei hun. Nid yw'r hunanasesiad yn y symudiad dyfnaf ymhlith eraill; dyma'r unig symudiad. A diben yw **tyfiant**: mae'r gwaith yn bodoli er mwyn i'r chwaraewr fynd allan ohono yn fwy galluog nag y daeth i mewn — yn gallu dweud „na" a chadw'r cysylltiad, adnabod ei M1 ei hun, dewis yn wahanol y tro nesaf. Mae gwaith rhyngweithiol sy'n graddio'n unig wedi aros ar y hanner: mesur heb dyfu yw adroddiad ysgol, nid gêm.
