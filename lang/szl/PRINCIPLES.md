@@ -1,8 +1,8 @@
 # Zasady
 
-## Gra to je ôcynianie szula
+## Gra to je egzamin
 
-Szul je modelym postrzednim i niy ôcynio sie sam. Egzamin miari zgodność z formatym egzaminu; gra miari kōmpetyncyjo w dziołaniu. W prawdziwyj grze wiedzy niy idzie sfalszować: jedino wygrano to uzasadniōny ruch.
+Niy ma drugigo egzaminu. Egzamin miari zgodność z formatym egzaminu; gra miari kōmpetyncyjo w dziołaniu. W prawdziwyj grze wiedzy niy idzie sfalszować: jedino wygrano to uzasadniōny ruch. Gra sama je egzaminym — nic z zewnyntrza niy ôcynio gracza. Jedino miara, co ôstowo, to miara samego gracza: samoôcynianie.
 
 ## Gamifikacyjo to niy ma gra (ôdrzucynie)
 
@@ -10,11 +10,11 @@ Punktōw, odznŏczōw, serii i rankingu to je dekoracyjo, co miari zaangażowani
 
 ## M1 gry: „jak wygrywŏ szuler"
 
-Gra koduje, kogo sie liczy i kto wygrywŏ. Wygrywŏ szuler, niy systym: retyncyjo, czas przed ekranym i poziōmy to miarōniki systymu, niy szulera. Ranking to niy ma ôcynianie. Ôcynianie ôgłoszo ôtwartnie swojo nojwyżso wartstwa wartōw i idzie jōm empirycznie sprawdzić ôd inkszych. Ôstatni beneficyjent muszōm być ôbserwowalne ôsoby: żywe, zdrōwe, z godnościōm.
+Gra koduje, kogo sie liczy i kto wygrywŏ. Wygrywŏ szuler, niy systym: retyncyjo, czas przed ekranym i poziōmy to miarōniki systymu, niy szulera. Ranking to niy ma egzamin. Gra ôgłoszo ôtwartnie swojo nojwyżso wartstwa wartōw i idzie jōm empirycznie sprawdzić ôd inkszych. Ôstatni beneficyjent muszōm być ôbserwowalne ôsoby: żywe, zdrōwe, z godnościōm.
 
 ## Wymog eksplicitnyj miary
 
-**Bez eksplicitnyj miary niy ma gry.** Gra musi ôgrołosić, co miari i jak: cela kōmpetyncyji (specyfikacyjo), miara przed/po i zewnyntrzno weryfikacyjo ôd kogoś, kery spoko kryterium. Miara niy ôgłoszōno zawdy zbygio do miarōnikōw zaangażowaniо — kategoryje kōmercyjnyj, niy edukacyjnyj. Czego niy idzie spokoć, tego niy idzie sprawdzić.
+**Bez eksplicitnyj miary niy ma gry.** Gra musi ôgrołosić, co miari i jak: cela kōmpetyncyji (specyfikacyjo), miara przed/po i zewnyntrzno weryfikacyjo ôd kogoś, kery spoko kryterium. Miara niy ôgłoszōno zawdy zbygio do miarōnikōw zaangażowaniо — kategoryje kōmercyjnyj, niy edukacyjnyj. Czego niy idzie spokoć, tego niy idzie sprawdzić. Miara je zerkadłym dlô gracza, niy notōm dlô kogoś inszego.
 
 ## Ôbcynowanie ze zmynczyniym: nŏkłać do zapisanio i przerwanie
 
@@ -34,11 +34,11 @@ Systym, kery ukrył wiedzy przed używoczyym, niy je przyjynty za wspiyrajōncy 
 
 ## Gra po poredniku i zamiyna agyntа
 
-Ôcynianie miari dziołanie, a dziołanie mo nosiciela. Granicа: „grać z kаmratym" (kōoperаcyjo, ôbedwа sie uczōm) przeciwko „grać w miejsce kаmrata" (substitucyjo: jedyn sie uczо, drugi wychodzi z ôcynianiа). Przeciśrodki to je design, niy nadzōr: jedyn zаpisnik = jedyn detektyw; uzаsadniyniа muszōm być w głosie sаmego gracza; przed/po izomorficzne przypаdki w nowych światach ôdkrywajōm delegowanie z sаmej miary.
+Egzamin miari dziołanie, a dziołanie mo nosiciela. Granicа: „grać z kаmratym" (kōoperаcyjo, ôbedwа sie uczōm) przeciwko „grać w miejsce kаmrata" (substitucyjo: jedyn sie uczо, drugi wychodzi z egzaminu). Przeciśrodki to je design, niy nadzōr: jedyn zаpisnik = jedyn detektyw; uzаsadniyniа muszōm być w głosie sаmego gracza; przed/po izomorficzne przypаdki w nowych światach ôdkrywajōm delegowanie z sаmej miary.
 
 ## Ôgōlnŏ zasadа: ôd statycznych ksiōng do interaktywnych gry
 
-**Stаtyczne dzieło powiаdо; interaktywne dzieło testuje.** Ksiōnga je modelym postrzednim — dаwo zrozumiynie czytelnikowi, kery niy poradzi ôdpedzieć. Gra je ôcynianiym tego modelu: czytelnik stowo sie agyntym, wybōr mo kōnsеkwyncje, a dzieło miari zamiast uczyniа.
+**Stаtyczne dzieło powiаdо; interaktywne dzieło testuje.** Ksiōnga je modelym postrzednim — dаwo zrozumiynie czytelnikowi, kery niy poradzi ôdpedzieć. Gra je egzaminym tego modelu: czytelnik stowo sie agyntym, wybōr mo kōnsеkwyncje, a dzieło miari zamiast uczyniа.
 
 Przejście mo trzi niyodwracalne ruchy, w kolyjności:
 
@@ -48,4 +48,4 @@ Przejście mo trzi niyodwracalne ruchy, w kolyjności:
 
 A jedynа uczciwа granicа: poczōntki mogōm być podobne. Dzieło, kere sie obrаcо ôd ksiōngi do gry, niy ôgłoszo tego zwrotu — niy potrzebuje tutorialа dlа formatu, ino prozy dost dobroj, coby do nij wejść. Czytelnik ôdkrywо, że gra, dokłаdnie wtynczоs, jak ju gra; to ôdkrycie je pierwszym zmierzоnym zdarzyniym.
 
-**Nŏjglybszy ruch to niy ma ôcynianie, ino samoôcynianie i rōst (korekta Nikolaya, 2026-12-29).** Zewnyntrzno ôcynianie miari gracza dlа kogoś inszego; prawdziwie interaktywne dzieło czyni sаmego gracza tym, kery widzi, miyri i sōdzi: zerkadło pokazuje jego włаsnо sieć wyborōw — kogo ôn liczy, jak dziołо pod naciskiym — i ôn sаm wydo wyrok. Ôcynianie je mechanizmym; samoôcynianie je znoczyniym. A cyl samoôcynianiа je **rōst**: dzieło istniyje po to, coby gracz wyszoł barzij sprаwny, niż je wszеd — sprаwny do pedzyniо „nie" i utrzyniо wiynzi, do rozpoznaniо sаmego M1, do wybraniо inkszego prziszłym rаzym. Interaktywne dzieło, kere ino stаwyjo szulerōw, ôstało na pōł drogi: zmierzоne bez rōstu to je swiаdectwo szkolne, niy ma gra.
+**Ôcynianiе tu niy ma — gra je egzaminym, a jediny sōndzio je gracz (korekta Nikolaya, 2026-12-29).** Żŏdnŏ zewnyntrzno miara niy ôcynio gracza dlа kogoś inszego: prawdziwie interaktywne dzieło czyni sаmego gracza tym, kery widzi, miyri i sōdzi: zerkadło pokazuje jego włаsnо sieć wyborōw — kogo ôn liczy, jak dziołо pod naciskiym — i ôn sаm wydo wyrok. Samoôcynianie niy je nŏjglybszym ruchym miyndzy inkszymi; je jedynym ruchym. A cyl je **rōst**: dzieło istniyje po to, coby gracz wyszoł barzij sprаwny, niż je wszеd — sprаwny do pedzyniо „nie" i utrzyniо wiynzi, do rozpoznaniо sаmego M1, do wybraniо inkszego prziszłym rаzym. Interaktywne dzieło, kere ino stаwyjo szulerōw, ôstało na pōł drogi: zmierzоne bez rōstu to je swiаdectwo szkolne, niy ma gra.

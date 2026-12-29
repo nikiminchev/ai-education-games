@@ -1,8 +1,8 @@
 # Zasady
 
-## Gra je òcenié kształceniégò
+## Gra je egzamin
 
-Kształcenié je pòstrzédny model i nie mô so samo sbë sadzëc. Egzamin mierzi zgodnotã z fòrmatã egzaminu; gra mierzi kòmpetencjã w dzéjaniu. W praudzëwë grze nie mòże zãcëc wiedzë: jedina zwëcãża to je krok, jaczi mòże òprzédzëc.
+Nié mô drëdżégò egzaminu. Egzamin mierzi zgodnotã z fòrmatã egzaminu; gra mierzi kòmpetencjã w dzéjaniu. W praudzëwë grze nie mòże zãcëc wiedzë: jedina zwëcãża to je krok, jaczi mòże òprzédzëc. Gra sama je egzaminã — nic z zewnãtrz nie òceniwô grôcza. Jedina miara, chtërna òstôwô, to miara samégò grôcza: samoòcenié.
 
 ## Gamifikacjô to nie je gra (òdrzucenié)
 
@@ -10,11 +10,11 @@ Pùnktë, òdznôczi, serje i rangi to dekòracjô, chtërna miérzi zãtrzaseni
 
 ## M1 grë: „jaczi zwëcãżô uczniô"
 
-Gra kòduje, chtërny mô znaczenié a chtërny zwëcãżô. Zwëcãżô uczniô, nie systema: retencjô, czas na ekranie i pòziomë to miérzé systema, nie uczniô. Rangi nie są òceniama. Òcenié deklarùje òtwarto swòją nadrzédną warstwã wôrtnotów a jinzi mògą to sprôwdzëc empirijsczi. Slédny dotëgòwôńca muszi bëc òbserwùjacé lëdze: żëwé, zdrówé, z dostojeństwã.
+Gra kòduje, chtërny mô znaczenié a chtërny zwëcãżô. Zwëcãżô uczniô, nie systema: retencjô, czas na ekranie i pòziomë to miérzé systema, nie uczniô. Rangi nie są egzaminama. Gra deklarùje òtwarto swòją nadrzédną warstwã wôrtnotów a jinzi mògą to sprôwdzëc empirijsczi. Slédny dotëgòwôńca muszi bëc òbserwùjacé lëdze: żëwé, zdrówé, z dostojeństwã.
 
 ## Żądanié eksplisitnéji miarë
 
-**Bez eksplisitnéji miarë nié mô grë.** Gra mùszi zadeklaròwac, co miérzi ë jaczi: kòmpetencjòwô cela (specjifikacjô), miérzenié przed/pò ë zewnãtrzszné sprôwdzenié przez kògòs, chtërny kwestjionùje krëtérjum. Nie ògłoszonô miara degradowô sã wiedno do miar zãtrzaseniô — kategorjô kòmercjinô, nie edukacjowô. Tégò, co nie mòże bëc kwestjionowóné, nie mòże bëc sprôwdzoné.
+**Bez eksplisitnéji miarë nié mô grë.** Gra mùszi zadeklaròwac, co miérzi ë jaczi: kòmpetencjòwô cela (specjifikacjô), miérzenié przed/pò ë zewnãtrzszné sprôwdzenié przez kògòs, chtërny kwestjionùje krëtérjum. Nie ògłoszonô miara degradowô sã wiedno do miar zãtrzaseniô — kategorjô kòmercjinô, nie edukacjowô. Tégò, co nie mòże bëc kwestjionowóné, nie mòże bëc sprôwdzoné. Miara je zëercadłem dlô grôcza, nie notą dlô kògòs jinégò.
 
 ## Òbsłużenié zmãczeniégò: namòwa do zapisaniô ë zatrzymaniô
 
@@ -34,11 +34,11 @@ Systema, chtërna ùkriła wiedzã przed brëkòwnikã, nie je przëjimônô jak
 
 ## Gra przez pòsrednika ë zastãpienié agenta
 
-Òcenié miérzi dzéjanié, a dzéjanié mô noszela. Linia: „grac z prijacelã" (kòoperacjô, òbadwa sã ùczą) przëciwko „grac zamiast prijacela" (substitucjô: jeden sã ùczi, drëdżi wëchòdzy z òceniô). Czënniki przëcëwdzejné są designã, nie nadzorã: jeden zapisnik = jeden detektiw; ùzasadnieniô mùszã bëc w glosu samégò grôcza; przed/pò izomòrficzné przëpôdkë w nowich swiatach òdsłoniwôjã delegowanié z samégò miérzeniô.
+Egzamin miérzi dzéjanié, a dzéjanié mô noszela. Linia: „grac z prijacelã" (kòoperacjô, òbadwa sã ùczą) przëciwko „grac zamiast prijacela" (substitucjô: jeden sã ùczi, drëdżi wëchòdzy z egzaminu). Czënniki przëcëwdzejné są designã, nie nadzorã: jeden zapisnik = jeden detektiw; ùzasadnieniô mùszã bëc w glosu samégò grôcza; przed/pò izomòrficzné przëpôdkë w nowich swiatach òdsłoniwôjã delegowanié z samégò miérzeniô.
 
 ## Òglowi princip: òd statisticznych ksążków do interaktiwnech grów
 
-**Statisticzné dzejło òpòwiôdô; interaktiwné dzejło testùje.** Ksążka je pòstrzédne modelã — prziniôsé zrozumiénié czëtôrzowi, jaczi nie mòże òdpòwiedzëc. Gra je òceniém tegò modelu: czëtôrz stôwô sã agentã, wëbór mô kònsekwencje, a dzejło miérzi zamiast ùczëc.
+**Statisticzné dzejło òpòwiôdô; interaktiwné dzejło testùje.** Ksążka je pòstrzédne modelã — prziniôsé zrozumiénié czëtôrzowi, jaczi nie mòże òdpòwiedzëc. Gra je egzaminã tegò modelu: czëtôrz stôwô sã agentã, wëbór mô kònsekwencje, a dzejło miérzi zamiast ùczëc.
 
 Przejścié mô trzë nieòdwrôcôlné kroki, w pòrządkù:
 
@@ -48,4 +48,4 @@ Przejścié mô trzë nieòdwrôcôlné kroki, w pòrządkù:
 
 A jedną czëstą granica: zachôtka mògą bëc pòdobné. Dzejło, chtërno skrãcô z ksążczi w grã, nie ògłôszô skrãceniô — nie mùszì tutorjala dlô fòrmatu, blós proza dobrô wòsc, żebë sã do nié weszło. Czëtôrz òdkriwô, ze gra, dokładno wtedy, gdë ju gra; to òdkricié je pierszé miérzoné zdarzenié.
 
-**Nôwãpszi krok to nie òcenié, le samoòcenié ë rôst (kòrektura Nikolaya, 2026-12-29).** Zewnãtrzszné òcenié miérzi grôcza dlô kògòs jinégò; prawdziwé interaktiwné dzejło robi z samégò grôcza tegò, co widzy, miérzi ë sądzy: zëercadło pòkôzywô jemù jegò vlastną secã wëbórów — chtërny dlô niegò mô znaczenié, jaczi dzélô pod trzéniém — a òn sam wëdôwô weredykt. Òcenié je mechanizmã; samoòcenié je célem. A célem samoòceniô je **rôst**: dzejło istnieje, żebë grôcz wëszedł z niegò barżi zdatnym, niżli wszédł — jaczi mòże rzec „nie" ë ùtrzëmac zwãzã, pòznac swòjé M1, wëbrac jinaczi przë nôslédnym raze. Interaktiwné dzejło, jaczi blós òceniô, stoji na pòł drodze: miérzoné bez rostu to je swiôdczéstwò szkòlné, nie gra.
+**Òceniégò tu nié mô — gra je egzaminã, a jediny sãdzca je grôcz (kòrektura Nikolaya, 2026-12-29).** Żôdnô zewnãtrzsznô miara nie òceniwô grôcza dlô kògòs jinégò: prawdziwé interaktiwné dzejło robi z samégò grôcza tegò, co widzy, miérzi ë sądzy: zëercadło pòkôzywô jemù jegò vlastną secã wëbórów — chtërny dlô niegò mô znaczenié, jaczi dzélô pod trzéniém — a òn sam wëdôwô weredykt. Samoòcenié nie je nôwãpszi krok pòmidze jinima; òn je jedinym krokã. A jegò célem je **rôst**: dzejło istnieje, żebë grôcz wëszedł z niegò barżi zdatnym, niżli wszédł — jaczi mòże rzec „nie" ë ùtrzëmac zwãzã, pòznac swòjé M1, wëbrac jinaczi przë nôslédnym raze. Interaktiwné dzejło, jaczi blós òceniô, stoji na pòł drodze: miérzoné bez rostu to je swiôdczéstwò szkòlné, nie gra.
