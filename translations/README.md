@@ -10,6 +10,10 @@ The README of this project, translated into the languages of Europe — all 24 o
 
 [Català](README.ca.md) · [Euskara](README.eu.md) · [Galego](README.gl.md) · [Cymraeg](README.cy.md) · [Gàidhlig](README.gd.md) · [Brezhoneg](README.br.md) · [Occitan](README.oc.md) · [Frysk](README.fy.md) · [Plattdüütsch](README.nds.md) · [Hornjoserbsce](README.hsb.md) · [Dolnoserbski](README.dsb.md) · [Kaszëbsczi](README.csb.md) · [Ślōnski](README.szl.md) · [Русиньскый](README.rue.md) · [Davvisámegiella](README.se.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Беларуская](README.be.md) · [Türkçe](README.tr.md) · [Српски](README.sr.md) · [Shqip](README.sq.md) · [Lëtzebuergesch](README.lb.md) · [Rumantsch](README.rm.md)
 
+## Beyond Europe
+
+[Hindi](README.hi.md) — the project's first language outside Europe, added at the author's request: the theses know no continental border. Other languages of the world are welcome by the same rule: pull request as a competing implementation.
+
 ## Honest limits
 
 - This is a first tranche, not the full list: the minority and regional languages of Europe number in the hundreds. The list is extensible by pull request — a translation is a competing implementation of the same specification.
