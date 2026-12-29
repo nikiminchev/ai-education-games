@@ -1,8 +1,8 @@
 # Begjinsels
 
-## It spul is de evaluaasje fan ûnderwiis
+## It spul is it eksamen
 
-Underwiis is in tuskenmodel en kin himsels net beoardielje. It eksamen mjit konformiteit oan it formaat fan it eksamen; it spul mjit kompetinsje yn aksje. Yn in wier spul kin kennis net fervalskt wurde: de iennige oerwinning is in ûnderboude set.
+Der is gjin twadde eksamen. It eksamen mjit konformiteit oan it formaat fan it eksamen; it spul mjit kompetinsje yn aksje. Yn in wier spul kin kennis net fervalskt wurde: de iennige oerwinning is in ûnderboude set. It spul is it eksamen sels — neat beoardielet de spiler fan bûten. De iennige mjitte dy't bliuwt is dy fan de spiler sels: sels-evaluaasje.
 
 ## Gamifikaasje is gjin spul (wjerlis)
 
@@ -10,11 +10,11 @@ Punten, badzjes, rigen en ranglisten binne dekoraasje dy't de belutsenens by it 
 
 ## It M1 fan it spul: „hoe't de learling wint"
 
-In spul kodearret wa't telt en wa't wint. De learling wint, net it systeem: retinsje, skermtiid en nivo's binne metryk fan it systeem, net fan de learling. Ranglisten binne gjin evaluaasjes. In evaluaasje ferklearret iepenlik har boppeste laach wearden en is troch oaren empirysk ferifiearber. De úteinlike begunstigde moatte waar te nimmen minsken wêze: libben, sûn, mei weardichheid.
+In spul kodearret wa't telt en wa't wint. De learling wint, net it systeem: retinsje, skermtiid en nivo's binne metryk fan it systeem, net fan de learling. Ranglisten binne gjin eksamens. In spul ferklearret iepenlik har boppeste laach wearden en is troch oaren empirysk ferifiearber. De úteinlike begunstigde moatte waar te nimmen minsken wêze: libben, sûn, mei weardichheid.
 
 ## De eask fan in eksplisite mjit
 
-**Sûnder in eksplisite mjit is der gjin spul.** In spul moat ferklearje wat it mjit en hoe: de kompitinsjesel (spesifikaasje), de foar/neimjitting en eksterne ferifikaasje troch immen dy't it kriterium bestride. In net ferklearre mjit ûntaardt altyd yn metryk fan belutsenens — de kommersjele, net de ûnderwiiskategory. Wat net bestriden wurde kin, kin net ferifiearre wurde.
+**Sûnder in eksplisite mjit is der gjin spul.** In spul moat ferklearje wat it mjit en hoe: de kompitinsjesel (spesifikaasje), de foar/neimjitting en eksterne ferifikaasje troch immen dy't it kriterium bestride. In net ferklearre mjit ûntaardt altyd yn metryk fan belutsenens — de kommersjele, net de ûnderwiiskategory. Wat net bestriden wurde kin, kin net ferifiearre wurde. De mjitte is in spegel foar de spiler, net in sifer foar in oar.
 
 ## Omgean mei wurgens: oanmoedigje om op te slaan en te stopjen
 
@@ -34,11 +34,11 @@ In systeem dat kennis foar de brûker ferburgen hat, wurdt net akseptearre as st
 
 ## Spul troch plakferfanger en agintssubstitúsje
 
-De evaluaasje mjit aksje, en aksje hat in drager. De line: „spylje mei in freon" (samarwurk, beiden leare) tsjinoer „spylje yn it plak fan in freon" (substitúsje: de iene leart, de oare ferlit de evaluaasje). Tsjinmaatregels binne ûntwerp, gjin observaasje: ien notysboek = ien detektive; de ûnderbouwing moat yn de stim fan de spiler sels; foar/nei-isomorfe gefallen yn nije wrâlden ûntmaskerje delegearring út de mjitting sels.
+It eksamen mjit aksje, en aksje hat in drager. De line: „spylje mei in freon" (samarwurk, beiden leare) tsjinoer „spylje yn it plak fan in freon" (substitúsje: de iene leart, de oare ferlit it eksamen). Tsjinmaatregels binne ûntwerp, gjin observaasje: ien notysboek = ien detektive; de ûnderbouwing moat yn de stim fan de spiler sels; foar/nei-isomorfe gefallen yn nije wrâlden ûntmaskerje delegearring út de mjitting sels.
 
 ## It algemiene begjinsel: fan statyske boeken nei ynteraktyve spullen
 
-**In statysk wurk fertelt; in ynteraktyf wurk beproeft.** It boek is in tuskenmodel — it leveret begryp oan in lêzer dy't net antwurdzje kin. It spul is de evaluaasje fan dat model: de lêzer wurdt agint, de kar hat gefolgen, en it wurk mjit ynstee fan ûnderrjocht.
+**In statysk wurk fertelt; in ynteraktyf wurk beproeft.** It boek is in tuskenmodel — it leveret begryp oan in lêzer dy't net antwurdzje kin. It spul is it eksamen fan dat model: de lêzer wurdt agint, de kar hat gefolgen, en it wurk mjit ynstee fan ûnderrjocht.
 
 De oergong hat trije ûnomkearbere setten, yn oarder:
 
@@ -48,4 +48,4 @@ De oergong hat trije ûnomkearbere setten, yn oarder:
 
 En ien earlike grins: de begjinnen kinne op inoar lykje. In wurk dat fan boek nei spul draait, kundiget de draai net oan — it hat gjin tutorial foar it formaat nedich, allinnich proaza dat goed genôch is om binnen te gean. De lêzer ûntdekt dat hy spilet krekt as hy al spilet; dy ûntdekking is it earste meten barren.
 
-**De djipste set is net evaluaasje, mar sels-evaluaasje en groei (korreksje fan Nikolay, 2026-12-29).** In eksterne evaluaasje mjit de spiler foar in oar; in wier ynteraktyf wurk makket de spiler sels dejinge dy't sjocht, mjit en oardelt: de spegel toant him syn eigen karrennetwurk — wa't foar him telt, hoe't hy hannelt ûnder wriuwing — en hy sels sprekt it fûnis út. Evaluaasje is it meganisme; sels-evaluaasje is it punt. En it doel fan sels-evaluaasje is **groei**: it wurk bestiet sadat de spiler der behearliker út stapt as hy deryn stapte — by steat „nee" te sizzen en de bân te hâlden, syn eigen M1 te werkjen, de folgjende kear oars te kiezen. In ynteraktyf wurk dat allinnich sifers jout, is healwei bleaun stean: meten sûnder groeid is in rapport, gjin spul.
+**Hjir is gjin evaluaasje — it spul is it eksamen, en de iennige rjochter is de spiler (korreksje fan Nikolay, 2026-12-29).** Gjin eksterne mjitte jout de spiler in sifer foar in oar: in wier ynteraktyf wurk makket de spiler sels dejinge dy't sjocht, mjit en oardelt: de spegel toant him syn eigen karrennetwurk — wa't foar him telt, hoe't hy hannelt ûnder wriuwing — en hy sels sprekt it fûnis út. Sels-evaluaasje is net de djipste set mank oaren; it is de iennige set. En it doel is **groei**: it wurk bestiet sadat de spiler der behearliker út stapt as hy deryn stapte — by steat „nee" te sizzen en de bân te hâlden, syn eigen M1 te werkjen, de folgjende kear oars te kiezen. In ynteraktyf wurk dat allinnich sifers jout, is healwei bleaun stean: meten sûnder groeid is in rapport, gjin spul.

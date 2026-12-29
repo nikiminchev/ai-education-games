@@ -1,8 +1,8 @@
 # Principis
 
-## Lo jòc es l'avaluacion de l'educacion
+## Lo jòc es l'examen
 
-L'educacion es un modèl intermediari e pòt pas se jutjar ela-meteissa. L'examen mesura la conformitat al format de l'examen; lo jòc mesura la competéncia en accion. Dins un jòc vertadièr lo saber se pòt pas falsificar: la sola victòria es una jogada justificada.
+I a pas un segond examen. L'examen mesura la conformitat al format de l'examen; lo jòc mesura la competéncia en accion. Dins un jòc vertadièr lo saber se pòt pas falsificar: la sola victòria es una jogada justificada. Lo jòc es l'examen meteis — ren avalúa lo jogaire dempuèi l'exterior. La sola mesura que demòra es la del jogaire el meteis: l'autoavaluacion.
 
 ## La ludificacion es pas un jòc (refutacion)
 
@@ -10,11 +10,11 @@ Punts, medalhas, serias e classificacions son decoracion que mesura l'implicacio
 
 ## Lo M1 del jòc: «cossí ganha l'estudiant»
 
-Un jòc encòda qual compte e qual ganha. Ganha l'estudiant, pas lo sistèma: retencion, temps d'ecran e nivèls son las metricas del sistèma, pas de l'estudiant. Los classaments son pas d'avaluacions. Una avaluacion declara obertament son jaç de valors parent e es verificabla empiricament per d'autres. Lo beneficiari final devon èsser de personas observablas: vivas, sanas, amb dignitat.
+Un jòc encòda qual compte e qual ganha. Ganha l'estudiant, pas lo sistèma: retencion, temps d'ecran e nivèls son las metricas del sistèma, pas de l'estudiant. Los classaments son pas d'examens. Un jòc declara obertament son jaç de valors parent e es verificabla empiricament per d'autres. Lo beneficiari final devon èsser de personas observablas: vivas, sanas, amb dignitat.
 
 ## Lo requisit de mesura explicita
 
-**Sens mesura explicita, i a pas de jòc.** Un jòc deu declarar çò que mesura e cossí: la cellula de competéncia (especificacion), la mesura abans/aprèp e la verificacion externa per qualqu'un que contesta lo critèri. Una mesura pas declarada degrada totjorn en metricas d'implicacion — la categoria comerciala, pas l'educativa. Çò que se pòt pas contestar se pòt pas verificar.
+**Sens mesura explicita, i a pas de jòc.** Un jòc deu declarar çò que mesura e cossí: la cellula de competéncia (especificacion), la mesura abans/aprèp e la verificacion externa per qualqu'un que contesta lo critèri. Una mesura pas declarada degrada totjorn en metricas d'implicacion — la categoria comerciala, pas l'educativa. Çò que se pòt pas contestar se pòt pas verificar. La mesura es un miralh per lo jogaire, pas una nòta per qualqu'un autre.
 
 ## Gestion de la fatiga: convit a enregistrar e s'arrestar
 
@@ -34,11 +34,11 @@ Un sistèma qu'a escondut del saber a l'utilizaire es pas acceptat coma sosténe
 
 ## Jòc per procuracion e substitucion de l'agent
 
-L'avaluacion mesura l'accion, e l'accion a un portaire. La linha: «jogar amb un amic» (cooperacion, los dos aprendon) contra «jogar al luòc d'un amic» (substitucion: un aprèn, l'autre sortís de l'avaluacion). Las contramedidas son la concepcion, pas la susvelhança: un quasernet = un detective; las justificacions devon èsser amb la votz del jogaire el-meteis; los cases abans/aprèp isomòrfes dins de mondes novèls expausan la delegacion de la mesura ela-meteissa.
+L'examen mesura l'accion, e l'accion a un portaire. La linha: «jogar amb un amic» (cooperacion, los dos aprendon) contra «jogar al luòc d'un amic» (substitucion: un aprèn, l'autre sortís de l'examen). Las contramedidas son la concepcion, pas la susvelhança: un quasernet = un detective; las justificacions devon èsser amb la votz del jogaire el-meteis; los cases abans/aprèp isomòrfes dins de mondes novèls expausan la delegacion de la mesura ela-meteissa.
 
 ## Lo principi general: de libres estatics cap a jòcs interactius
 
-**Una òbra estatica racònta; una òbra interactiva tèsta.** Lo libre es un modèl intermediari — dona compreneson a un lector que pòt pas respondre. Lo jòc es l'avaluacion d'aquel modèl: lo lector ven agent, la causida a de consequéncias, e l'òbra mesura al luòc d'ensenhar.
+**Una òbra estatica racònta; una òbra interactiva tèsta.** Lo libre es un modèl intermediari — dona compreneson a un lector que pòt pas respondre. Lo jòc es l'examen d'aquel modèl: lo lector ven agent, la causida a de consequéncias, e l'òbra mesura al luòc d'ensenhar.
 
 La transicion a tres movements irreversibles, per òrdre:
 
@@ -48,4 +48,4 @@ La transicion a tres movements irreversibles, per òrdre:
 
 E una limita onèsta: los començaments se pòdon assemblar. Una òbra que vira del libre al jòc anoncia pas lo viratge — a pas besonh d'un tutorial pel format, sonque de prosa pro bona per i dintrar. Lo lector descobrís que jòga justament quand jòga ja; aquela descobèrta es lo primièr eveniment mesurat.
 
-**Lo movement mai prigond es pas l'avaluacion mas l'autoavaluacion e la creissença (correccion de Nikolay, 2026-12-29).** Una avaluacion externa mesura lo jogaire per qualqu'un autre; una òbra interactiva vertadièra fa del jogaire el-meteis que vei, mesura e jutja: lo miralh li mòstra sa pròpria ret de causidas — qual compte per el, cossí agís jos friccion — e el-meteis dicta lo veredicte. L'avaluacion es lo mecanisme; l'autoavaluacion es lo sens. E lo tòca de l'autoavaluacion es **la creissença**: l'òbra existís per que lo jogaire ne sortisca mai capable que i es entrat — capable de dire «non» e gardar lo ligam, de reconéisser son pròpri M1, de causir diferent lo còp que ven. Una òbra interactiva que qualifica sonque s'es arrestada a mièg camin: mesurat sens creissut es un bulletin de nòtas, pas un jòc.
+**I a pas d'avaluacion aquí — lo jòc es l'examen, e l'unique jutge es lo jogaire (correccion de Nikolay, 2026-12-29).** Cap de mesura externa balha pas una nòta al jogaire per qualqu'un autre: una òbra interactiva vertadièra fa del jogaire el-meteis que vei, mesura e jutja: lo miralh li mòstra sa pròpria ret de causidas — qual compte per el, cossí agís jos friccion — e el-meteis dicta lo veredicte. L'autoavaluacion es pas lo movement mai prigond entre los autres; es l'unique movement. E son tòca es **la creissença**: l'òbra existís per que lo jogaire ne sortisca mai capable que i es entrat — capable de dire «non» e gardar lo ligam, de reconéisser son pròpri M1, de causir diferent lo còp que ven. Una òbra interactiva que qualifica sonque s'es arrestada a mièg camin: mesurat sens creissut es un bulletin de nòtas, pas un jòc.
