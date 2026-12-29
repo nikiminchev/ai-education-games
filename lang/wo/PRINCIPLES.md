@@ -1,8 +1,8 @@
 # Yoon wi
 
-## Woyof bi mooy suqali njàngat bi
+## Woyof bi mooy examen bi
 
-Njàngat ab modele bu diggante la, manul a suqali boppam. Examen bi dafay suqali nangu ci forme bu examen bi; woyof bi dafay suqali xam-xam bi ci jëf. Xam-xam ci woyof bu wóor gënul a féet: li ñu am ci dor la rey, mooy yoon wu am njariñ.
+Amul ñaareel examen. Examen bi dafay suqali nangu ci forme bu examen bi; woyof bi dafay suqali xam-xam bi ci jëf. Xam-xam ci woyof bu wóor gënul a féet: li ñu am ci dor la rey, mooy yoon wu am njariñ. Woyof bi ci boppam mooy examen bi — lu suqali woyofkat bi ci biti amul. Suqalu bu des ba mooy bu woyofkat bi boppam: suqalu boppam.
 
 ## Gamification woyof la (gëm-gëmuwu ko)
 
@@ -10,11 +10,11 @@ Point yi, badge yi, streak yi ak tableau yi — ay decoration la yu suqali ligg�
 
 ## M1 bu woyof bi: "naka la njàngkat bi ame ca ndam"
 
-Woyof bi dafay bind kan lañu bind ak kan la ca amee. Ki ca amee mooy njàngkat bi, du sistem bi: wàcc ak waktu bi ci ekran ak niveau yi — metrik yiñu sistem bi la, du njàngkat bi. Tableau yi du suqali. Suqalu bi dafay wax ci kaw benn value layer bu biir, ñeneen ñi man koo verifiye ci experience. Ki njariñ ci jeex ji war na doon nit ñu gis: dund, wér, ak daraja.
+Woyof bi dafay bind kan lañu bind ak kan la ca amee. Ki ca amee mooy njàngkat bi, du sistem bi: wàcc ak waktu bi ci ekran ak niveau yi — metrik yiñu sistem bi la, du njàngkat bi. Tableau yi du examen. Woyof bi dafay wax ci kaw benn value layer bu biir, ñeneen ñi man koo verifiye ci experience. Ki njariñ ci jeex ji war na doon nit ñu gis: dund, wér, ak daraja.
 
 ## Ndigal suqalu bu ñu wax sóobu
 
-**Suqalu bu ñu wax, woyof amul.** Woyof bi war na wax lu mu suqali ak naka: cellule bu xam-xam (spécification), suqalu bi ci gannaaw ak ci ginnaaw (pre/post), ak verifikasiyon benn ku jaaxle criterio bi. Suqalu bu ñu waxul daal kay daw na dem ci metrik yu liggéey — commercial la, du njàngat. Lu mana jaaxle, du mana verifiye.
+**Suqalu bu ñu wax, woyof amul.** Woyof bi war na wax lu mu suqali ak naka: cellule bu xam-xam (spécification), suqalu bi ci gannaaw ak ci ginnaaw (pre/post), ak verifikasiyon benn ku jaaxle criterio bi. Suqalu bu ñu waxul daal kay daw na dem ci metrik yu liggéey — commercial la, du njàngat. Lu mana jaaxle, du mana verifiye. Suqalu bi mooy seetu bu woyofkat bi, du note bu kenn ku dara.
 
 ## Nattu àgg: digal mën ak taxaw
 
@@ -36,11 +36,11 @@ Sistem bu ñu nëbb xam-xam ci utisateur bi, ñu du ko nangu ko ci aaye wa jëfa
 
 ## Woyof ci benn ku bondu (proxy) ak soppi agent bi
 
-Suqalu bi dafay suqali jëf, jëf bi am na boroom. Li tëdd: "woyof ak xarit" (liggéey, ñaar ñi njàng) walla "woyof ci wetu xarit" (soppi, kenn njàng, ka des màcc ci suqalu bi). Ay contre-mesure design la, du surveillance: benn arafi = benn detective; njariñ yi war na nekk ci baat bu woyofkat bi boppam; cas yi pre/post yu form wu ne ci àddina yu bees, daan firille delegation bi ci suqalu bi boppam.
+Examen bi dafay suqali jëf, jëf bi am na boroom. Li tëdd: "woyof ak xarit" (liggéey, ñaar ñi njàng) walla "woyof ci wetu xarit" (soppi, kenn njàng, ka des màcc ci examen bi). Ay contre-mesure design la, du surveillance: benn arafi = benn detective; njariñ yi war na nekk ci baat bu woyofkat bi boppam; cas yi pre/post yu form wu ne ci àddina yu bees, daan firille delegation bi ci suqalu bi boppam.
 
 ## Yoon wi gàngor: ci tééré yu may ci woyof yu interactif
 
-**Liggéey bu may dafay wax; liggéey bu interactif dafay natt.** Tééré bi ab modele bu diggante la — mu jox xam-xam ci ku jàng du mana tuuti. Woyof bi mooy suqalu modele boobu: ki jàng bi mooy doon agent, tànn bi am na njariñ, liggéey bi suqali nañu ko lu mu njàng ree.
+**Liggéey bu may dafay wax; liggéey bu interactif dafay natt.** Tééré bi ab modele bu diggante la — mu jox xam-xam ci ku jàng du mana tuuti. Woyof bi mooy examen bu modele boobu: ki jàng bi mooy doon agent, tànn bi am na njariñ, liggéey bi suqali nañu ko lu mu njàng ree.
 
 Passage bi am na ñetti yoon yu ñu mana doxaat, ci ñatti nìit:
 
@@ -52,4 +52,4 @@ Passage bi am na ñetti yoon yu ñu mana doxaat, ci ñatti nìit:
 
 Ak benn limit bu wóor: njaloo yi mana nekk na yem. Liggéey buy soppikeek ci téérée ñë ci woyof, du wax turn bi — du soxla tutoriel ci forme bi, prose bu baax rekk ngir ñu mana koy duggal. Ku jàng bi dafay gis ne mu ngi woyof ci waxto ju mu ngi woyof; gis-gis boobu mooy événement bu jëkk bu ñu suqali.
 
-**Yoon wu gëën a xóot du suqalu, suqalu boppu ak màgg (correction bu Nikolay, 2026-12-29).** Suqalu bu biti dafay suqali woyofkat bi ngir kenn ku ko jóge; liggéeyu interactif bu wóor bi dafay jëfandikoo *woyofkat bi* ki gis, suqali ak àtte: mbaal mi dafay firille réseau bu tànnam — kan lu koy bind, naka la jëf ci ñàkk-platform — te moo boppam àtte. Suqalu mooy mechanism; suqalu bopp mooy njëkk. Ak njëkk bu suqalu bopp mooy **màgg**: liggéey bi am na ngir woyofkat bi gëm ci ag xam-xam ci ginnaaw — mu mana wax "dees na" te denc liggéey bi, xam M1am, tànn ci yeneen nàkk ginnaaw. Liggéeyu interactif bu ñë ci note rekk, da na tax ci digg yoon: suqalu te du màgg, mooy bulletin, du woyof.
+**Fii suqalu amul — woyof bi mooy examen bi, te ki àtte rekk mooy woyofkat bi (correction bu Nikolay, 2026-12-29).** Suqalu bu biti du woyofkat bi note ngir kenn ku ko jóge: liggéeyu interactif bu wóor bi dafay jëfandikoo *woyofkat bi* ki gis, suqali ak àtte: mbaal mi dafay firille réseau bu tànnam — kan lu koy bind, naka la jëf ci ñàkk-platform — te moo boppam àtte. Suqalu bopp du yoon wu gëën a xóot ci yoon yi ñeneen; mooy yoon wi rekk. Ak njëkk bu mooy **màgg**: liggéey bi am na ngir woyofkat bi gëm ci ag xam-xam ci ginnaaw — mu mana wax "dees na" te denc liggéey bi, xam M1am, tànn ci yeneen nàkk ginnaaw. Liggéeyu interactif bu ñë ci note rekk, da na tax ci digg yoon: suqalu te du màgg, mooy bulletin, du woyof.
