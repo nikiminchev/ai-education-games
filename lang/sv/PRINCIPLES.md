@@ -1,8 +1,8 @@
 # Principer
 
-## Spelet är utbildningens utvärdering
+## Spelet är provet
 
-Utbildning är en mellanmodell och kan inte döma sig själv. Provet mäter efterlevnad av provets format; spelet mäter kompetens i handling. I ett sant spel kan kunskap inte förfalskas: den enda segern är ett motiverat drag.
+Det finns inget andra prov. Provet mäter efterlevnad av provets format; spelet mäter kompetens i handling. I ett sant spel kan kunskap inte förfalskas: den enda segern är ett motiverat drag. Spelet är själva provet — ingenting utvärderar spelaren utifrån. Den enda mätning som återstår är spelarens egen: självutvärderingen.
 
 ## Gamification är inte ett spel (vederläggning)
 
@@ -10,11 +10,11 @@ Poäng, emblem, streaks och topplistor är dekoration som mäter engagemang i fo
 
 ## Spelets M1: „hur eleven vinner"
 
-Ett spel kodifierar vem som räknas och vem som vinner. Eleven vinner, inte systemet: retention, skärmtid och nivåer är systemets mätetal, inte elevens. Topplistor är inte utvärderingar. En utvärdering deklarerar öppet sin överordnade värdegrund och är empiriskt verifierbar av andra. Den yttersta gynnaren måste vara observerbara människor: levande, friska, med värdighet.
+Ett spel kodifierar vem som räknas och vem som vinner. Eleven vinner, inte systemet: retention, skärmtid och nivåer är systemets mätetal, inte elevens. Topplistor är inte prov. Ett spel deklarerar öppet sin överordnade värdegrund och är empiriskt verifierbar av andra. Den yttersta gynnaren måste vara observerbara människor: levande, friska, med värdighet.
 
 ## Kravet på ett explicit mått
 
-**Utan ett explicit mått finns inget spel.** Ett spel måste deklarera vad det mäter och hur: kompetenscellen (specifikationen), före/efter-mätningen och extern verifiering av någon som bestrider kriteriet. Ett outtalat mått degraderas alltid till engagemangsmått — den kommersiella, inte den pedagogiska kategorin. Det som inte kan bestridas kan inte verifieras.
+**Utan ett explicit mått finns inget spel.** Ett spel måste deklarera vad det mäter och hur: kompetenscellen (specifikationen), före/efter-mätningen och extern verifiering av någon som bestrider kriteriet. Ett outtalat mått degraderas alltid till engagemangsmått — den kommersiella, inte den pedagogiska kategorin. Det som inte kan bestridas kan inte verifieras. Mätningen är en spegel för spelaren, inte ett betyg för någon annan.
 
 ## Hantering av trötthet: uppmaning att spara och stanna
 
@@ -34,11 +34,11 @@ Ett system som har undanhållit kunskap från användaren accepteras inte som st
 
 ## Spel genom ombud och agentersättning
 
-Utvärderingen mäter handling, och handlingen har en bärare. Gränsen: „spela med en vän" (samarbete, båda lär sig) mot „spela i stället för en vän" (substitution: den ene lär sig, den andre lämnar utvärderingen). Motåtgärderna är design, inte övervakning: en anteckningsbok = en detektiv; motiveringarna måste vara i spelarens egen röst; före/efter-isomorfa fall i nya världar avslöjar delegering från själva mätningen.
+Provet mäter handling, och handlingen har en bärare. Gränsen: „spela med en vän" (samarbete, båda lär sig) mot „spela i stället för en vän" (substitution: den ene lär sig, den andre lämnar provet). Motåtgärderna är design, inte övervakning: en anteckningsbok = en detektiv; motiveringarna måste vara i spelarens egen röst; före/efter-isomorfa fall i nya världar avslöjar delegering från själva mätningen.
 
 ## Den allmänna principen: från statiska böcker till interaktiva spel
 
-**Ett statiskt verk berättar; ett interaktivt verk prövar.** Boken är en mellanmodell — den levererar förståelse till en läsare som inte kan svara. Spelet är den modellens utvärdering: läsaren blir agent, valet får konsekvenser och verket mäter i stället för att undervisa.
+**Ett statiskt verk berättar; ett interaktivt verk prövar.** Boken är en mellanmodell — den levererar förståelse till en läsare som inte kan svara. Spelet är den modellens prov: läsaren blir agent, valet får konsekvenser och verket mäter i stället för att undervisa.
 
 Övergången har tre oåterkalleliga drag, i ordning:
 
@@ -48,4 +48,4 @@ Utvärderingen mäter handling, och handlingen har en bärare. Gränsen: „spel
 
 Och en ärlig gräns: början kan likna varandra. Ett verk som svänger från bok till spel tillkännager inte svängen — det behöver ingen handledning för formatet, bara prosa som är god nog att gå in i. Läsaren upptäcker att hon spelar just när hon redan spelar; den upptäckten är det första uppmätta händelsen.
 
-**Det djupaste draget är inte utvärdering utan självutvärdering och växande (Nikolays korrigering, 2026-12-29).** En extern utvärdering mäter spelaren åt någon annan; ett sant interaktivt verk gör spelaren själv till den som ser, mäter och dömer: spegeln visar hennes eget valnät — vem som räknas för henne, hur hon handlar under friktion — och hon själv fäller domen. Utvärderingen är mekanismen; självutvärderingen är poängen. Och självutvärderingens syfte är **växande**: verket existerar för att spelaren ska lämna det kapablare än hon gick in — kapabel att säga „nej" och behålla bandet, känna igen sitt eget M1, välja annorlunda nästa gång. Ett interaktivt verk som bara betygsätter har stannat halvvägs: mätt utan vuxit är ett terminsbetyg, inte ett spel.
+**Här finns ingen utvärdering — spelet är provet, och den ende domaren är spelaren (Nikolays korrigering, 2026-12-29).** Ingen extern mätning sätter betyg på spelaren åt någon annan: ett sant interaktivt verk gör spelaren själv till den som ser, mäter och dömer: spegeln visar hennes eget valnät — vem som räknas för henne, hur hon handlar under friktion — och hon själv fäller domen. Självutvärderingen är inte det djupaste draget bland andra; den är det enda draget. Och dess syfte är **växande**: verket existerar för att spelaren ska lämna det kapablare än hon gick in — kapabel att säga „nej" och behålla bandet, känna igen sitt eget M1, välja annorlunda nästa gång. Ett interaktivt verk som bara betygsätter har stannat halvvägs: mätt utan vuxit är ett terminsbetyg, inte ett spel.
