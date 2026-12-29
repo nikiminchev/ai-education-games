@@ -13,6 +13,12 @@ This project develops that thesis into concrete, measurable experiment protocols
 (E1, E2), an open specification for competing game implementations, and design
 rules for games that respect the player instead of exploiting the player's attention.
 
+## Translations / Преводи
+
+This README is translated into the languages of Europe — all 24 official EU languages and a first tranche of minority and regional languages (Catalan, Basque, Galician, Welsh, Gaelic, Breton, Occitan, Frisian, Low German, Sorbian, Kashubian, Silesian, Rusyn, Sami, and more):
+
+See [translations/README.md](translations/README.md). A translation is a competing implementation of the same specification — additions and native-speaker reviews are welcome by pull request.
+
 ## Published report
 
 **AI → Education → Games: The Game as Education's Eval (Report v0.3)** — submitted to
