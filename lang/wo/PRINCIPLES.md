@@ -6,11 +6,11 @@ Njàngat ab modele bu diggante la, manul a suqali boppam. Examen bi dafay suqali
 
 ## Gamification woyof la (gëm-gëmuwu ko)
 
-Point yi, badge yi, streak yi ak tableau yi — ayDecoration la yu suqali liggéey ak forme bi — examen bi ci benn mbaat. Lii ñu gëmul ko mooy decoration bi, du bànneex: woyofu njàngat bi war na walbatiku ci wattu suñu kàddu wa xale bi. Woyof yiy tey jëfandikoo structure bu ñu defar ngir tët ñépp; structure boobu — du sticker yu njariñ — la ñu yóbbu.
+Point yi, badge yi, streak yi ak tableau yi — ay decoration la yu suqali liggéey ak forme bi — examen bi ci benn mbaat. Lii ñu gëmul ko mooy decoration bi, du bànneex: woyofu njàngat bi war na walbatiku ci wattu suñu kàddu wa xale bi. Woyof yiy tey jëfandikoo structure bu ñu defar ngir tët ñépp; structure boobu — du sticker yu njariñ — la ñu yóbbu.
 
 ## M1 bu woyof bi: "naka la njàngkat bi ame ca ndam"
 
-Woyof bi dafay bind kan lañu bind ak kan la ca amee. Ki ca amee mooy njàngkat bi, du sistem bi: wàcc ak waktu bi ci ekran ak niveau yi — metrik yiñu sistem bi la, du njàngkat bi. Tableau yi du suqali. Suqalu bi dafay waxWithValue-and-out benn value layer bu biir, ñeneen ñi man koo verifiye ci experience. Ki njariñ ci jeex ji war na doon nit ñu gis: dund, wér, ak daraja.
+Woyof bi dafay bind kan lañu bind ak kan la ca amee. Ki ca amee mooy njàngkat bi, du sistem bi: wàcc ak waktu bi ci ekran ak niveau yi — metrik yiñu sistem bi la, du njàngkat bi. Tableau yi du suqali. Suqalu bi dafay wax ci kaw benn value layer bu biir, ñeneen ñi man koo verifiye ci experience. Ki njariñ ci jeex ji war na doon nit ñu gis: dund, wér, ak daraja.
 
 ## Ndigal suqalu bu ñu wax sóobu
 
@@ -36,7 +36,7 @@ Sistem bu ñu nëbb xam-xam ci utisateur bi, ñu du ko nangu ko ci aaye wa jëfa
 
 ## Woyof ci benn ku bondu (proxy) ak soppi agent bi
 
-Suqalu bi dafay suqali jëf, jëf bi am na boroom. Li tëdd: "woyof ak xarit" (liggéey, ñaar ñi njàng) walla "woyof ci wetu xarit" (soppi, kenn njàng, ka des ba·cc ci suqalu bi). Ay contre-mesure design la, du surveillance: benn arafi = benn detective; njariñ yi war na nekk ci baat bu woyofkat bi boppam; cas yi pre/post yu form wu ne ci àddina yu bees, daan firille delegation bi ci suqalu bi boppam.
+Suqalu bi dafay suqali jëf, jëf bi am na boroom. Li tëdd: "woyof ak xarit" (liggéey, ñaar ñi njàng) walla "woyof ci wetu xarit" (soppi, kenn njàng, ka des màcc ci suqalu bi). Ay contre-mesure design la, du surveillance: benn arafi = benn detective; njariñ yi war na nekk ci baat bu woyofkat bi boppam; cas yi pre/post yu form wu ne ci àddina yu bees, daan firille delegation bi ci suqalu bi boppam.
 
 ## Yoon wi gàngor: ci tééré yu may ci woyof yu interactif
 
@@ -50,6 +50,6 @@ Passage bi am na ñetti yoon yu ñu mana doxaat, ci ñatti nìit:
 
 3. **Histoire bi → suqalu.** Liggéey bi war na wax ci open lu mu suqali ak naka. Su ko deful, interactif bi kay daw dem ci decoration bi — gamification bi ci yére yu koeneen.
 
-Ak benn=kenn limit bu njëkk: njaloo yi mana nekk na yem. Liggéey buy soppikeek ci téérée ñë ci woyof, du wax turn bi — du soxla tutoriel ci forme bi, prose bu baax rekk ngir ñu mana koy duggal. Ku jàng bi dafay gis ne mu ngi woyof ci waxto ju mu ngi woyof; gis-gis boobu mooy événement bu jëkk bu ñu suqali.
+Ak benn limit bu wóor: njaloo yi mana nekk na yem. Liggéey buy soppikeek ci téérée ñë ci woyof, du wax turn bi — du soxla tutoriel ci forme bi, prose bu baax rekk ngir ñu mana koy duggal. Ku jàng bi dafay gis ne mu ngi woyof ci waxto ju mu ngi woyof; gis-gis boobu mooy événement bu jëkk bu ñu suqali.
 
 **Yoon wu gëën a xóot du suqalu, suqalu boppu ak màgg (correction bu Nikolay, 2026-12-29).** Suqalu bu biti dafay suqali woyofkat bi ngir kenn ku ko jóge; liggéeyu interactif bu wóor bi dafay jëfandikoo *woyofkat bi* ki gis, suqali ak àtte: mbaal mi dafay firille réseau bu tànnam — kan lu koy bind, naka la jëf ci ñàkk-platform — te moo boppam àtte. Suqalu mooy mechanism; suqalu bopp mooy njëkk. Ak njëkk bu suqalu bopp mooy **màgg**: liggéey bi am na ngir woyofkat bi gëm ci ag xam-xam ci ginnaaw — mu mana wax "dees na" te denc liggéey bi, xam M1am, tànn ci yeneen nàkk ginnaaw. Liggéeyu interactif bu ñë ci note rekk, da na tax ci digg yoon: suqalu te du màgg, mooy bulletin, du woyof.
