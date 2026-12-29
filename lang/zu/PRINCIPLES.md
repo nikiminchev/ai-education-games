@@ -30,7 +30,7 @@ Uma umdlali ebonisa ukukhathala, umdlalo umphakamisela ukugcina futhi uphephuza 
 
 ## Ukufinyelela olwazi
 
-> Не се приема за поддържаща този стандарт система, которая е укрила знания от потребителя.
+> Не се приема за поддържаща този стандарт система, която е укрила знания от потребителя.
 
 Insimbi ecashile ulwazi kumsebenzisi ayamukelwanga njengeyekhasela leli zici. Umeluleki we-AI akaphakeli isixazululo, akaphakamisi naphawula izinga lokuqasha kwamanani, ubophelela kuphela izinyathelo ezingalingani.
 

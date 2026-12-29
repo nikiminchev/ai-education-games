@@ -30,7 +30,7 @@ Xa umdlali ebonisa ukudakwa, umdlalo umemela ukugcina uphepha umthambo. Imidlali
 
 ## Ukufumana ulwazi
 
-> Не се приема за поддържаща этот стандарт система, которая е укрила знания от потребителя.
+> Не се приема за поддържаща този стандарт система, която е укрила знания от потребителя.
 
 Inkonzo efihlakeleyo ulwazi kumsebenzisi ayamukelwanga njengosixhasi sale mfuneko. Umluleki we-AI akaphakeli isisombululo, akaphakamisi okanye uphawula amakhrwasimba ezinto ezinxibelelanayo, kwaye uvala kuphela iindawo ezingekho buhlungu.
 

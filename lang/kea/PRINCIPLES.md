@@ -29,7 +29,7 @@ Kuandu jogadóru musfra kanseiru, jobu ta kunvida-s palu salba i ta interrompé 
 
 ## Asési ku konesimentu
 
-> Не се приема за поддържаща този стандарт система, которая е укрила знания от потребителя.
+> Не се приема за поддържаща този стандарт система, която е укрила знания от потребителя.
 
 Sistema ki skonde konesimentu di utilizadóru ka é asétu komu sustentadóru di standard ki. Mentor di AI ka dunaba sulusion, ka pruponi ka kuméta skólha di kapa di valor, i ta bloki só movimentu injestu.
 
