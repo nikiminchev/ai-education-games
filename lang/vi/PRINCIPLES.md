@@ -18,7 +18,7 @@ Trò chơi mã hóa ai được tính và ai thắng. Người thắng là học
 
 ## Xử lý mệt mỏi: nhắc lưu và dừng
 
-Khi người chơi表现出 mệt mỏi, trò chơi nhắc lưu và gián đoạn phiên. Trò chơi thương mại được thiết kế để đánh bại mệt mỏi vì giữ chân là điều kiện thắng của chúng; ở đây mệt mỏi là tín hiệu được tôn trọng từ chủ thể đang được kiểm tra. Yêu cầu:
+Khi người chơithể hiện mệt mỏi, trò chơi nhắc lưu và gián đoạn phiên. Trò chơi thương mại được thiết kế để đánh bại mệt mỏi vì giữ chân là điều kiện thắng của chúng; ở đây mệt mỏi là tín hiệu được tôn trọng từ chủ thể đang được kiểm tra. Yêu cầu:
 
 - Sự gián đoạn là quan tâm, không phải cưỡng ép: điểm lưu sạch, không mất gì, không hình phạt, không có chuỗi để đứt.
 - Việc tiếp tục tự nguyện vẫn luôn khả dĩ (tự chủ về lộ trình và nhịp độ), nhưng trò chơi ghi lại sự kiện mệt mỏi và đề xuất của nó; tỷ lệ từ chối tự nó là dữ liệu.
