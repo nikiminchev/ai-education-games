@@ -1,51 +1,55 @@
-# עקרונות
+# Yoon wi
 
-## המשחק הוא ההערכה של החינוך
+## Woyof bi mooy suqali njàngat bi
 
-חינוך הוא מודל ביניים ואינו יכול לשפוט את עצמו. הבחינה מודדת התאמה לפורמט של הבחינה; המשחק מודד מסוגלות בפעולה. ידע במשחק אמיתי אי אפשר לזייף: הניצחון היחיד המקובל הוא מהלך מנומק.
+Njàngat ab modele bu diggante la, manul a suqali boppam. Examen bi dafay suqali nangu ci forme bu examen bi; woyof bi dafay suqali xam-xam bi ci jëf. Xam-xam ci woyof bu wóor gënul a féet: li ñu am ci dor la rey, mooy yoon wu am njariñ.
 
-## הגיימיפיקציה אינה משחק (הפרכה)
+## Gamification woyof la (gëm-gëmuwu ko)
 
-נקודות, תגים, רצפים וטבלאות שיא הם קישוט המודד מעורבות בפורמט — המקבילה המדויקת של הבחינה. הנדחה היא הקישוט, לא השמחה: משחק חינוכי חייב עדיין להתחרות באמת על הזמן הפנוי של הילד. המשחקים של היום מחזיקים תשומת לב באמצעות מבנה, והמבנה הזה — לא מדבקות פרס — הוא מה שמועבר הלאה.
+Point yi, badge yi, streak yi ak tableau yi — ayDecoration la yu suqali liggéey ak forme bi — examen bi ci benn mbaat. Lii ñu gëmul ko mooy decoration bi, du bànneex: woyofu njàngat bi war na walbatiku ci wattu suñu kàddu wa xale bi. Woyof yiy tey jëfandikoo structure bu ñu defar ngir tët ñépp; structure boobu — du sticker yu njariñ — la ñu yóbbu.
 
-## ה-M1 של המשחק: "כיצד התלמיד מנצח"
+## M1 bu woyof bi: "naka la njàngkat bi ame ca ndam"
 
-משחק מקודד מי נספר ומי מנצח. התלמיד מנצח, לא המערכת: שימור, זמן מסך ורמות הם מדדים של המערכת, לא של התלמיד. טבלאות שיא אינן הערכות. הערכה מכריזה בגלוי על שכבת הערכים ההורית שלה וניתנת לאימות אמפירי על ידי אחרים. המרווח הסופי חייב להיות אנשים נצפים: חיים, בריאים, בעלי כבוד.
+Woyof bi dafay bind kan lañu bind ak kan la ca amee. Ki ca amee mooy njàngkat bi, du sistem bi: wàcc ak waktu bi ci ekran ak niveau yi — metrik yiñu sistem bi la, du njàngkat bi. Tableau yi du suqali. Suqalu bi dafay waxWithValue-and-out benn value layer bu biir, ñeneen ñi man koo verifiye ci experience. Ki njariñ ci jeex ji war na doon nit ñu gis: dund, wér, ak daraja.
 
-## דרישת המדידה המפורשת
+## Ndigal suqalu bu ñu wax sóobu
 
-**בלי מדידה מפורשת אין משחק.** משחק חייב להצהיר מה הוא מודד וכיצד: תא המסוגלות (מפרט), מדידת לפני/אחרי, ואימות חיצוני מאדם החולק על הקריטריון. מדידה שאינה מוצהרת מידרדרת תמיד למדדי מעורבות — הקטגוריה המסחרית, לא החינוכית. מה שאי אפשר לחלוק עליו, אי אפשר לאמת.
+**Suqalu bu ñu wax, woyof amul.** Woyof bi war na wax lu mu suqali ak naka: cellule bu xam-xam (spécification), suqalu bi ci gannaaw ak ci ginnaaw (pre/post), ak verifikasiyon benn ku jaaxle criterio bi. Suqalu bu ñu waxul daal kay daw na dem ci metrik yu liggéey — commercial la, du njàngat. Lu mana jaaxle, du mana verifiye.
 
-## טיפול בעייפות: הצע לשמור ולעצור
+## Nattu àgg: digal mën ak taxaw
 
-כשהשחקן מראה עייפות, המשחק מציע לשמור וקוטע את ההפעלה. משחקים מסחריים מהונדסים להביס עייפות כי שימור הוא תנאי הניצחון שלהם; כאן עייפות היא אות מכובד מהסוכן הנבדק. דרישות:
+Bi woyofkat bi foo àgg, woyof bi dafay digal mën taxaw foofu. Woyof yi ñu jaay defar nañu leen ngir àgg doomi àgg ji ngir ñu wàcc; fii àgg ji mooy signaal bu ñu néggal, jöge ci agent bi ñu natt. Ndigal yi:
 
-- הקטיעה היא דאגה, לא כפייה: נקודת שמירה נקייה, שום דבר לא אובד, אין עונש, אין רצף לשבור.
-- המשך מרצון נשאר אפשרי (אוטונומיה על מסלול וקצב), אבל המשחק רושם את אירוע העייפות והצעתו; שיעור הסירוב הוא בפני עצמו נתון.
-- משחק שאינו יכול להרשות לעצמו לאבד את השחקן מודד מעורבות; משחק שמסיים את ההפעלה מודד את התלמיד.
+- Dindi bi ànd ak ñeewantal la, du doxantal: punto bu mën bu set, dara du dew, du sàcc, streak du daw.
 
-**גבול המסוגלות:** מהי עייפות ומה סימניה הוא נושא למדעים אחרים. המיזם הזה אינו מגדיר אותה. עייפות היא מודל ביניים חיצוני שמסופק על ידי המדעים הרלוונטיים; המשחק מגדיר רק את הממשק — קלט של אות עייפות שהתכנון צורך, עם מימושים מדעיים מתחרים מאחוריו. כל אות עובד המשמש בניסוי חייב להיות מיובא, מצוטט ומוכרז כניתן להחלפה, לא מומצא כאן.
+- Tekki ci boppam mën na (autonomie ci yoon ak tempo), waaye woyof bi dafay bind àgg bi ak proposal bi; taux bu bañ la mooy data ci boppam.
 
-## גישה לידע
+- Woyof bu manul a wàcc woyofkat bi, dafay suqali liggéey; woyof bu tey session bi, dafay suqali njàngkat bi.
+
+**Kaw-kaw xam-xam bi:** àgg mooy lu, ak lu moy ay signaalam — xalaasu xam-xam yeneen la. Projet bii deful ko. Àgg mooy modele bu diggante bu diggante, ñu koy joxe ci xam-xam yu dara ànd ak moom; woyof bi dafay défar interface rekk — input bu signaal bu àgg bi, design bi koy lekk, ak implementation yu xam-xam yu ñu ware. Benn signaal bu njëk ci expérience bi war na ñu koy import, cite, ak wax ne ñu mana ko soppi; ñu koy defar fii du.
+
+## Jëm ci xam-xam bi
 
 > Не се приема за поддържаща този стандарт система, която е укрила знания от потребителя.
 
-מערכת שהסתירה ידע מהמשתמש אינה מתקבלת כתומכת בתקן הזה. החונך מה-AI לעולם אינו נותן את הפתרון, אינו מציע או מגיב על בחירות שכבת הערכים, וחוסם רק מהלכים שאינם הוגנים.
+Sistem bu ñu nëbb xam-xam ci utisateur bi, ñu du ko nangu ko ci aaye wa jëfandikoo standard bii. AI mentor bi du jox njàng, du wax ci tànn yii ñuy def ci value layer bi, te daan daan ci yoon yu ñaaw rekk.
 
-## משחק פרוקסי והחלפת סוכן
+## Woyof ci benn ku bondu (proxy) ak soppi agent bi
 
-ההערכה מודדת פעולה, ולפעולה יש נושא. הקו הוא "משחק עם חבר" (שיתוף פעולה, שניהם לומדים) מול "משחק במקום חבר" (החלפה, אחד לומד, השני יוצא מההערכה). אמצעי הנגד הם תכנון, לא מעקב: מחברת אחת = בלש אחד; הנימוקים חייבים להיות בקולו של השחקן עצמו; מקרים איזומורפיים לפני/אחרי בעולמות חדשים חושפים האצלה מתוך המדידה עצמה.
+Suqalu bi dafay suqali jëf, jëf bi am na boroom. Li tëdd: "woyof ak xarit" (liggéey, ñaar ñi njàng) walla "woyof ci wetu xarit" (soppi, kenn njàng, ka des ba·cc ci suqalu bi). Ay contre-mesure design la, du surveillance: benn arafi = benn detective; njariñ yi war na nekk ci baat bu woyofkat bi boppam; cas yi pre/post yu form wu ne ci àddina yu bees, daan firille delegation bi ci suqalu bi boppam.
 
-## העקרון הכללי: מספרים סטטיים למשחקים אינטראקטיביים
+## Yoon wi gàngor: ci tééré yu may ci woyof yu interactif
 
-**יצירה סטטית מספרת; יצירה אינטראקטיבית בודקת.** הספר הוא מודל ביניים — הוא מעביר הבנה לקורא שאינו יכול להשיב. המשחק הוא ההערכה של אותו מודל: הקורא נעשה סוכן, לבחירה יש תוצאות, והיצירה מודדת במקום ללמד.
+**Liggéey bu may dafay wax; liggéey bu interactif dafay natt.** Tééré bi ab modele bu diggante la — mu jox xam-xam ci ku jàng du mana tuuti. Woyof bi mooy suqalu modele boobu: ki jàng bi mooy doon agent, tànn bi am na njariñ, liggéey bi suqali nañu ko lu mu njàng ree.
 
-למעבר שלושה מהלכים בלתי הפיכים, בסדר:
+Passage bi am na ñetti yoon yu ñu mana doxaat, ci ñatti nìit:
 
-1. **קורא → סוכן.** האדם מפסיק לקבל את היצירה ומתחיל לפעול בתוכה. מהבחירה הראשונה הוא נבדק, לא פונים אליו.
-2. **תוצאה → משוב.** העולם (או האנשים האחרים בו) מגיב לבחירה. מה שבחיים איטי ובלתי נראה נעשה גלוי במיניאטורה; כישלון נעשה מידע, לא עונש.
-3. **סיפור → מדידה.** היצירה מכריזה בגלוי מה היא מודדת וכיצד. בלי זה, אינטראקטיביות מידרדרת לקישוט — כישלון הגיימיפיקציה בתחפושת אחרת.
+1. **Ku jàng bi → agent.** Nit bi dafa tàggoo ci liggéey bi, te tàmbali ci biir. Ci tànn bu jëkk bi, ñu natt nañu ko, duñu ko wax.
 
-וגבול כן אחד: ההתחלות יכולות להיות דומות. יצירה שמתהפכת מספר למשחק אינה מכריזה על המפנה — אין לה צורך במדריך לפורמט, רק בפרוזה טובה מספיק כדי להיכנס אליה. הקורא מגלה שהוא משחק בדיוק כשהוא כבר משחק; הגילוי הזה הוא האירוע המדוד הראשון.
+2. **Conséquence bi → feedback.** Àddina bi (walla ñi ci biir) dafay tuuti tànn bi. Lu daw ci dund te du gis, ci miniature bi dafay feeñ; lay ci dafa doon information, du sàcc.
 
-**המהלך העמוק ביותר אינו הערכה אלא הערכה עצמית וצמיחה (התיקון של Nikolay, 2026-12-29).** הערכה חיצונית מודדת את השחקן עבור מישהו אחר; יצירה אינטראקטיבית אמיתית הופכת את *השחקן* למי שרואה, מודד ושופט: המראה מראה לו את רשת הבחירות שלו עצמו — מי נספר עבורו, כיצד הוא פועל תחת חיכוך — והוא פוסק את הדין בעצמו. הערכה היא המנגנון; ההערכה העצמית היא העניין. ומטרת ההערכה העצמית היא **צמיחה**: היצירה קיימת כדי שהשחקן יצא ממנה מסוגל יותר משנכנס — שיוכל לומר "לא" ולשמור על הקשר, לזהות את ה-M1 שלו, לבחור אחרת בפעם הבאה. יצירה אינטראקטיבית שרק מציינת ציונים נעצרה באמצע הדרך: מדידה בלי צמיחה היא תעודת ציון, לא משחק.
+3. **Histoire bi → suqalu.** Liggéey bi war na wax ci open lu mu suqali ak naka. Su ko deful, interactif bi kay daw dem ci decoration bi — gamification bi ci yére yu koeneen.
+
+Ak benn=kenn limit bu njëkk: njaloo yi mana nekk na yem. Liggéey buy soppikeek ci téérée ñë ci woyof, du wax turn bi — du soxla tutoriel ci forme bi, prose bu baax rekk ngir ñu mana koy duggal. Ku jàng bi dafay gis ne mu ngi woyof ci waxto ju mu ngi woyof; gis-gis boobu mooy événement bu jëkk bu ñu suqali.
+
+**Yoon wu gëën a xóot du suqalu, suqalu boppu ak màgg (correction bu Nikolay, 2026-12-29).** Suqalu bu biti dafay suqali woyofkat bi ngir kenn ku ko jóge; liggéeyu interactif bu wóor bi dafay jëfandikoo *woyofkat bi* ki gis, suqali ak àtte: mbaal mi dafay firille réseau bu tànnam — kan lu koy bind, naka la jëf ci ñàkk-platform — te moo boppam àtte. Suqalu mooy mechanism; suqalu bopp mooy njëkk. Ak njëkk bu suqalu bopp mooy **màgg**: liggéey bi am na ngir woyofkat bi gëm ci ag xam-xam ci ginnaaw — mu mana wax "dees na" te denc liggéey bi, xam M1am, tànn ci yeneen nàkk ginnaaw. Liggéeyu interactif bu ñë ci note rekk, da na tax ci digg yoon: suqalu te du màgg, mooy bulletin, du woyof.
