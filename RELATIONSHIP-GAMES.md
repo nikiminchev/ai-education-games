@@ -49,3 +49,7 @@ Concept recorded. A first-chapter prototype was offered and **declined by Nikola
 ---
 
 *Related: README.md (core theses), PRINCIPLES.md (explicit measure, M1 in rule design), RESEARCH.md (E1/E2 protocols).*
+
+---
+
+**If not me, who? If not today, when?**
