@@ -2,9 +2,9 @@
 
 *Tämä kirjutus on pühätetty mustokseks «Кино»-jouguule da Viktor Tsoile. (В память о группе «Кино» и Викторе Цое.)*
 
-## Kiža — opastundan arvostelu (evaluacie)
+## Kiža — eczamen
 
-Opastund — miäryttilöin malli, kudai ei voi iče arvostella omua opastust. Ekcamen eczuu vaigu eczamenan formuata; kiža eczuu toziel čomaizeh. Todellizes kižas opastust ei voi pöristiä: vaiku voiton otandas on argumentuiruannu aššu.
+Toizen eczamenan ei ole. Ekcamen eczuu vaigu eczamenan formuata; kiža eczuu toziel čomaizeh. Todellizes kižas opastust ei voi pöristiä: vaiku voiton otandas on argumentuiruannu aššu. Kiža on eczamen iče: ulgospäi mikäh ei arvostele kižuajua. Jiäy vaiku üksi miärätys — kižuajan oma: oma arvostelu.
 
 ## Gamifikacie — ei ole kiža (kieldo)
 
@@ -12,11 +12,11 @@ Pinduot, merkalot, ketjut da liideritauluot — koriste, kudai eczuou huimiviest
 
 ## Kižan M1: "mimei opastujan voittoa"
 
-Kiža kodiiruiččou, ken luvetah da ken voittau. Voittai — opastuja, ei sistiemu: varamine, ekranan aigu da taset — sistieman indikatorat, ei opastujan. Liideritaulut ei ole arvosana. Arvostelu avoimesti kuččou oman M1:n arvokerrostu da voidu toizien kokemuksella tarkistua. Jälkimäzimbii pidäy olla:n elävih, tervreh, rekkikkäh ihmisii.
+Kiža kodiiruiččou, ken luvetah da ken voittau. Voittai — opastuja, ei sistiemu: varamine, ekranan aigu da taset — sistieman indikatorat, ei opastujan. Liideritaulut ei ole eczamenat. Kiža avoimesti kuččou oman M1:n arvokerrostu da voidu toizien kokemuksella tarkistua. Jälkimäzimbii pidäy olla:n elävih, tervreh, rekkikkäh ihmisii.
 
 ## Avvoin miärätysvaatimus
 
-**Jei ei ole avvoid miärätystä, ei ole kižua.** Kiža pidäy kuččuo, midä da mimei se miärätäy: miäryttilön spieculacie, enne/perči miärätys da kriiterien ulgopuoline tarkistus disputtaninke. Sanomatoi miärätys aijas razdavua huimiviästön indikatorikse — torguvas kategorii, ei opastus. Midä ei voida kiistellä, sidä ei voida tarkistua.
+**Jei ei ole avvoid miärätystä, ei ole kižua.** Kiža pidäy kuččuo, midä da mimei se miärätäy: miäryttilön spieculacie, enne/perči miärätys da kriiterien ulgopuoline tarkistus disputtaninke. Sanomatoi miärätys aijas razdavua huimiviästön indikatorikse — torguvas kategorii, ei opastus. Midä ei voida kiistellä, sidä ei voida tarkistua. Miärätys on peili kižuajale, ei arvosana toizelle rahvahale.
 
 ## Väziniehen käyttändy: varata da pysähtyä
 
@@ -36,11 +36,11 @@ Sistiemu, kudai peittau tieduo kižuajaspäi, ei ole luajittu täh standartua tu
 
 ## Proksi-kiža da agentan vajehtamine
 
-Arvostelu miärätäy tevon, tevol on ižändü. Raja — "kižata sebraninke" (sorbundu, kumpai opastuu) da "kižata sebran sijah" (vajehtandu, üksi opastuu, toine jättyy arvosteluspäi) keskes. Vastu-keinot — dizainu, ei nadzor: üksi knigua = üksi detiektiivu; perustelut pidäetäh olla kižaian oman äänenke; uuzis mualois enne/perči isomorfii slučuat piätetäh ezityö miärätystü iččü gu rasvistu.
+Eczamen miärätäy tevon, tevol on ižändü. Raja — "kižata sebraninke" (sorbundu, kumpai opastuu) da "kižata sebran sijah" (vajehtandu, üksi opastuu, toine jättyy eczamenaspäi) keskes. Vastu-keinot — dizainu, ei nadzor: üksi knigua = üksi detiektiivu; perustelut pidäetäh olla kižaian oman äänenke; uuzis mualois enne/perči isomorfii slučuat piätetäh ezityö miärätystü iččü gu rasvistu.
 
 ## Ühteh periauteh: staattizis kirjoiš interaktiivizih kižih
 
-**Staattine tevokku sanou; interaktiivine tevokku eczuou.** Kirja — miäryttilömalli: tuaol opastujale, kudai ei voi vastata. Kiža on tämän mallin arvostus: opastuu jiäyö agentikse, valintojen tulokset ollah, tevokku miärätäy opastamizen sijašša.
+**Staattine tevokku sanou; interaktiivine tevokku eczuou.** Kirja — miäryttilömalli: tuaol opastujale, kudai ei voi vastata. Kiža on tämän mallin eczamen: opastuu jiäyö agentikse, valintojen tulokset ollah, tevokku miärätäy opastamizen sijašša.
 
 Ülenandu kogou kolmes vajehtamattomah aššus, järještykšen mugah:
 
@@ -50,4 +50,4 @@ Arvostelu miärätäy tevon, tevol on ižändü. Raja — "kižata sebraninke" (
 
 I üksi rehelline rajua: periaattehet voit olla ühtenjyttymät. Tevos, kudai on kiännetty kirjašpäi kižah, ei piitä ülenando: formuatan opastamine ei ole tarvis, tarvis on vaigu hüvä proza siirtoa. Opastuu löytäy kižan vaiku ku jo kižau; tämä lövvenmine on ezcimizeš miärätty tapahtuma.
 
-**Syvin aššu — ei arvostelu, oma arvostelu da kašvandu (Nikolay korrektie, 2026-12-29).** Ulgopuoline arvostelu miärätäy kižuajua toizen rahvahanke; toziel interaktiivine tevokku nägyy, miärätäy da sudiuu *kižuajua*: peili näyttyä hänele oman valindoin verkon — ken hän on, painoksen alla mimei teköy — da sudin häi iče ottau. Arvostelu — mehanizmu; oma arvostelu — metu. Oma arvostelun metu — **kašvandu**: tevokku eläy sit, kažuamai lähöy šiäldä čomakkahambua — voi sanua "ei", pidäy omas M1:s, toizen kerran voida valita toizi. Vaiku arvostettu interaktiivine tevokku pysähtyö tiän keskes: miärätty, no ei kašvanuh — attestu, ei ole kiža.
+**Täs ei ole arvostelua — kiža on eczamen, ainavo sudija on kižuaju (Nikolay korrektie, 2026-12-29).** Mikäh ul'gopuoline miärätys ei anna kižuajale arvosanaa toizelle rahvahale: toziel interaktiivine tevokku nägyy, miärätäy da sudiuu *kižuajua*: peili näyttyä hänele oman valindoin verkon — ken hän on, painoksen alla mimei teköy — da sudin häi iče ottau. Oma arvostelu ei ole syvin aššu toizien keskes; se on ainavo aššu. Sen metu — **kašvandu**: tevokku eläy sit, kažuamai lähöy šiäldä čomakkahambua — voi sanua "ei", pidäy omas M1:s, toizen kerran voida valita toizi. Vaiku arvostettu interaktiivine tevokku pysähtyö tiän keskes: miärätty, no ei kašvanuh — attestu, ei ole kiža.

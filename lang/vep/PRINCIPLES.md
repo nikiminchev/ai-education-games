@@ -2,9 +2,9 @@
 
 *Kirikirjutus om pühätadud «Кино»-gruppale da Viktor Tsoile muštoks. (В память о группе «Кино» и Викторе Цое.)*
 
-## Vänd — opendusen arvostuz (arvostelend)
+## Vänd — ekzamen
 
-Openduz — märičemižen model', se ei voi ičeze arvostada ičeze opendust. Ekzamen eczib vaiku ekzamenan formadad; vänd eczib tozištšelust. Todesižes vändas opendust ei sa vargastada: vägestusen vaiku üks' maht — argumentiruidud šag.
+Tošt ekzamenad ei ole. Ekzamen eczib vaiku ekzamenan formadad; vänd eczib tozištšelust. Todesižes vändas opendust ei sa vargastada: vägestusen vaiku üks' maht — argumentiruidud šag. Vänd om ekzamen iče: ul'gospäi mikä ei arvosta vändajad. Jäb vaiku üks' märičend — vändajan ičeze: ičeze arvostuz.
 
 ## Gamifikacii — ei ole vänd (heittiž)
 
@@ -12,11 +12,11 @@ Punktad, znamad, ketjad da lideroiden tabluded — čomituz, kudai eczib huimidu
 
 ## Vändan M1: "kut openik vägestab"
 
-Vänd kodiruib, ken lugetas da ken vägestab. Vägestai — openik, ei ole sistem: kaičend, ekranan aig da tazopindad — sisteman indikatorad, ei ole openikan. Lideroiden tabluded ei ole arvostuz. Arvostuz avozištoloiš tedoitas ičeze M1:n arvokerros da voidas toiziden opendusel tarkustada. Jäl'ghižiden tagut pidab olda:n eläbil, tervhil, hüvudel ristituil.
+Vänd kodiruib, ken lugetas da ken vägestab. Vägestai — openik, ei ole sistem: kaičend, ekranan aig da tazopindad — sisteman indikatorad, ei ole openikan. Lideroiden tabluded ei ole ekzamenad. Vänd avozištoloiš tedoitas ičeze M1:n arvokerros da voidas toiziden opendusel tarkustada. Jäl'ghižiden tagut pidab olda:n eläbil, tervhil, hüvudel ristituil.
 
 ## Avoin märičendan naveduz
 
-**Ku ei ole avošt märičendad, ka ei ole vändad.** Vänd pidab tedotada, midä da kut ta märičeb: masteran specifikacii, edel/posle märičend da kriterijan antagonistale ul'guine tarkustuz. Sanota märičend aigan loblä teyib huimidusen indikatorikš — torguindan kategorii, ei ole openduz. Midä ei voi zitada, sidä ei voi tarkustada.
+**Ku ei ole avošt märičendad, ka ei ole vändad.** Vänd pidab tedotada, midä da kut ta märičeb: masteran specifikacii, edel/posle märičend da kriterijan antagonistale ul'guine tarkustuz. Sanota märičend aigan loblä teyib huimidusen indikatorikš — torguindan kategorii, ei ole openduz. Midä ei voi zitada, sidä ei voi tarkustada. Märičend om sepeid vändajale, ei ole arvosana toižele ristitule.
 
 ## Väzinikuden kätauz: kaita da heitta
 
@@ -36,11 +36,11 @@ Sistem, kudamb vargastab tedon vändajaspäi, ei lugeda necen standartan pidataj
 
 ## Proksi-vänd da agentan vajehtuz
 
-Arvostuz märičeb radon, radon pidai om. Röun — "vändada sebranke" (söd, kaik opendas) da "vändada sebran sijas" (vajehtuz, üks' opendab, toiž lähteb arvostusespäi) keskes. Vastusižed mahtused — dizain, ei ole nadzor: üks' kirjutez = üks' detektiv; perustused pidadas olda vändajan ičeze änenke; uziden mail'moiden edel/posle izomorfižed statjad ezitadas representations märičend ičes razvastadas.
+Ekzamen märičeb radon, radon pidai om. Röun — "vändada sebranke" (söd, kaik opendas) da "vändada sebran sijas" (vajehtuz, üks' opendab, toiž lähteb ekzamenaspäi) keskes. Vastusižed mahtused — dizain, ei ole nadzor: üks' kirjutez = üks' detektiv; perustused pidadas olda vändajan ičeze änenke; uziden mail'moiden edel/posle izomorfižed statjad ezitadas representations märičend ičes razvastadas.
 
 ## Ühine princip: statižiš kirjoišpäi interaktivižhe vändoihe
 
-**Statižine tez sanub; interaktiivine tez eczib.** Kirj — märičendan model': tedoidusen sirdab openikale, kudamb ei voi vastata. Vänd om necen modelin arvostuz: openik kändase agentaks, valičendoiden rezultatad oma, tez opendusen sijas märičeb.
+**Statižine tez sanub; interaktiivine tez eczib.** Kirj — märičendan model': tedoidusen sirdab openikale, kudamb ei voi vastata. Vänd om necen modelin ekzamen: openik kändase agentaks, valičendoiden rezultatad oma, tez opendusen sijas märičeb.
 
 Sirdand kogob koumes vajehtamatomaha šagha, järjestusen mödhe:
 
@@ -50,4 +50,4 @@ Sirdand kogob koumes vajehtamatomaha šagha, järjestusen mödhe:
 
 I üks' rehelline röun: principad voidas olda ühtejiäkshe. Tez, kudamb om käätud kirjaspäi vändaha, ei tedoita käändust — formad opendushe ei ole naveduz, naveduz om vaiku hüvä proza sird. Openik löudab vändan vaiku ku jo vändab; necidine löudmine om ezižen märičud aigatuz.
 
-**Süvüdaš šag — ei arvostuz, ičeze arvostuz da kazvand (Nikolay korrektii, 2026-12-29).** Ul'guine arvostuz märičeb vändajad toižen ristitunke; todesine interaktiivine tez vändajad nägeb, märičeb da südib: sepeid nägub hänele ičeze valičendoiden verkkod — ken hän om, painandan al kut tegob — da sudu hän iče sab. Arvostuz — mehanizm; ičeze arvostuz — met. Ičeze arvostusen met — **kazvand**: tez eläb sit, kažuamai lähteb šiäldä čomambambua — voi sanuda "ei", pidab ičeze M1:s, toizen kerdan voida valita toižiš. Vaiku arvostadud interaktiivine tez tehein keskes heittab: märičud, no ei kazvanud — attestat, ei ole vänd.
+**Täs ei ole arvostust — vänd om ekzamen, üks'jäine sudija om vändai (Nikolay korrektii, 2026-12-29).** Üksenmäine ul'guine märičend ei anna vändajale arvosanad toižele ristitule: todesine interaktiivine tez vändajad nägeb, märičeb da südib: sepeid nägub hänele ičeze valičendoiden verkkod — ken hän om, painandan al kut tegob — da sudu hän iče sab. Ičeze arvostuz ei ole süvin šag toiziš keskes; se om üks'jäine šag. Sen met — **kazvand**: tez eläb sit, kažuamai lähteb šiäldä čomambambua — voi sanuda "ei", pidab ičeze M1:s, toizen kerdan voida valita toižiš. Vaiku arvostadud interaktiivine tez tehein keskes heittab: märičud, no ei kazvanud — attestat, ei ole vänd.
