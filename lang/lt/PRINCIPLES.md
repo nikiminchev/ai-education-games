@@ -1,8 +1,8 @@
 # Principai
 
-## Žaidimas yra švietimo vertinimas
+## Žaidimas yra egzaminas
 
-Švietimas yra tarpinis modelis ir negali pats savęs teisti. Egzaminas matuoja atitikimą egzamino formatui; žaidimas matuoja kompetenciją veiksme. Tikrame žaidime žinios negali būti suklastotos: vienintelė pergalė yra pagrįstas ėjimas.
+Nėra antro egzamino. Egzaminas matuoja atitikimą egzamino formatui; žaidimas matuoja kompetenciją veiksme. Tikrame žaidime žinios negali būti suklastotos: vienintelė pergalė yra pagrįstas ėjimas. Žaidimas yra pats egzaminas — niekas neišoriškai vertina žaidėjo. Vienintelė išliekanti matis yra paties žaidėjo: savivertinimas.
 
 ## Gamifikacija nėra žaidimas (nuginčijimas)
 
@@ -10,11 +10,11 @@ Taškai, ženkleliai, serijos ir reitingai yra dekoracija, matuojanti įsitrauki
 
 ## Žaidimo M1: „kaip laimi mokinys"
 
-Žaidimas koduoja, kas svarbu ir kas laimi. Laimi mokinys, ne sistema: išsilaikymas, laikas ekrane ir lygiai yra sistemos metrikos, ne mokinio. Reitingai nėra vertinimai. Vertinimas atvirai deklaruoja savo tėvinį vertybių sluoksnį ir yra empiriškai patikrinamas kitų. Galutinis naudos gavėjas turi būti stebimi žmonės: gyvi, sveiki, su orumu.
+Žaidimas koduoja, kas svarbu ir kas laimi. Laimi mokinys, ne sistema: išsilaikymas, laikas ekrane ir lygiai yra sistemos metrikos, ne mokinio. Reitingai nėra egzaminai. Žaidimas atvirai deklaruoja savo tėvinį vertybių sluoksnį ir yra empiriškai patikrinamas kitų. Galutinis naudos gavėjas turi būti stebimi žmonės: gyvi, sveiki, su orumu.
 
 ## Išreikšto matmens reikalavimas
 
-**Be išreikšto matmens nėra žaidimo.** Žaidimas turi deklaruoti, ką matuoja ir kaip: kompetencijos ląstelė (specifikacija), prieš/po matavimas ir išorinis patikrinimas kažko, kas ginčija kriterijų. Nedeklaruotas matmuo visada degraduoja iki įsitraukimo metrikų — komercinę, ne švietimo kategoriją. Ko negalima ginčyti, to negalima patikrinti.
+**Be išreikšto matmens nėra žaidimo.** Žaidimas turi deklaruoti, ką matuoja ir kaip: kompetencijos ląstelė (specifikacija), prieš/po matavimas ir išorinis patikrinimas kažko, kas ginčija kriterijų. Nedeklaruotas matmuo visada degraduoja iki įsitraukimo metrikų — komercinę, ne švietimo kategoriją. Ko negalima ginčyti, to negalima patikrinti. Matis yra veidrodis žaidėjui, ne pažymys kam nors kitam.
 
 ## Nuovargio valdymas: raginimas išsaugoti ir sustoti
 
@@ -34,11 +34,11 @@ Sistema, kuri paslėpė žinias nuo naudotojo, nėra priimama kaip palaikanti š
 
 ## Žaidimas per atstovą ir agento pakeitimas
 
-Vertinimas matuoja veiksmą, o veiksmas turi nešėją. Ribа: „žaisti su draugu" (bendradarbiavimas, abu mokosi) prieš „žaisti vietoj draugo" (substitucija: vienas mokosi, kitas išeina iš vertinimo). Kontrapriemonės yra dizainas, ne stebėjimas: vienas sąsiuvinis = vienas detektyvas; pagrindimai turi būti paties žaidėjo balsu; prieš/po izomorfiniai atvejai naujuose pasauliuose atskleidžia delegavimą iš paties matavimo.
+Egzaminas matuoja veiksmą, o veiksmas turi nešėją. Ribа: „žaisti su draugu" (bendradarbiavimas, abu mokosi) prieš „žaisti vietoj draugo" (substitucija: vienas mokosi, kitas išeina iš egzamino). Kontrapriemonės yra dizainas, ne stebėjimas: vienas sąsiuvinis = vienas detektyvas; pagrindimai turi būti paties žaidėjo balsu; prieš/po izomorfiniai atvejai naujuose pasauliuose atskleidžia delegavimą iš paties matavimo.
 
 ## Bendrasis principas: nuo statinių knygų prie interaktyvių žaidimų
 
-**Statinis kūrinys pasakoja; interaktyvus kūrinys bando.** Knyga yra tarpinis modelis — ji pristato supratimą skaitytojui, kuris negali atsakyti. Žaidimas yra to modelio vertinimas: skaitytojas tampa agentu, pasirinkimas turi pasekmes, o kūrinys matuoja vietoj to, kad mokytų.
+**Statinis kūrinys pasakoja; interaktyvus kūrinys bando.** Knyga yra tarpinis modelis — ji pristato supratimą skaitytojui, kuris negali atsakyti. Žaidimas yra to modelio egzaminas: skaitytojas tampa agentu, pasirinkimas turi pasekmes, o kūrinys matuoja vietoj to, kad mokytų.
 
 Perėjimas turi tris negrįžtamus ėjimus, eilės tvarka:
 
@@ -48,4 +48,4 @@ Perėjimas turi tris negrįžtamus ėjimus, eilės tvarka:
 
 Ir viena sąžininga riba: pradžios gali būti panašios. Kūrinys, kuris sukasi iš knygos į žaidimą, nepranešа posūkio — jam nereikia formato pamokos, tik pakankamai geros prozos, kad būtų galima į ją įeiti. Skaitytojas atranda, kad žaidžia, būtent tada, kai jau žaidžia; tas atradimas yra pirmasis įmatuotas įvykis.
 
-**Giliausias ėjimas nėra vertinimas, o savivertinimas ir augimas (Nikolajaus pataisymas, 2026-12-29).** Išorinis vertinimas matuoja žaidėją kam nors kitam; tikras interaktyvus kūrinys padaro patį žaidėją tą, kuris mato, matuoja ir teisia: veidrodis jam parodo jo paties pasirinkimų tinklą — kas jam svarbu, kaip jis veikia trinties metu — ir jis pats ištaria verdiktą. Vertinimas yra mechanizmas; savivertinimas yra prasmė. O savivertinimo tikslas yra **augimas**: kūrinys egzistuoja, kad žaidėjas išeitų iš jo labiau pajėgus, negu įėjo — pajėgus pasakyti „ne" ir išlaikyti ryšį, atpažinti savo M1, kitą kartą rinktis kitaip. Interaktyvus kūrinys, kuris tik pažymi, sustojo pusiaukelėje: išmatuota be užauginto yra pažymų knygelė, ne žaidimas.
+**Čia nėra vertinimo — žaidimas yra egzaminas, o vienintelis teisėjas yra žaidėjas (Nikolajaus pataisymas, 2026-12-29).** Jokia išorinė matis nepažymi žaidėjo kam nors kitam: tikras interaktyvus kūrinys padaro patį žaidėją tą, kuris mato, matuoja ir teisia — veidrodis jam parodo jo paties pasirinkimų tinklą, kas jam svarbu, kaip jis veikia trinties metu — ir jis pats ištaria verdiktą. Savivertinimas nėra giliausias ėjimas tarp kitų; jis yra vienintelis ėjimas. O jo tikslas yra **augimas**: kūrinys egzistuoja, kad žaidėjas išeitų iš jo labiau pajėgus, negu įėjo — pajėgus pasakyti „ne" ir išlaikyti ryšį, atpažinti savo M1, kitą kartą rinktis kitaip. Interaktyvus kūrinys, kuris tik pažymi, sustojo pusiaukelėje: išmatuota be užauginto yra pažymų knygelė, ne žaidimas.

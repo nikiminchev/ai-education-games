@@ -1,8 +1,8 @@
 # Zásady
 
-## Hra je hodnotenie vzdelávania
+## Hra je skúška
 
-Vzdelávanie je medzi-model a nemôže súdiť samo seba. Skúška meria súlad s formátom skúšky; hra meria kompetenciu v konaní. V pravej hre je vedomosť nefalšovateľná: jediné víťazstvo je zdôvodnený ťah.
+Neexistuje druhá skúška. Skúška meria súlad s formátom skúšky; hra meria kompetenciu v konaní. V pravej hre je vedomosť nefalšovateľná: jediné víťazstvo je zdôvodnený ťah. Hra je samotná skúška — nič nehodnotí hráča zvonka. Jediná miara, ktorá zostáva, je hráčova vlastná: sebahodnotenie.
 
 ## Gamifikácia nie je hra (vyvrátenie)
 
@@ -10,11 +10,11 @@ Body, odznaky, série a rebríčky sú dekorácia merajúca angažovanosť voči
 
 ## M1 hry: „ako žiak vyhráva"
 
-Hra kóduje, kto sa počíta a kto vyhráva. Vyhráva žiak, nie systém: udržanie, čas na obrazovke a úrovne sú metriky systému, nie žiaka. Rebríčky nie sú hodnotenia. Hodnotenie otvorene deklaruje svoju nadradenú vrstvu hodnôt a je empiricky overiteľné inými. Konečný príjemca musia byť pozorovateľní ľudia: živí, zdraví, s dôstojnosťou.
+Hra kóduje, kto sa počíta a kto vyhráva. Vyhráva žiak, nie systém: udržanie, čas na obrazovke a úrovne sú metriky systému, nie žiaka. Rebríčky nie sú skúšky. Hra otvorene deklaruje svoju nadradenú vrstvu hodnôt a je empiricky overiteľné inými. Konečný príjemca musia byť pozorovateľní ľudia: živí, zdraví, s dôstojnosťou.
 
 ## Požiadavka explicitnej miery
 
-**Bez explicitnej miery nie je hra.** Hra musí deklarovať, čo meria a ako: bunka kompetencie (špecifikácia), meranie pred/po a vonkajšie overenie niekým, kto spochybňuje kritérium. Nevyjadrená miera vždy degraduje na metriky angažovanosti — komerčnú, nie vzdelávaciu kategóriu. Čo nemožno spochybniť, nemožno overiť.
+**Bez explicitnej miery nie je hra.** Hra musí deklarovať, čo meria a ako: bunka kompetencie (špecifikácia), meranie pred/po a vonkajšie overenie niekým, kto spochybňuje kritérium. Nevyjadrená miera vždy degraduje na metriky angažovanosti — komerčnú, nie vzdelávaciu kategóriu. Čo nemožno spochybniť, nemožno overiť. Miara je zrkadlom pre hráča, nie známkou pre niekoho iného.
 
 ## Zaobchádzanie s únavou: výzva na uloženie a zastavenie
 
@@ -34,11 +34,11 @@ Systém, ktorý ukryl vedomosti pred používateľom, nie je prijímaný ako pod
 
 ## Hra prostredníctvom zástupcu a náhrada agenta
 
-Hodnotenie meria konanie a konanie má nositeľa. Hranica: „hrať s priateľom" (spolupráca, obaja sa učia) verzus „hrať namiesto priateľa" (substitúcia: jeden sa učí, druhý vystupuje z hodnotenia). Protiopatrenia sú dizajn, nie sledovanie: jeden zošit = jeden detektív; zdôvodnenia musia byť hlasom samotného hráča; izomorfné prípady pred/po v nových svetoch odhaľujú delegovanie z samotného merania.
+Skúška meria konanie a konanie má nositeľa. Hranica: „hrať s priateľom" (spolupráca, obaja sa učia) verzus „hrať namiesto priateľa" (substitúcia: jeden sa učí, druhý vystupuje zo skúšky). Protiopatrenia sú dizajn, nie sledovanie: jeden zošit = jeden detektív; zdôvodnenia musia byť hlasom samotného hráča; izomorfné prípady pred/po v nových svetoch odhaľujú delegovanie z samotného merania.
 
 ## Všeobecný princíp: od statických kníh k interaktívnym hrám
 
-**Statické dielo rozpráva; interaktívne dielo testuje.** Kniha je medzi-model — doručuje porozumenie čitateľovi, ktorý nemôže odpovedať. Hra je hodnotením tohto modelu: čitateľ sa stáva agentom, voľba má dôsledky a dielo meria namiesto vyučovania.
+**Statické dielo rozpráva; interaktívne dielo testuje.** Kniha je medzi-model — doručuje porozumenie čitateľovi, ktorý nemôže odpovedať. Hra je skúškou tohto modelu: čitateľ sa stáva agentom, voľba má dôsledky a dielo meria namiesto vyučovania.
 
 Prechod má tri nevratné ťahy, v poradí:
 
@@ -48,4 +48,4 @@ Prechod má tri nevratné ťahy, v poradí:
 
 A jedna čestná hranica: začiatky sa môžu podobať. Dielo, ktoré sa stáča z knihy do hry, neoznamuje túto zmenu — nepotrebuje tutoriál pre formát, len prózu dostatočne dobrú, aby sa do nej dalo vstúpiť. Čitateľ zisťuje, že hrá, presne vtedy, keď už hrá; toto zistenie je prvým meraným javom.
 
-**Najhlbší ťah nie je hodnotenie, ale sebahodnotenie a rast (Nikolayova korekcia, 2026-12-29).** Vonkajšie hodnotenie meria hráča pre niekoho iného; pravé interaktívne dielo robí z hráča samotného toho, kto vidí, meria a súdi: zrkadlo mu ukazuje jeho vlastnú sieť volieb — kto sa preňho počíta, ako koná pri trení — a on sám vynesie verdikt. Hodnotenie je mechanizmus; sebahodnotenie je zmysel. A účelom sebahodnotenia je **rast**: dielo existuje preto, aby z neho hráč vyšiel schopnejší, než vošiel — schopný povedať „nie" a udržať puto, rozpoznať vlastné M1, nabudúce vybrať inak. Interaktívne dielo, ktoré len známkuje, sa zastavilo v polovici: odmerané bez vzrastu je vysvedčenie, nie hra.
+**Tu neexistuje hodnotenie — hra je skúška a jediný sudca je hráč (Nikolayova korekcia, 2026-12-29).** Žiadna vonkajšia miara neznamkáva hráča pre niekoho iného: pravé interaktívne dielo robí z hráča samotného toho, kto vidí, meria a súdi — zrkadlo mu ukazuje jeho vlastnú sieť volieb, kto sa preňho počíta, ako koná pri trení — a on sám vynesie verdikt. Sebahodnotenie nie je najhlbší ťah medzi ostatnými; je jediný ťah. A jeho účelom je **rast**: dielo existuje preto, aby z neho hráč vyšiel schopnejší, než vošiel — schopný povedať „nie" a udržať puto, rozpoznať vlastné M1, nabudúce vybrať inak. Interaktívne dielo, ktoré len známkuje, sa zastavilo v polovici: odmerané bez vzrastu je vysvedčenie, nie hra.
