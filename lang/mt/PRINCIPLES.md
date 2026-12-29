@@ -1,8 +1,8 @@
 # Principji
 
-## Il-logħba hija l-evalwazzjoni ta' l-edukazzjoni
+## Il-logħba hija l-eżami
 
-L-edukazzjoni hija mudell intermedju u ma tistax tikkundanna lilha nfisha. L-eżami jkejjel konformità mal-format tal-eżami; il-logħba tkejjel il-kompetenza fl-azzjoni. F'logħba vera l-għarfien ma jistax jiġi falfat: l-unika rebħa hija mossа ġustifikata.
+M'hemmx eżami ieħor. L-eżami jkejjel konformità mal-format tal-eżami; il-logħba tkejjel il-kompetenza fl-azzjoni. F'logħba vera l-għarfien ma jistax jiġi falfat: l-unika rebħa hija mossa ġustifikata. Il-logħba hija l-eżami nnifsu — xejn ma jevalwa lill-player minn barra. L-unika kejl li jibqa' huwa dak tal-player innifsu: l-awtoevalwazzjoni.
 
 ## Il-gamifikazzjoni mhix logħba (konfutazzjoni)
 
@@ -10,11 +10,11 @@ Punti, badges, serjes u classifiki huma dekorazzjoni li tkejjel l-impenn mal-for
 
 ## L-M1 tal-logħba: „kif jirbaħ l-istudent"
 
-Il-logħba tikkodifika min jgħodd u min jirbaħ. Jirbaħ l-istudent, mhux is-sistema: ir-ritenzjoni, il-ħin fuq l-iskrin u l-livelli huma metriċi tas-sistema, mhux tal-istudent. Il-classifiki mhumiex evalwazzjonijiet. Evalwazzjoni tiddikjara b'mod miftuħ is-saff tal-valuri ġenituri tagħha u hi verifikabbli empirikament minn ħaddieħor. Il-benefiċjarju finali għandu jkunu nies osservabbli: ħajjin, b'saħħithom, bid-dinjità.
+Il-logħba tikkodifika min jgħodd u min jirbaħ. Jirbaħ l-istudent, mhux is-sistema: ir-ritenzjoni, il-ħin fuq l-iskrin u l-livelli huma metriċi tas-sistema, mhux tal-istudent. Il-classifiki mhumiex eżamijiet. Logħba tiddikjara b'mod miftuħ is-saff tal-valuri ġenituri tagħha u hi verifikabbli empirikament minn ħaddieħor. Il-benefiċjarju finali għandu jkunu nies osservabbli: ħajjin, b'saħħithom, bid-dinjità.
 
 ## Ir-rekwiżit ta' miżura espliċita
 
-**Mingħajr miżura espliċita ma hemmx logħba.** Il-logħba għandha tiddikjara x'tkejjel u kif: iċ-ċellula tal-kompetenza (speċifikazzjoni), il-kejl qabel/wara u verifika esterna minn xi ħadd li jikkontesta l-kriterju. Miżura mhux iddikjarata dejjem tiddiġenera f'metriċi ta' impenn — il-kategorija kummerċjali, mhux dik edukattiva. Dak li ma jistax jiġi kkontestat ma jistax jiġi vverifikat.
+**Mingħajr miżura espliċita ma hemmx logħba.** Il-logħba għandha tiddikjara x'tkejjel u kif: iċ-ċellula tal-kompetenza (speċifikazzjoni), il-kejl qabel/wara u verifika esterna minn xi ħadd li jikkontesta l-kriterju. Miżura mhux iddikjarata dejjem tiddiġenera f'metriċi ta' impenn — il-kategorija kummerċjali, mhux dik edukattiva. Dak li ma jistax jiġi kkontestat ma jistax jiġi vverifikat. Il-miżura hija raġuni għall-player, mhux grad għal xi ħadd ieħor.
 
 ## Immaniġġjar tat-taħbit: stedina biex tikseb u tieqaf
 
@@ -34,11 +34,11 @@ Sistema li aħbiet għarfien mill-user ma titlaqqx bħala appoġġ għal dan l-i
 
 ## Logħba b'prokuratur u sostituzzjoni ta' aġent
 
-L-evalwazzjoni tkejjel l-azzjoni, u l-azzjoni għandha detentur. Il-linja: „tilgħab ma' ħabib" (kooperazzjoni, it-tnejn jitgħallmu) kontra „tilgħab flok ħabib" (sostituzzjoni: wieħed jitgħallem, l-ieħor joħroġ mill-evalwazzjoni). Il-kontromiżuri huma design, mhux sorveljanza: ktieb ta' noti wieħed = detettiv wieħed; il-ġustifikazzjonijiet għandhom jkunu bil-leħen tal-player innifsu; każi pre/post isomorfi f'dinja ġdida jesponu d-delegazzjoni mill-kejl innifsu.
+L-eżami jkejjel l-azzjoni, u l-azzjoni għandha detentur. Il-linja: „tilgħab ma' ħabib" (kooperazzjoni, it-tnejn jitgħallmu) kontra „tilgħab flok ħabib" (sostituzzjoni: wieħed jitgħallem, l-ieħor joħroġ mill-eżami). Il-kontromiżuri huma design, mhux sorveljanza: ktieb ta' noti wieħed = detettiv wieħed; il-ġustifikazzjonijiet għandhom jkunu bil-leħen tal-player innifsu; każi pre/post isomorfi f'dinja ġdida jesponu d-delegazzjoni mill-kejl innifsu.
 
 ## Il-prinċipju ġenerali: minn kotba statiċi għal logħob interattiv
 
-**Xogħol statiku jirrakkonta; xogħol interattiv ittestja.** Il-ktieb hu mudell intermedju — iwassal fehim lil qarrej li ma jistax iwieġeb. Il-logħba hija l-evalwazzjoni ta' dak il-mudell: il-qarrej isir aġent, il-għażla għandha konsegwenzi, u x-xogħol jkejjel flok ma jgħallem.
+**Xogħol statiku jirrakkonta; xogħol interattiv ittestja.** Il-ktieb hu mudell intermedju — iwassal fehim lil qarrej li ma jistax iwieġeb. Il-logħba hija l-eżami ta' dak il-mudell: il-qarrej isir aġent, il-għażla għandha konsegwenzi, u x-xogħol jkejjel flok ma jgħallem.
 
 It-tranzizzjoni għandha tliet mossi irreversibbli, f'ordni:
 
@@ -48,4 +48,4 @@ It-tranzizzjoni għandha tliet mossi irreversibbli, f'ordni:
 
 U fruntiera waħda onesta: il-bidui jistgħu jixbhu. Xogħol li jdur minn ktieb għal logħba ma jħabbarx id-dawra — m'għandux bżonn ta' tutorjal għal-format, biss proża tajba biżżejjed biex tidħol fiha. Il-qarrej jiskopru li qiegħed jilgħab eżatt meta diġà qiegħed jilgħab; dik l-iskoperta hija l-ewwel avveniment imkejjel.
 
-**Il-mossa l-aktar profonda mhix l-evalwazzjoni imma l-awtoevalwazzjoni u t-tkabbir (korrezzjoni ta' Nikolay, 2026-12-29).** Evalwazzjoni esterna tkejjel il-player għal xi ħadd ieħor; xogħol interattiv ta' veru jagħmel lill-player innifsu min jara, jkejjel u jaħtar: l-ispellu urih in-netwerk ta' għażliet tiegħu stess — min jgħodd għalih, kif jaġixxi taħt frizzjoni — u hu stess jagħti l-verdett. L-evalwazzjoni hija l-mekkaniżmu; l-awtoevalwazzjoni hija l-punt. U l-għan ta' l-awtoevalwazzjoni hu **it-tkabbir**: ix-xogħol jeżisti biex il-player joħroġ minnu aktar kapaċi milli daħal fih — kapaċi jgħid „le" u jżomm r-rabta, jirrikonoxxi l-M1 tiegħu, jagħżel b'mod differenti d-darba li jmiss. Xogħol interattiv li biss iġgradja waqaf f'nofs triq: imkejjel mingħajr ma tkiber hu ċertifikat, mhux logħba.
+**M'hemmx evalwazzjoni hawn — il-logħba hija l-eżami, u l-unika ġudikatur hu l-player (korrezzjoni ta' Nikolay, 2026-12-29).** L-ebda kejl estern ma jagħti grad lill-player għal xi ħadd ieħor: xogħol interattiv ta' veru jagħmel lill-player innifsu min jara, jkejjel u jaħtar: l-ispellu urih in-netwerk ta' għażliet tiegħu stess — min jgħodd għalih, kif jaġixxi taħt frizzjoni — u hu stess jagħti l-verdett. L-awtoevalwazzjoni mhix l-aktar mossa profonda fost oħrajn; hi l-unika mossa. U l-għan tagħha hu **it-tkabbir**: ix-xogħol jeżisti biex il-player joħroġ minnu aktar kapaċi milli daħal fih — kapaċi jgħid „le" u jżomm r-rabta, jirrikonoxxi l-M1 tiegħu, jagħżel b'mod differenti d-darba li jmiss. Xogħol interattiv li biss iġgradja waqaf f'nofs triq: imkejjel mingħajr ma tkiber hu ċertifikat, mhux logħba.

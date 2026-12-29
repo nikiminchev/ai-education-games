@@ -1,8 +1,8 @@
 # Prionsabail
 
-## Is é an cluiche meastóireacht an oideachais
+## Is é an cluiche an scrúdú
 
-Is samhail idirmheánach é an t-oideachas agus ní féidir leis breithiúnas a thabhairt air féin. Tomhaiseann an scrúdú comhlíonadh le formáid an scrúduithe; tomhaiseann an cluiche inniúlacht i ngníomh. I gcluiche fíor ní féidir eolas a fhalsú: is í an bhua amháin ná beart inchúisithe.
+Níl aon dara scrúdú ann. Tomhaiseann an scrúdú comhlíonadh le formáid an scrúduithe; tomhaiseann an cluiche inniúlacht i ngníomh. I gcluiche fíor ní féidir eolas a fhalsú: is í an bhua amháin ná beart inchúisithe. Is é an cluiche an scrúdú féin — ní thugann aon duine breithiúnas ar an imreoir ón taobh amuigh. Is í an tomhas amháin a mhaireann tomhas an imreora féin: an fhéinmheastóireacht.
 
 ## Ní cluiche é gamification (bréagnú)
 
@@ -10,11 +10,11 @@ Is maisiúchán iad pointí, suaitheantais, sraitheanna agus liostaí rangaithe 
 
 ## M1 an chluiche: „conas a bhuaileann an dalta"
 
-Códálann cluiche cé a chomhaireann agus cé a bhuaileann. Buaileann an dalta, ní an córas: coinneáil, am ar an scáileán agus leibhéanna is beannaíocht an chórais iad, ní an dalta. Ní mheastóireachtaí iad liostaí rangaithe. Fógraíonn meastóireacht go hoscailte a ciseal luachanna tuismitheora agus is féidir le daoine eile í a fhíorú go himpiriúil. Ní mór don duine is mó a fhéidearfaidh leas a bhaint as a bheith ina dhaoine infeicthe: beo, sláintiúil, le dínit.
+Códálann cluiche cé a chomhaireann agus cé a bhuaileann. Buaileann an dalta, ní an córas: coinneáil, am ar an scáileán agus leibhéanna is beannaíocht an chórais iad, ní an dalta. Ní scrúduithe iad liostaí rangaithe. Fógraíonn cluiche go hoscailte a ciseal luachanna tuismitheora agus is féidir le daoine eile í a fhíorú go himpiriúil. Ní mór don duine is mó a fhéidearfaidh leas a bhaint as a bheith ina dhaoine infeicthe: beo, sláintiúil, le dínit.
 
 ## An riachtanas tomhaise soiléir
 
-**Gan tomhas soiléir, níl aon chluiche ann.** Caithfidh cluiche a fhógairt céard a thomhaiseann sé agus conas: cill inniúlachta (sonraithe), an tomhas roimh/iaidh, agus fíorú seachtrach ag duine éigin a chontráilteann an critéar. Dísheannan tomhas gan fhógairt i gcónaí ina bheannaíocht rannpháirtíochta — an chatagóir thráchtála, ní an oideachais. Ní féidir a bhfuil dodhéanta a chontráil a fhíorú.
+**Gan tomhas soiléir, níl aon chluiche ann.** Caithfidh cluiche a fhógairt céard a thomhaiseann sé agus conas: cill inniúlachta (sonraithe), an tomhas roimh/iaidh, agus fíorú seachtrach ag duine éigin a chontráilteann an critéar. Dísheannan tomhas gan fhógairt i gcónaí ina bheannaíocht rannpháirtíochta — an chatagóir thráchtála, ní an oideachais. Ní féidir a bhfuil dodhéanta a chontráil a fhíorú. Is scáthán don imreoir an tomhas, ní ghrád do dhuine eile.
 
 ## Láimhseáil tuirse: cuir in iúl sábháil agus stad
 
@@ -34,11 +34,11 @@ Ní ghlactar le córas a dheighil eolas ón úsáideoir mar chóras a thacaíonn
 
 ## Imirt le hathbhád agus ionadú gníomhaire
 
-Tomhaiseann meastóireacht gníomh, agus tá iompróir ag an ngníomh. An líne: „ag imirt le cairde" (comhoibriú, foghlaimíonn an bheirt) i gcoinne „ag imirt in ionad cairde" (ionadú: foghlaimíonn duine, fágann an duine eile an mheastóireacht). Is dearadh iad na frithbhearta, ní faireachán: leabhar nótaí amháin = bleachtaire amháin; caithfidh na fíorais a bheith i nglór an imreora féin; léiríonn cásanna isimorfacha roimh/iaidh i ndomhain nua an t-ionadóireacht ón tomhas féin.
+Tomhaiseann an scrúdú gníomh, agus tá iompróir ag an ngníomh. An líne: „ag imirt le cairde" (comhoibriú, foghlaimíonn an bheirt) i gcoinne „ag imirt in ionad cairde" (ionadú: foghlaimíonn duine, fágann an duine eile an scrúdú). Is dearadh iad na frithbhearta, ní faireachán: leabhar nótaí amháin = bleachtaire amháin; caithfidh na fíorais a bheith i nglór an imreora féin; léiríonn cásanna isimorfacha roimh/iaidh i ndomhain nua an t-ionadóireacht ón tomhas féin.
 
 ## An prionsabal forleathan: ó leabhair statacha go cluichí idirghníomhacha
 
-**Insíonn saothar statach; tástálann saothar idirghníomhach.** Is samhail idirmheánach é an leabhar — seachadann sé tuiscint do léitheoir nach féidir leis freagairt. Is é an cluiche meastóireacht na samhla sin: éiríonn an léitheoir ina ghníomhaire, tá iarmhairtí ag an rogha, agus tomhaiseann an saothar in ionad a mhúineadh.
+**Insíonn saothar statach; tástálann saothar idirghníomhach.** Is samhail idirmheánach é an leabhar — seachadann sé tuiscint do léitheoir nach féidir leis freagairt. Is é an cluiche scrúdú na samhla sin: éiríonn an léitheoir ina ghníomhaire, tá iarmhairtí ag an rogha, agus tomhaiseann an saothar in ionad a mhúineadh.
 
 Tá trí bheart dochúlaithe ag an aistriú, in ord:
 
@@ -48,4 +48,4 @@ Tá trí bheart dochúlaithe ag an aistriú, in ord:
 
 Agus teorainn ionraic amháin: is féidir le tosaithe a bheith cosúil. Ní fhógairíonn saothar a chastann ó leabhar go cluiche an casadh — níl gá aige le rang teagaisc ar an bhformáid, ach le prós chomh maith is gur féidir dul isteach ann. Faigheann an léitheoir amach go bhfuil sé ag imirt díreach nuair atá sé ag imirt cheana féin; is é an taiscéadh sin an chéad imeacht tomhais.
 
-**Is é an beart is doimhne ná ní hamháin mheastóireacht, ach féinmheastóireacht agus fás (ceartú Nikolay, 2026-12-29).** Tomhaiseann meastóireacht sheachtrach an t-imreoir ar son duine eile; déanann saothar idirghníomhach fíor den imreoir féin an duine a fheiceann, a thomhaiseann agus a chiallaíonn: taispeánann an scáthán a líonra roghanna féin — cé a chomhaireann dó, conas a chuireann sé faoi bhruíon — agus tugann sé féin an breithiúnas. Is é an mheastóireacht an meicníocht; is é an fhéinmheastóireacht an pointe. Agus is é cuspóir na féinmheastóireachta ná **fás**: ann don tsaothar go n-imeoidh an t-imreoir as níos cumasaí ná ar bhain sé ann — in ann „níl" a rá agus an nasc a choinneáil, a M1 féin a aithint, an chéad uair eile a roghnú go difriúil. Tá saothar idirghníomhach nach ndéanann ach grádú stoptha go leathbhealach: tomhais gan fhás is tuairisc scoile é, ní cluiche.
+**Níl meastóireacht ar bith anseo — is é an cluiche an scrúdú, agus is é an t-imreoir an t-aon bhreitheamh (ceartú Nikolay, 2026-12-29).** Ní thugann aon tomhas sheachtrach grád ar an imreoir ar son duine eile: déanann saothar idirghníomhach fíor den imreoir féin an duine a fheiceann, a thomhaiseann agus a chiallaíonn: taispeánann an scáthán a líonra roghanna féin — cé a chomhaireann dó, conas a chuireann sé faoi bhruíon — agus tugann sé féin an breithiúnas. Ní beart is doimhne i measc bearta eile í an fhéinmheastóireacht; is í an t-aon bheart í. Agus is í an aidhm **fás**: ann don tsaothar go n-imeoidh an t-imreoir as níos cumasaí ná ar bhain sé ann — in ann „níl" a rá agus an nasc a choinneáil, a M1 féin a aithint, an chéad uair eile a roghnú go difriúil. Tá saothar idirghníomhach nach ndéanann ach grádú stoptha go leathbhealach: tomhais gan fhás is tuairisc scoile é, ní cluiche.
