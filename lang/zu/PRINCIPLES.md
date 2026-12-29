@@ -1,8 +1,8 @@
 # Izimiso
 
-## Umdlalo wukulingo lokufundisa
+## Umdlalo ngusivivinyo
 
-Umfundisi isihloko esiphakathi nendlela, awukwazi ukuzibiza ngokwawo. Isivivinyo silinganisa ukuvumelana nomchazawolwando wesivivinyo; umdlalo ulinganisa ikhono lomsebenzi ngokwawo. Ulwazi emdlalweni eqotho alunakwazeki ukwenziwa oyiqaba: ukunqoba okuyedwa kuphela yisinyathelo esinesizathu.
+Ayikho isivivinyo sesibili. Isivivinyo silinganisa ukuvumelana nomchazawolwando wesivivinyo; umdlalo ulinganisa ikhono lomsebenzi ngokwawo. Ulwazi emdlalweni eqotho alunakwazeki ukwenziwa oyiqaba: ukunqoba okuyedwa kuphela yisinyathelo esinesizathu. Umdlalo ngusivivinyo ngokwawo — akukho okulinganisa umdlali ngaphandle. Isilinganiso esisele ngokwedwa sokomdlali ngokwawo: ukuzivivinya.
 
 ## I-gamification akulona umdlalo (ukuphikisa)
 
@@ -10,11 +10,11 @@ Amaphoyinti, amabheji, ukuqhubeka isikhathi eside kanye nokuhlelwa kwabaphambili
 
 ## I-M1 yomdlalo: "umfundi unqoba kanjani"
 
-Umdlalo ubhala ubani obalwa nobani onqobayo. Umfundi unqoba, kuyena insimbi: ukugcina, isikhathi esikrini kanye nezinga ziyizilinganiso zensimbi, kungesiwezomfundi. Uhlelo lokubalwa kwabaphambili alikona isivivinyo. Isivivinyo sichaza ngokusobala umthwalo wezindinganiso wokwazalwa kwaso, futhi singaqinisekiswa ngabanye ngokwesibonelo. Izinzuzo zokugcina kufanele zibe ngabantu ababonakalayo: bephila, benempilo, benhlalakahle.
+Umdlalo ubhala ubani obalwa nobani onqobayo. Umfundi unqoba, kuyena insimbi: ukugcina, isikhathi esikrini kanye nezinga ziyizilinganiso zensimbi, kungesiwezomfundi. Uhlelo lokubalwa kwabaphambili alikona isivivinyo. Umdlalo usichaza ngokusobala umthwalo wezindinganiso wokwazalwa kwaso, futhi singaqinisekiswa ngabanye ngokwesibonelo. Izinzuzo zokugcina kufanele zibe ngabantu ababonakalayo: bephila, benempilo, benhlalakahle.
 
 ## Isidingo sokulinganisa esichaziwe ngasobala
 
-**Ngaphandle kokulinganisa esichaziwe ngasobala, alikho umdlalo.** Umdlalo kufanele uthi ulinganisa okuni nokuthi kanjani: ijijila lekhono (isincasiselo), ukulinganisa ngaphambilini/emuva, kanye nokuhlolwa komandlele ngomuntu ophikisana nomkhiqizo. Ukulinganisa okungachazwile kihlisela njalo kumayunithi okuxhumana — umkhiqizo wokuhweba, kungesiwezemfundo. Okungaphikiswanga akunakuphrothwa.
+**Ngaphandle kokulinganisa esichaziwe ngasobala, alikho umdlalo.** Umdlalo kufanele uthi ulinganisa okuni nokuthi kanjani: ijijila lekhono (isincasiselo), ukulinganisa ngaphambilini/emuva, kanye nokuhlolwa komandlele ngomuntu ophikisana nomkhiqizo. Ukulinganisa okungachazwile kihlisela njalo kumayunithi okuxhumana — umkhiqizo wokuhweba, kungesiwezemfundo. Okungaphikiswanga akunakuphrothwa. Isilinganiso sisibuko somdlali, kungesisibambezelela somunye.
 
 ## Ukuphatha ukukhathala: phakamisa ukugcina nokumisa
 
@@ -40,7 +40,7 @@ Isivivinyo silinganisa umsebenzi, futhi umsebenzi unomnikazi. Umugqa ngu"ukudlal
 
 ## Isimiso esivamile: kusencwadini ezimeme kumdlalo ophakamisayo
 
-**Isihloko esimeme sichaza; isihloko esiphakamisaya siphepha.** Incwadi isihloko esiphakathi — ihambisa ukuqonda kumfundi ongakwazi ukuphendula. Umdlalo nguyilo lokho isihloko: umfundi uba isikhala somdlali, isinqumo sezinsongo, futhi isihloko silinganisa kunokufundisa.
+**Isihloko esimeme sichaza; isihloko esiphakamisaya siphepha.** Incwadi isihloko esiphakathi — ihambisa ukuqonda kumfundi ongakwazi ukuphendula. Umdlalo ngusivivinyo lokho isihloko: umfundi uba isikhala somdlali, isinqumo sezinsongo, futhi isihloko silinganisa kunokufundisa.
 
 Ukushintsha kunezinyathelo ezintathu ezingaphindwa emuva, ngendlela:
 
@@ -52,4 +52,4 @@ Ukushintsha kunezinyathelo ezintathu ezingaphindwa emuva, ngendlela:
 
 Futhi umkhawulomunye wokwazisa: izinqubo kunganandlana. Isihloko esishintsha kusencwadi kumdlalo asichazisi ukuhlehla — asidingi isikhombiswandesaba somchazawolwando, kuhlelwe kuphela indaba enhle ngokwaneleyo okungena. Umfundi uthola ukudlala ngokuyedwa ngesikhathi esedlula; lolo tho lwaba yisehlakalo sokuqala esilinganiswe.
 
-**Isinyathelo esijulile kungesisivivinyo, yisivivinyo sokuzenza nokukhula (ukulungiswa kukaNikolay, 2026-12-29).** Isivivinyo somandlele silinganisa umdlali ngomunye; isihloko esiqotho esiphakamisayo senza *umdlali* abe lowo obona, amlinganise futhi aqage: isibuko sibonisa inethiwekhi yezinqumo zakhe — ubani obalwa yena, angasebenza kanjani ngaphansi kokuxabanisi — futhi yena uzinika isigwebu. Isivivinyo isisetshenziswa; ukuzivivinya yinjongo. Futhi injongo yokuzivivinya uku kukhula: isihloko sikhona ukuthi umdlali aphume kuwo enekhono elingaphezulu nale ukungena — akwazi ukuthi "cha" futhi agcine ubudlelwane, aziye i-M1 yakhe, akhethe okuhlukile next izikhathi. Isihloko esiphakamisayo esikhokha kuphela kumisa ngesigaba: ukulinganisiwe ngaphandle kokukhula yisitifiketi, kungesisimdlalo.
+**Lapha ayikho isilinganiso sokulingisa — umdlalo ngusivivinyo, nomahluleli owodwa ungumdlali (ukulungiswa kukaNikolay, 2026-12-29).** Akukho isilinganiso sangaphandle esinikeza umdlali amamaki ngenxa yomunye: isihloko esiqotho esiphakamisayo senza *umdlali* abe lowo obona, amlinganise futhi aqage: isibuko sibonisa inethiwekhi yezinqumo zakhe — ubani obalwa yena, angasebenza kanjani ngaphansi kokuxabanisi — futhi yena uzinika isigwebu. Ukuzivivinya akusona isinyathelo esijulile phakathi kokunye; yisinyathelo esisodwa kuphela. Futhi injongo yaso ukukhula: isihloko sikhona ukuthi umdlali aphume kuwo enekhono elingaphezulu nale ukungena — akwazi ukuthi "cha" futhi agcine ubudlelwane, aziye i-M1 yakhe, akhethe okuhlukile next izikhathi. Isihloko esiphakamisayo esikhokha kuphela kumisa ngesigaba: ukulinganisiwe ngaphandle kokukhula yisitifiketi, kungesisimdlalo.
