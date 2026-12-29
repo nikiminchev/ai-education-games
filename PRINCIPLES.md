@@ -67,3 +67,27 @@ friend" (cooperation, both learn) versus "playing instead of a friend"
 not surveillance: one notebook = one detective; justifications must be in the
 player's own voice; pre/post isomorphic cases in new worlds expose delegation
 from the measurement itself.
+
+## The general principle: from static books to interactive games
+
+**A static work tells; an interactive work tests.** The book is an intermediate
+model — it delivers understanding to a reader who cannot answer back. The game
+is that model's eval: the reader becomes an agent, the choice has consequences,
+and the work measures instead of teaching.
+
+The transition has three irreversible moves, in order:
+
+1. **Reader → agent.** The person stops receiving the work and starts acting
+   inside it. From the first choice onward they are tested, not addressed.
+2. **Consequence → feedback.** The world (or the other people in it) responds
+   to the choice. What in life is slow and invisible becomes visible in
+   miniature; failure becomes information, not punishment.
+3. **Story → measure.** The work openly declares what it measures and how.
+   Without this, interactivity degrades into decoration — the gamification
+   failure in another costume.
+
+And one honest boundary: the beginnings may be alike. A work that turns from
+book to game does not announce the turn — it does not need a tutorial for the
+format, only prose good enough to be entered. The reader discovers they are
+playing exactly when they are already playing; that discovery is the first
+measured event.
